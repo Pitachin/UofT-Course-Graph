@@ -1,5 +1,6 @@
 import json
 import re
+from validator import verify
 
 PATTERN = (
     r'\b(?:'
@@ -33,21 +34,24 @@ def _extract_references(text: str | None) -> list[str]:
 
 def _extract_courses(courses: list[dict]) -> None:
     """Extract course references from academic requirements."""
+    fields = ['prereq', 'exclusion', 'corequisite']
     for course in courses:
-        course['prereq_codes'] = _extract_references(course['prereq'])
-        course['exclusion_codes'] = _extract_references(course['exclusion'])
-        course['corequisite_codes'] = _extract_references(course['corequisite'])
+        for field in fields:
+            course[f'{field}_codes'] = _extract_references(course[field])
 
 
-def _detect_unknown_references(courses: list[dict]) -> set[str]:
+def _detect_unknown_references(courses: list[dict]) -> dict[str, list[str]]:
     """Detect prerequisite references absent from the dataset."""
     codes = {course['code'] for course in courses}
-    unknown = set()
+    unknown = {}
 
     for course in courses:
         for prereq in course['prereq_codes']:
             if prereq not in codes:
-                unknown.add(prereq)
+                if prereq not in unknown:
+                    unknown[prereq] = []
+
+                unknown[prereq].append(course['code'])
 
     return unknown
 
@@ -62,9 +66,23 @@ def main() -> None:
 
     _save_json(courses, 'data/uoft_extracted.json')
 
-    print(f'Total courses: {len(courses)}')
-    print(f'Unknown prerequisite references: {len(unknown)}')
-    print(sorted(unknown))
+    # print(f'Total courses: {len(courses)}')
+    # print(f'Unknown prerequisite references: {len(unknown)}')
+    # for prereq, courses in sorted(unknown.items()):
+    #     print(f'{prereq}: {courses}')
+
+    result = verify(list(unknown.keys()))
+
+    records = {}
+
+    for code in unknown:
+        records[code] = {
+            'referenced_by': unknown[code],
+            'ttb_status': result[code]
+        }
+
+    with open('data/unknown_references.json', 'w', encoding='utf-8') as f:
+        json.dump(records, f, indent=4, ensure_ascii=False)
 
 
 if __name__ == '__main__':
