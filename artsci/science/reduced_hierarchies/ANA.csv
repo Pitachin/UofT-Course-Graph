@@ -1,0 +1,6 @@
+code,block,block_size,stratum,block_order,title,subject_code,url,in_lcc,domain,scope_method,area,campus,level
+ANA200H1,17,1,6,1,Human Visceral Anatomy,ANA,https://artsci.calendar.utoronto.ca/course/ana200h1,True,life,science_area_and_course_series,ANA,A&S catalogue,200
+ANA300Y1,18,1,7,8,Human Anatomy and Histology,ANA,https://artsci.calendar.utoronto.ca/course/ana300y1,True,life,science_area_and_course_series,ANA,A&S catalogue,300
+ANA301H1,19,1,8,9,Human Embryology,ANA,https://artsci.calendar.utoronto.ca/course/ana301h1,True,life,science_area_and_course_series,ANA,A&S catalogue,300
+ANA411H1,20,1,9,10,Anatomy in Application: Exercise & Biomechanics,ANA,https://artsci.calendar.utoronto.ca/course/ana411h1,True,life,science_area_and_course_series,ANA,A&S catalogue,400
+ANA420H1,21,1,9,462,Anatomy of the Stem Cell Niche,ANA,https://artsci.calendar.utoronto.ca/course/ana420h1,True,life,science_area_and_course_series,ANA,A&S catalogue,400

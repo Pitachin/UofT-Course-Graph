@@ -1,0 +1,71 @@
+code,block,block_size,stratum,block_order,title,subject_code,url,in_lcc,area,campus,level
+RSM230H1,1809,1,5,1580,Financial Markets,RSM,https://artsci.calendar.utoronto.ca/course/rsm230h1,True,RSM,A&S catalogue,200
+RSM219H1,1805,1,6,1576,Introduction to Financial Accounting,RSM,https://artsci.calendar.utoronto.ca/course/rsm219h1,True,RSM,A&S catalogue,200
+RSM220H1,1806,1,6,1577,Intermediate Financial Accounting I,RSM,https://artsci.calendar.utoronto.ca/course/rsm220h1,True,RSM,A&S catalogue,200
+RSM332H1,1819,1,6,1589,Capital Market Theory,RSM,https://artsci.calendar.utoronto.ca/course/rsm332h1,True,RSM,A&S catalogue,300
+RSM221H1,1807,1,7,1578,Intermediate Financial Accounting II,RSM,https://artsci.calendar.utoronto.ca/course/rsm221h1,True,RSM,A&S catalogue,200
+RSM222H1,1808,1,7,1579,Management Accounting I,RSM,https://artsci.calendar.utoronto.ca/course/rsm222h1,True,RSM,A&S catalogue,200
+RSM250H1,1810,1,7,1581,Principles of Marketing,RSM,https://artsci.calendar.utoronto.ca/course/rsm250h1,True,RSM,A&S catalogue,200
+RSM333H1,1820,1,7,1590,Corporate Finance,RSM,https://artsci.calendar.utoronto.ca/course/rsm333h1,True,RSM,A&S catalogue,300
+RSM260H1,1811,1,8,1582,Organizational Behaviour,RSM,https://artsci.calendar.utoronto.ca/course/rsm260h1,True,RSM,A&S catalogue,200
+RSM270H1,1812,1,8,1583,Operations Management,RSM,https://artsci.calendar.utoronto.ca/course/rsm270h1,True,RSM,A&S catalogue,200
+RSM323H1,1814,1,8,1585,Auditing I,RSM,https://artsci.calendar.utoronto.ca/course/rsm323h1,True,RSM,A&S catalogue,300
+RSM324H1,1815,1,8,1586,Canadian Income Taxation I,RSM,https://artsci.calendar.utoronto.ca/course/rsm324h1,True,RSM,A&S catalogue,300
+RSM350H1,1824,1,8,1592,Marketing Management,RSM,https://artsci.calendar.utoronto.ca/course/rsm350h1,True,RSM,A&S catalogue,300
+RSM392H1,1835,1,8,1600,Strategic Management,RSM,https://artsci.calendar.utoronto.ca/course/rsm392h1,True,RSM,A&S catalogue,300
+RSM433H1,1844,1,8,1609,Advanced Corporate Finance,RSM,https://artsci.calendar.utoronto.ca/course/rsm433h1,True,RSM,A&S catalogue,400
+RSM321H1,1813,1,9,1584,Advanced Financial Accounting Topics,RSM,https://artsci.calendar.utoronto.ca/course/rsm321h1,True,RSM,A&S catalogue,300
+RSM326H1,1816,1,9,1967,Data Analytics with Financial Accounting Information,RSM,https://artsci.calendar.utoronto.ca/course/rsm326h1,True,RSM,A&S catalogue,300
+RSM328H1,1817,1,9,1587,Financial Distress and Insolvency,RSM,https://artsci.calendar.utoronto.ca/course/rsm328h1,True,RSM,A&S catalogue,300
+RSM329H1,1818,1,9,1588,Accounting for Finance Professionals,RSM,https://artsci.calendar.utoronto.ca/course/rsm329h1,True,RSM,A&S catalogue,300
+RSM336H1,1821,1,9,1591,Investments,RSM,https://artsci.calendar.utoronto.ca/course/rsm336h1,True,RSM,A&S catalogue,300
+RSM338H1,1822,1,9,1968,Applications of Machine Learning in Finance,RSM,https://artsci.calendar.utoronto.ca/course/rsm338h1,True,RSM,A&S catalogue,300
+RSM341H1,1823,1,9,1969,Model-Based Decision Making,RSM,https://artsci.calendar.utoronto.ca/course/rsm341h1,True,RSM,A&S catalogue,300
+RSM351H1,1825,1,9,1593,Data Based Decision Making,RSM,https://artsci.calendar.utoronto.ca/course/rsm351h1,True,RSM,A&S catalogue,300
+RSM352H1,1826,1,9,1970,Marketing Research,RSM,https://artsci.calendar.utoronto.ca/course/rsm352h1,True,RSM,A&S catalogue,300
+RSM355H1,1827,1,9,1594,Managing Customer Value,RSM,https://artsci.calendar.utoronto.ca/course/rsm355h1,True,RSM,A&S catalogue,300
+RSM356H1,1828,1,9,1595,One To One Marketing,RSM,https://artsci.calendar.utoronto.ca/course/rsm356h1,True,RSM,A&S catalogue,300
+RSM358H1,1829,1,9,1971,Foundations of AI for Management,RSM,https://artsci.calendar.utoronto.ca/course/rsm358h1,True,RSM,A&S catalogue,300
+RSM359H1,1830,1,9,1596,Creative Thinking and Business Problem Solving,RSM,https://artsci.calendar.utoronto.ca/course/rsm359h1,True,RSM,A&S catalogue,300
+RSM361H1,1831,1,9,1597,Human Resource Management,RSM,https://artsci.calendar.utoronto.ca/course/rsm361h1,True,RSM,A&S catalogue,300
+RSM370H1,1832,1,9,1598,Supply Chain Management,RSM,https://artsci.calendar.utoronto.ca/course/rsm370h1,True,RSM,A&S catalogue,300
+RSM371H1,1833,1,9,1599,Data and Information Management for Business Analytics,RSM,https://artsci.calendar.utoronto.ca/course/rsm371h1,True,RSM,A&S catalogue,300
+RSM384H1,1834,1,9,1972,Sports Analytics,RSM,https://artsci.calendar.utoronto.ca/course/rsm384h1,True,RSM,A&S catalogue,300
+RSM393H1,1836,1,9,1601,Strategic Case Analysis,RSM,https://artsci.calendar.utoronto.ca/course/rsm393h1,True,RSM,A&S catalogue,300
+RSM420H1,1837,1,9,1602,Advanced IT Audit and Data Analytics,RSM,https://artsci.calendar.utoronto.ca/course/rsm420h1,True,RSM,A&S catalogue,400
+RSM422H1,1838,1,9,1603,Management Control,RSM,https://artsci.calendar.utoronto.ca/course/rsm422h1,True,RSM,A&S catalogue,400
+RSM424H1,1839,1,9,1604,Canadian Income Taxation II,RSM,https://artsci.calendar.utoronto.ca/course/rsm424h1,True,RSM,A&S catalogue,400
+RSM426H1,1840,1,9,1605,"Critical Thinking, Analysis and Decision Making",RSM,https://artsci.calendar.utoronto.ca/course/rsm426h1,True,RSM,A&S catalogue,400
+RSM429H1,1841,1,9,1606,Financial Statement Analysis and Valuation,RSM,https://artsci.calendar.utoronto.ca/course/rsm429h1,True,RSM,A&S catalogue,400
+RSM430H1,1842,1,9,1607,Fixed Income Securities,RSM,https://artsci.calendar.utoronto.ca/course/rsm430h1,True,RSM,A&S catalogue,400
+RSM432H1,1843,1,9,1608,Risk Management for Financial Managers,RSM,https://artsci.calendar.utoronto.ca/course/rsm432h1,True,RSM,A&S catalogue,400
+RSM434H1,1845,1,9,1610,Financial Trading Strategies,RSM,https://artsci.calendar.utoronto.ca/course/rsm434h1,True,RSM,A&S catalogue,400
+RSM435H1,1846,1,9,1611,Futures and Options Markets,RSM,https://artsci.calendar.utoronto.ca/course/rsm435h1,True,RSM,A&S catalogue,400
+RSM436H1,1847,1,9,1612,Sustainable Finance,RSM,https://artsci.calendar.utoronto.ca/course/rsm436h1,True,RSM,A&S catalogue,400
+RSM437H1,1848,1,9,1973,International Finance,RSM,https://artsci.calendar.utoronto.ca/course/rsm437h1,True,RSM,A&S catalogue,400
+RSM438H1,1849,1,9,1613,Mergers and Acquisitions,RSM,https://artsci.calendar.utoronto.ca/course/rsm438h1,True,RSM,A&S catalogue,400
+RSM439H1,1850,1,9,1614,Private Equity and Entrepreneurial Finance,RSM,https://artsci.calendar.utoronto.ca/course/rsm439h1,True,RSM,A&S catalogue,400
+RSM454H1,1851,1,9,1615,Sales and Distribution Strategy,RSM,https://artsci.calendar.utoronto.ca/course/rsm454h1,True,RSM,A&S catalogue,400
+RSM455H1,1852,1,9,1616,Pricing,RSM,https://artsci.calendar.utoronto.ca/course/rsm455h1,True,RSM,A&S catalogue,400
+RSM456H1,1853,1,9,1974,Big Data and Marketing Analytics,RSM,https://artsci.calendar.utoronto.ca/course/rsm456h1,True,RSM,A&S catalogue,400
+RSM457H1,1854,1,9,1617,Strategic Marketing Communication,RSM,https://artsci.calendar.utoronto.ca/course/rsm457h1,True,RSM,A&S catalogue,400
+RSM458H1,1855,1,9,1618,Branding Strategy,RSM,https://artsci.calendar.utoronto.ca/course/rsm458h1,True,RSM,A&S catalogue,400
+RSM459H1,1856,1,9,1619,Business Design,RSM,https://artsci.calendar.utoronto.ca/course/rsm459h1,True,RSM,A&S catalogue,400
+RSM461H1,1857,1,9,1620,Managerial Negotiations,RSM,https://artsci.calendar.utoronto.ca/course/rsm461h1,True,RSM,A&S catalogue,400
+RSM462H1,1858,1,9,1621,Managing People in the Context of Globalization,RSM,https://artsci.calendar.utoronto.ca/course/rsm462h1,True,RSM,A&S catalogue,400
+RSM463H1,1859,1,9,1622,The Socially Intelligent Manager,RSM,https://artsci.calendar.utoronto.ca/course/rsm463h1,True,RSM,A&S catalogue,400
+RSM464H1,1860,1,9,1623,Organization Theory and Its Applications,RSM,https://artsci.calendar.utoronto.ca/course/rsm464h1,True,RSM,A&S catalogue,400
+RSM465H1,1861,1,9,1624,Understanding Motivation and Incentives: Theory and Practice,RSM,https://artsci.calendar.utoronto.ca/course/rsm465h1,True,RSM,A&S catalogue,400
+RSM470H1,1862,1,9,1975,Management Science Modeling with Spreadsheets,RSM,https://artsci.calendar.utoronto.ca/course/rsm470h1,True,RSM,A&S catalogue,400
+RSM480H1,1863,1,9,1625,Business in a Global Economy,RSM,https://artsci.calendar.utoronto.ca/course/rsm480h1,True,RSM,A&S catalogue,400
+RSM481H1,1864,1,9,1976,Outsourcing and the Organization of Firms,RSM,https://artsci.calendar.utoronto.ca/course/rsm481h1,True,RSM,A&S catalogue,400
+RSM482H1,1865,1,9,1626,Game Theory for Business Strategy,RSM,https://artsci.calendar.utoronto.ca/course/rsm482h1,True,RSM,A&S catalogue,400
+RSM483H1,1866,1,9,1977,Real Estate Markets,RSM,https://artsci.calendar.utoronto.ca/course/rsm483h1,True,RSM,A&S catalogue,400
+RSM484H1,1867,1,9,1978,Real Estate Finance and Investment,RSM,https://artsci.calendar.utoronto.ca/course/rsm484h1,True,RSM,A&S catalogue,400
+RSM490H1,1868,1,9,1627,International Strategy,RSM,https://artsci.calendar.utoronto.ca/course/rsm490h1,True,RSM,A&S catalogue,400
+RSM492H1,1869,1,9,1628,Cooperative Strategy,RSM,https://artsci.calendar.utoronto.ca/course/rsm492h1,True,RSM,A&S catalogue,400
+RSM493H1,1870,1,9,1629,Entrepreneurship,RSM,https://artsci.calendar.utoronto.ca/course/rsm493h1,True,RSM,A&S catalogue,400
+RSM494H1,1871,1,9,1630,Technology Strategy,RSM,https://artsci.calendar.utoronto.ca/course/rsm494h1,True,RSM,A&S catalogue,400
+RSM495H1,1872,1,9,1631,Management Consulting,RSM,https://artsci.calendar.utoronto.ca/course/rsm495h1,True,RSM,A&S catalogue,400
+RSM496H1,1873,1,9,1632,Catastrophic Failure in Organizations,RSM,https://artsci.calendar.utoronto.ca/course/rsm496h1,True,RSM,A&S catalogue,400
+RSM499H1,1874,1,9,1633,Corporation 360,RSM,https://artsci.calendar.utoronto.ca/course/rsm499h1,True,RSM,A&S catalogue,400

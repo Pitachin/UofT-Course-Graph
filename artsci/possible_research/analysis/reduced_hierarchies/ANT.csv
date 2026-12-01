@@ -1,0 +1,77 @@
+code,block,block_size,stratum,block_order,title,subject_code,url,in_lcc,area,campus,level
+ANT200Y1,31,1,5,11,Introduction to Archaeology,ANT,https://artsci.calendar.utoronto.ca/course/ant200y1,True,ANT,A&S catalogue,200
+ANT100Y1,30,1,7,10,Introduction to Anthropology,ANT,https://artsci.calendar.utoronto.ca/course/ant100y1,True,ANT,A&S catalogue,100
+ANT204H1,33,1,7,13,Social Cultural Anthropology and Global Issues,ANT,https://artsci.calendar.utoronto.ca/course/ant204h1,True,ANT,A&S catalogue,200
+ANT205H1,34,1,7,14,"Medical Anthropology: Sociocultural Perspectives on Illness, Medicine and Care",ANT,https://artsci.calendar.utoronto.ca/course/ant205h1,True,ANT,A&S catalogue,200
+ANT207H1,35,1,7,15,Core Concepts in Social and Cultural Anthropology,ANT,https://artsci.calendar.utoronto.ca/course/ant207h1,True,ANT,A&S catalogue,200
+ANT215H1,38,1,7,18,Fight the Power!: A Global History of Resistance and Revolution,ANT,https://artsci.calendar.utoronto.ca/course/ant215h1,True,ANT,A&S catalogue,200
+ANT203Y1,32,1,8,12,Human Biology and Evolution: From Fossils to Genes,ANT,https://artsci.calendar.utoronto.ca/course/ant203y1,True,ANT,A&S catalogue,200
+ANT208H1,36,1,8,16,Medical Anthropology: an Evolutionary Perspective on Human Health,ANT,https://artsci.calendar.utoronto.ca/course/ant208h1,True,ANT,A&S catalogue,200
+ANT210H1,37,1,8,17,Anthropologists and Indigenous Peoples in North America,ANT,https://artsci.calendar.utoronto.ca/course/ant210h1,True,ANT,A&S catalogue,200
+ANT253H1,39,1,8,19,Language & Society,ANT,https://artsci.calendar.utoronto.ca/course/ant253h1,True,ANT,A&S catalogue,200
+ANT342H1,54,1,8,28,Anthropology of Race and Racism,ANT,https://artsci.calendar.utoronto.ca/course/ant342h1,True,ANT,A&S catalogue,300
+ANT343H1,55,1,8,29,What is Gender? Anthropological Perspectives,ANT,https://artsci.calendar.utoronto.ca/course/ant343h1,True,ANT,A&S catalogue,300
+ANT345H1,57,1,8,31,Global Health: Anthropological Perspectives,ANT,https://artsci.calendar.utoronto.ca/course/ant345h1,True,ANT,A&S catalogue,300
+ANT348H1,60,1,8,34,"Medical Anthropology: Health, Power and Politics",ANT,https://artsci.calendar.utoronto.ca/course/ant348h1,True,ANT,A&S catalogue,300
+ANT356H1,62,1,8,36,Anthropology of Religion,ANT,https://artsci.calendar.utoronto.ca/course/ant356h1,True,ANT,A&S catalogue,300
+ANT357H1,63,1,8,37,Social Worlds of Medicine and Care,ANT,https://artsci.calendar.utoronto.ca/course/ant357h1,True,ANT,A&S catalogue,300
+ANT358H1,64,1,8,38,Medical Anthropology and Social Justice,ANT,https://artsci.calendar.utoronto.ca/course/ant358h1,True,ANT,A&S catalogue,300
+ANT364H1,67,1,8,41,Advocating Environmental and Climate Justice,ANT,https://artsci.calendar.utoronto.ca/course/ant364h1,True,ANT,A&S catalogue,300
+ANT370H1,69,1,8,43,Introduction to Social Anthropological Theory,ANT,https://artsci.calendar.utoronto.ca/course/ant370h1,True,ANT,A&S catalogue,300
+ANT380H1,73,1,8,47,Craft of Social/Cultural Anthropology,ANT,https://artsci.calendar.utoronto.ca/course/ant380h1,True,ANT,A&S catalogue,300
+ANT385H1,76,1,8,50,Special Topics in Sociocultural Medical Anthropology,ANT,https://artsci.calendar.utoronto.ca/course/ant385h1,True,ANT,A&S catalogue,300
+ANT311Y1,40,1,9,69,Archaeological Fieldwork,ANT,https://artsci.calendar.utoronto.ca/course/ant311y1,True,ANT,A&S catalogue,300
+ANT315H1,41,1,9,70,Arctic Archaeology,ANT,https://artsci.calendar.utoronto.ca/course/ant315h1,True,ANT,A&S catalogue,300
+ANT317H1,42,1,9,71,Archaeology of Eastern North America,ANT,https://artsci.calendar.utoronto.ca/course/ant317h1,True,ANT,A&S catalogue,300
+ANT318H1,43,1,9,72,The Preindustrial City and Urban Social Theory,ANT,https://artsci.calendar.utoronto.ca/course/ant318h1,True,ANT,A&S catalogue,300
+ANT320H1,44,1,9,73,Ancient Cultures of the Andes,ANT,https://artsci.calendar.utoronto.ca/course/ant320h1,True,ANT,A&S catalogue,300
+ANT324H1,45,1,9,20,Tourism & Globalization,ANT,https://artsci.calendar.utoronto.ca/course/ant324h1,True,ANT,A&S catalogue,300
+ANT325H1,46,1,9,803,Indigenous Archaeologies,ANT,https://artsci.calendar.utoronto.ca/course/ant325h1,True,ANT,A&S catalogue,300
+ANT331H1,47,1,9,21,Hormones and Behaviour: Biocultural Anthropological Perspectives,ANT,https://artsci.calendar.utoronto.ca/course/ant331h1,True,ANT,A&S catalogue,300
+ANT333Y1,48,1,9,22,Living Primate Adaptations,ANT,https://artsci.calendar.utoronto.ca/course/ant333y1,True,ANT,A&S catalogue,300
+ANT334Y1,49,1,9,23,Human Skeletal Biology,ANT,https://artsci.calendar.utoronto.ca/course/ant334y1,True,ANT,A&S catalogue,300
+ANT335Y1,50,1,9,24,Human Evolution,ANT,https://artsci.calendar.utoronto.ca/course/ant335y1,True,ANT,A&S catalogue,300
+ANT336H1,51,1,9,25,Evolutionary Anthropology Theory,ANT,https://artsci.calendar.utoronto.ca/course/ant336h1,True,ANT,A&S catalogue,300
+ANT337H1,52,1,9,26,Human Movement,ANT,https://artsci.calendar.utoronto.ca/course/ant337h1,True,ANT,A&S catalogue,300
+ANT338H1,53,1,9,27,Molecular Anthropology and Human Evolution,ANT,https://artsci.calendar.utoronto.ca/course/ant338h1,True,ANT,A&S catalogue,300
+ANT344H1,56,1,9,30,Political Anthropology,ANT,https://artsci.calendar.utoronto.ca/course/ant344h1,True,ANT,A&S catalogue,300
+ANT346H1,58,1,9,32,Anthropology of Food,ANT,https://artsci.calendar.utoronto.ca/course/ant346h1,True,ANT,A&S catalogue,300
+ANT347H1,59,1,9,33,Metropolis: Global Cities,ANT,https://artsci.calendar.utoronto.ca/course/ant347h1,True,ANT,A&S catalogue,300
+ANT352H1,61,1,9,35,Anthropology of Life and Death,ANT,https://artsci.calendar.utoronto.ca/course/ant352h1,True,ANT,A&S catalogue,300
+ANT359H1,65,1,9,39,Multispecies Ethnography,ANT,https://artsci.calendar.utoronto.ca/course/ant359h1,True,ANT,A&S catalogue,300
+ANT362H1,66,1,9,40,Sports and Play,ANT,https://artsci.calendar.utoronto.ca/course/ant362h1,True,ANT,A&S catalogue,300
+ANT366H1,68,1,9,42,Anthropology of Activism and Social Justice,ANT,https://artsci.calendar.utoronto.ca/course/ant366h1,True,ANT,A&S catalogue,300
+ANT374H1,70,1,9,44,"Rethinking Development, or the Improvement of the World",ANT,https://artsci.calendar.utoronto.ca/course/ant374h1,True,ANT,A&S catalogue,300
+ANT376H1,71,1,9,45,Anthropology of Animals,ANT,https://artsci.calendar.utoronto.ca/course/ant376h1,True,ANT,A&S catalogue,300
+ANT378H1,72,1,9,46,"Gift, Money, and Finance",ANT,https://artsci.calendar.utoronto.ca/course/ant378h1,True,ANT,A&S catalogue,300
+ANT382H1,74,1,9,48,Special Topics in Biocultural Medical Anthropology,ANT,https://artsci.calendar.utoronto.ca/course/ant382h1,True,ANT,A&S catalogue,300
+ANT384H1,75,1,9,49,"Special Topics in Society, Culture and Language",ANT,https://artsci.calendar.utoronto.ca/course/ant384h1,True,ANT,A&S catalogue,300
+ANT386H1,77,1,9,1561,Global Catholicism: Anthropological Approaches,ANT,https://artsci.calendar.utoronto.ca/course/ant386h1,True,ANT,A&S catalogue,300
+ANT405H1,78,1,9,77,African Diaspora Archaeology,ANT,https://artsci.calendar.utoronto.ca/course/ant405h1,True,ANT,A&S catalogue,400
+ANT406H1,79,1,9,1908,Lithic Analysis,ANT,https://artsci.calendar.utoronto.ca/course/ant406h1,True,ANT,A&S catalogue,400
+ANT407H1,80,1,9,78,Inka and Aztec States,ANT,https://artsci.calendar.utoronto.ca/course/ant407h1,True,ANT,A&S catalogue,400
+ANT408H1,81,1,9,74,The History Lab: Applied Methods in Historical Archaeology,ANT,https://artsci.calendar.utoronto.ca/course/ant408h1,True,ANT,A&S catalogue,400
+ANT409H1,82,1,9,79,Landscape Archaeology,ANT,https://artsci.calendar.utoronto.ca/course/ant409h1,True,ANT,A&S catalogue,400
+ANT411H1,83,1,9,80,Advanced Archaeological Theory,ANT,https://artsci.calendar.utoronto.ca/course/ant411h1,True,ANT,A&S catalogue,400
+ANT412H1,84,1,9,75,Historical Archaeology,ANT,https://artsci.calendar.utoronto.ca/course/ant412h1,True,ANT,A&S catalogue,400
+ANT415Y1,85,1,9,1909,Laboratory in Faunal Archaeo-Osteology,ANT,https://artsci.calendar.utoronto.ca/course/ant415y1,True,ANT,A&S catalogue,400
+ANT416H1,86,1,9,81,Archaeology of Ritual and Identity,ANT,https://artsci.calendar.utoronto.ca/course/ant416h1,True,ANT,A&S catalogue,400
+ANT420H1,87,1,9,82,Archaeology of Inequality,ANT,https://artsci.calendar.utoronto.ca/course/ant420h1,True,ANT,A&S catalogue,400
+ANT430H1,88,1,9,51,Primate Conservation Biology,ANT,https://artsci.calendar.utoronto.ca/course/ant430h1,True,ANT,A&S catalogue,400
+ANT431H1,89,1,9,52,The Real Planet of the Apes,ANT,https://artsci.calendar.utoronto.ca/course/ant431h1,True,ANT,A&S catalogue,400
+ANT433H1,90,1,9,53,"Female Biology, Gender, and Sex: Biocultural Evolutionary Approaches",ANT,https://artsci.calendar.utoronto.ca/course/ant433h1,True,ANT,A&S catalogue,400
+ANT435H1,91,1,9,54,Anthropology of Childhood and Childcare,ANT,https://artsci.calendar.utoronto.ca/course/ant435h1,True,ANT,A&S catalogue,400
+ANT436H1,92,1,9,55,Primate Ecology & Social Behavior,ANT,https://artsci.calendar.utoronto.ca/course/ant436h1,True,ANT,A&S catalogue,400
+ANT437H1,93,1,9,1910,Introduction to Virtual Anthropology,ANT,https://artsci.calendar.utoronto.ca/course/ant437h1,True,ANT,A&S catalogue,400
+ANT441H1,94,1,9,56,"Love, Sex, and Marriage",ANT,https://artsci.calendar.utoronto.ca/course/ant441h1,True,ANT,A&S catalogue,400
+ANT442H1,95,1,9,57,Social Studies of Autism,ANT,https://artsci.calendar.utoronto.ca/course/ant442h1,True,ANT,A&S catalogue,400
+ANT443H1,96,1,9,58,Listen to the land; write like the water,ANT,https://artsci.calendar.utoronto.ca/course/ant443h1,True,ANT,A&S catalogue,400
+ANT446H1,97,1,9,59,"Anthropology of Aging, Health, and Care",ANT,https://artsci.calendar.utoronto.ca/course/ant446h1,True,ANT,A&S catalogue,400
+ANT455H1,98,1,9,60,Ethnographic Approaches to the Middle East and North Africa,ANT,https://artsci.calendar.utoronto.ca/course/ant455h1,True,ANT,A&S catalogue,400
+ANT460H1,99,1,9,61,Global Perspectives on Women's Health,ANT,https://artsci.calendar.utoronto.ca/course/ant460h1,True,ANT,A&S catalogue,400
+ANT463H1,100,1,9,62,Anthropology of Racial Capitalism and Dispossession,ANT,https://artsci.calendar.utoronto.ca/course/ant463h1,True,ANT,A&S catalogue,400
+ANT464H1,101,1,9,63,Black Ethnographies,ANT,https://artsci.calendar.utoronto.ca/course/ant464h1,True,ANT,A&S catalogue,400
+ANT465H1,102,1,9,64,Ethnographic Practicum: Toronto Tours,ANT,https://artsci.calendar.utoronto.ca/course/ant465h1,True,ANT,A&S catalogue,400
+ANT472H1,103,1,9,65,Japan in Global Context: Anthropological Perspectives,ANT,https://artsci.calendar.utoronto.ca/course/ant472h1,True,ANT,A&S catalogue,400
+ANT473H1,104,1,9,66,Ethnographic Practicum: The University,ANT,https://artsci.calendar.utoronto.ca/course/ant473h1,True,ANT,A&S catalogue,400
+ANT475H1,105,1,9,67,Reading Ethnography,ANT,https://artsci.calendar.utoronto.ca/course/ant475h1,True,ANT,A&S catalogue,400

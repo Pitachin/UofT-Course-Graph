@@ -1,0 +1,91 @@
+code,block,block_size,stratum,block_order,title,subject_code,url,in_lcc,area,campus,level
+PSY100H1,1699,1,3,1527,Introductory Psychology,PSY,https://artsci.calendar.utoronto.ca/course/psy100h1,True,PSY,A&S catalogue,100
+PSY201H1,1700,1,4,1528,Statistics I,PSY,https://artsci.calendar.utoronto.ca/course/psy201h1,True,PSY,A&S catalogue,200
+PSY202H1,1701,1,7,1853,Statistics II,PSY,https://artsci.calendar.utoronto.ca/course/psy202h1,True,PSY,A&S catalogue,200
+PSY210H1,1705,1,7,1532,Introduction to Developmental Psychology,PSY,https://artsci.calendar.utoronto.ca/course/psy210h1,True,PSY,A&S catalogue,200
+PSY220H1,1706,1,7,1533,Introduction to Social Psychology,PSY,https://artsci.calendar.utoronto.ca/course/psy220h1,True,PSY,A&S catalogue,200
+PSY230H1,1707,1,7,1534,Personality and Its Transformations,PSY,https://artsci.calendar.utoronto.ca/course/psy230h1,True,PSY,A&S catalogue,200
+PSY240H1,1708,1,7,1535,Introduction to Psychopathology and Clinical Science,PSY,https://artsci.calendar.utoronto.ca/course/psy240h1,True,PSY,A&S catalogue,200
+PSY260H1,1709,1,7,1537,Introduction to Learning and Plasticity,PSY,https://artsci.calendar.utoronto.ca/course/psy260h1,True,PSY,A&S catalogue,200
+PSY270H1,1710,1,7,1538,Introduction to Cognitive Psychology,PSY,https://artsci.calendar.utoronto.ca/course/psy270h1,True,PSY,A&S catalogue,200
+PSY280H1,1711,1,7,1543,Introduction to Sensation and Perception,PSY,https://artsci.calendar.utoronto.ca/course/psy280h1,True,PSY,A&S catalogue,200
+PSY290H1,1712,1,7,1544,Behavioural Neuroscience,PSY,https://artsci.calendar.utoronto.ca/course/psy290h1,True,PSY,A&S catalogue,200
+PSY203H1,1702,1,8,1529,Psychological Research,PSY,https://artsci.calendar.utoronto.ca/course/psy203h1,True,PSY,A&S catalogue,200
+PSY309H1,1717,1,8,1916,Research Specialization: Practicum,PSY,https://artsci.calendar.utoronto.ca/course/psy309h1,True,PSY,A&S catalogue,300
+PSY319H1,1722,1,8,1917,Developmental Laboratory,PSY,https://artsci.calendar.utoronto.ca/course/psy319h1,True,PSY,A&S catalogue,300
+PSY320H1,1723,1,8,1861,Social Psychology: Attitudes,PSY,https://artsci.calendar.utoronto.ca/course/psy320h1,True,PSY,A&S catalogue,300
+PSY321H1,1724,1,8,1862,Cross-Cultural Psychology,PSY,https://artsci.calendar.utoronto.ca/course/psy321h1,True,PSY,A&S catalogue,300
+PSY322H1,1725,1,8,1863,Intergroup Relations,PSY,https://artsci.calendar.utoronto.ca/course/psy322h1,True,PSY,A&S catalogue,300
+PSY329H1,1730,1,8,1918,Social Psychology Laboratory,PSY,https://artsci.calendar.utoronto.ca/course/psy329h1,True,PSY,A&S catalogue,300
+PSY333H1,1734,1,8,1870,Health Psychology,PSY,https://artsci.calendar.utoronto.ca/course/psy333h1,True,PSY,A&S catalogue,300
+PSY336H1,1735,1,8,1871,Positive Psychology,PSY,https://artsci.calendar.utoronto.ca/course/psy336h1,True,PSY,A&S catalogue,300
+PSY339H1,1737,1,8,1919,Individual Differences Laboratory,PSY,https://artsci.calendar.utoronto.ca/course/psy339h1,True,PSY,A&S catalogue,300
+PSY349H1,1741,1,8,1920,Laboratory in Social Psychological Field Methods,PSY,https://artsci.calendar.utoronto.ca/course/psy349h1,True,PSY,A&S catalogue,300
+PSY359H1,1742,1,8,1921,Human Neuroimaging Laboratory,PSY,https://artsci.calendar.utoronto.ca/course/psy359h1,True,PSY,A&S catalogue,300
+PSY362H1,1744,1,8,1877,Animal Cognition,PSY,https://artsci.calendar.utoronto.ca/course/psy362h1,True,PSY,A&S catalogue,300
+PSY369H1,1745,1,8,1922,Psychobiology Laboratory,PSY,https://artsci.calendar.utoronto.ca/course/psy369h1,True,PSY,A&S catalogue,300
+PSY370H1,1746,1,8,1879,Thinking and Reasoning,PSY,https://artsci.calendar.utoronto.ca/course/psy370h1,True,PSY,A&S catalogue,300
+PSY379H1,1750,1,8,1923,Human Memory and Learning Laboratory,PSY,https://artsci.calendar.utoronto.ca/course/psy379h1,True,PSY,A&S catalogue,300
+PSY389H1,1752,1,8,1924,Perception Laboratory,PSY,https://artsci.calendar.utoronto.ca/course/psy389h1,True,PSY,A&S catalogue,300
+PSY204H1,1703,1,9,1530,Psychology Careers and Applications,PSY,https://artsci.calendar.utoronto.ca/course/psy204h1,True,PSY,A&S catalogue,200
+PSY205H1,1704,1,9,1531,Psychological Strategies for Learning and Living Well,PSY,https://artsci.calendar.utoronto.ca/course/psy205h1,True,PSY,A&S catalogue,200
+PSY304Y1,1713,1,9,1854,Group Research Project,PSY,https://artsci.calendar.utoronto.ca/course/psy304y1,True,PSY,A&S catalogue,300
+PSY305H1,1714,1,9,1915,The Treatment of Psychological Data,PSY,https://artsci.calendar.utoronto.ca/course/psy305h1,True,PSY,A&S catalogue,300
+PSY307H1,1715,1,9,1855,Special Topics in Psychology,PSY,https://artsci.calendar.utoronto.ca/course/psy307h1,True,PSY,A&S catalogue,300
+PSY308H1,1716,1,9,1856,Special Topics in Psychology,PSY,https://artsci.calendar.utoronto.ca/course/psy308h1,True,PSY,A&S catalogue,300
+PSY311H1,1718,1,9,1857,Social Development,PSY,https://artsci.calendar.utoronto.ca/course/psy311h1,True,PSY,A&S catalogue,300
+PSY312H1,1719,1,9,1858,Cognitive Development,PSY,https://artsci.calendar.utoronto.ca/course/psy312h1,True,PSY,A&S catalogue,300
+PSY313H1,1720,1,9,1859,Psychology of Aging,PSY,https://artsci.calendar.utoronto.ca/course/psy313h1,True,PSY,A&S catalogue,300
+PSY316H1,1721,1,9,1860,Perceptual Development,PSY,https://artsci.calendar.utoronto.ca/course/psy316h1,True,PSY,A&S catalogue,300
+PSY323H1,1726,1,9,1864,Sex Roles and Behaviour,PSY,https://artsci.calendar.utoronto.ca/course/psy323h1,True,PSY,A&S catalogue,300
+PSY324H1,1727,1,9,1558,The Psychology of Good and Evil,PSY,https://artsci.calendar.utoronto.ca/course/psy324h1,True,PSY,A&S catalogue,300
+PSY326H1,1728,1,9,1865,Social Cognition,PSY,https://artsci.calendar.utoronto.ca/course/psy326h1,True,PSY,A&S catalogue,300
+PSY328H1,1729,1,9,1866,Psychology and the Law,PSY,https://artsci.calendar.utoronto.ca/course/psy328h1,True,PSY,A&S catalogue,300
+PSY330H1,1731,1,9,1867,Psychological Measurement,PSY,https://artsci.calendar.utoronto.ca/course/psy330h1,True,PSY,A&S catalogue,300
+PSY331H1,1732,1,9,1868,Social Psychology of Emotion,PSY,https://artsci.calendar.utoronto.ca/course/psy331h1,True,PSY,A&S catalogue,300
+PSY332H1,1733,1,9,1869,Organizational Behaviour,PSY,https://artsci.calendar.utoronto.ca/course/psy332h1,True,PSY,A&S catalogue,300
+PSY337H1,1736,1,9,1872,Advanced Personality Psychology,PSY,https://artsci.calendar.utoronto.ca/course/psy337h1,True,PSY,A&S catalogue,300
+PSY341H1,1738,1,9,1873,Psychopathologies of Childhood,PSY,https://artsci.calendar.utoronto.ca/course/psy341h1,True,PSY,A&S catalogue,300
+PSY342H1,1739,1,9,1874,Cognition and Psychopathology,PSY,https://artsci.calendar.utoronto.ca/course/psy342h1,True,PSY,A&S catalogue,300
+PSY343H1,1740,1,9,1875,Theories of Psychopathology and Psychotherapy,PSY,https://artsci.calendar.utoronto.ca/course/psy343h1,True,PSY,A&S catalogue,300
+PSY360H1,1743,1,9,1876,Associative Learning,PSY,https://artsci.calendar.utoronto.ca/course/psy360h1,True,PSY,A&S catalogue,300
+PSY371H1,1747,1,9,1881,Higher Cognitive Processes,PSY,https://artsci.calendar.utoronto.ca/course/psy371h1,True,PSY,A&S catalogue,300
+PSY372H1,1748,1,9,1882,Human Memory,PSY,https://artsci.calendar.utoronto.ca/course/psy372h1,True,PSY,A&S catalogue,300
+PSY378H1,1749,1,9,1883,Engineering Psychology,PSY,https://artsci.calendar.utoronto.ca/course/psy378h1,True,PSY,A&S catalogue,300
+PSY380H1,1751,1,9,1884,Vision Science,PSY,https://artsci.calendar.utoronto.ca/course/psy380h1,True,PSY,A&S catalogue,300
+PSY390H1,1753,1,9,1885,Behavioural Genetics,PSY,https://artsci.calendar.utoronto.ca/course/psy390h1,True,PSY,A&S catalogue,300
+PSY395H1,1754,1,9,1886,Neuroethics,PSY,https://artsci.calendar.utoronto.ca/course/psy395h1,True,PSY,A&S catalogue,300
+PSY396H1,1755,1,9,1887,Neurochemical Basis of Behaviour,PSY,https://artsci.calendar.utoronto.ca/course/psy396h1,True,PSY,A&S catalogue,300
+PSY397H1,1756,1,9,1888,Biological Rhythms,PSY,https://artsci.calendar.utoronto.ca/course/psy397h1,True,PSY,A&S catalogue,300
+PSY400Y1,1757,1,9,1925,Research Specialization: Thesis,PSY,https://artsci.calendar.utoronto.ca/course/psy400y1,True,PSY,A&S catalogue,400
+PSY407H1,1758,1,9,1889,Special Topics in Psychology,PSY,https://artsci.calendar.utoronto.ca/course/psy407h1,True,PSY,A&S catalogue,400
+PSY408H1,1759,1,9,1890,Special Topics in Psychology,PSY,https://artsci.calendar.utoronto.ca/course/psy408h1,True,PSY,A&S catalogue,400
+PSY409H1,1760,1,9,1926,Research Specialization: Theoretical Foundations,PSY,https://artsci.calendar.utoronto.ca/course/psy409h1,True,PSY,A&S catalogue,400
+PSY410H1,1761,1,9,1927,Developmental Psychology Seminar,PSY,https://artsci.calendar.utoronto.ca/course/psy410h1,True,PSY,A&S catalogue,400
+PSY414H1,1762,1,9,1891,Moral Development,PSY,https://artsci.calendar.utoronto.ca/course/psy414h1,True,PSY,A&S catalogue,400
+PSY417H1,1763,1,9,1892,Aging and Social Cognition,PSY,https://artsci.calendar.utoronto.ca/course/psy417h1,True,PSY,A&S catalogue,400
+PSY420H1,1764,1,9,1928,Social Psychology Seminar,PSY,https://artsci.calendar.utoronto.ca/course/psy420h1,True,PSY,A&S catalogue,400
+PSY421H1,1765,1,9,1893,Person Perception,PSY,https://artsci.calendar.utoronto.ca/course/psy421h1,True,PSY,A&S catalogue,400
+PSY422H1,1766,1,9,1929,Community Psychology & Advocacy,PSY,https://artsci.calendar.utoronto.ca/course/psy422h1,True,PSY,A&S catalogue,400
+PSY424H1,1767,1,9,1894,Social Psychology of Interpersonal Relationships,PSY,https://artsci.calendar.utoronto.ca/course/psy424h1,True,PSY,A&S catalogue,400
+PSY425H1,1768,1,9,1895,Self and Identity,PSY,https://artsci.calendar.utoronto.ca/course/psy425h1,True,PSY,A&S catalogue,400
+PSY426H1,1769,1,9,1896,Motivational Theories in Social Psychology,PSY,https://artsci.calendar.utoronto.ca/course/psy426h1,True,PSY,A&S catalogue,400
+PSY427H1,1770,1,9,1897,Media Psychology,PSY,https://artsci.calendar.utoronto.ca/course/psy427h1,True,PSY,A&S catalogue,400
+PSY428H1,1771,1,9,1898,Critical Psychology,PSY,https://artsci.calendar.utoronto.ca/course/psy428h1,True,PSY,A&S catalogue,400
+PSY430H1,1772,1,9,1930,Personality Seminar,PSY,https://artsci.calendar.utoronto.ca/course/psy430h1,True,PSY,A&S catalogue,400
+PSY440H1,1773,1,9,1931,Seminar in Psychopathology and Clinical Science,PSY,https://artsci.calendar.utoronto.ca/course/psy440h1,True,PSY,A&S catalogue,400
+PSY455H1,1774,1,9,1932,Psychological Research Now and Then,PSY,https://artsci.calendar.utoronto.ca/course/psy455h1,True,PSY,A&S catalogue,400
+PSY460H1,1775,1,9,1933,Seminar in Learning,PSY,https://artsci.calendar.utoronto.ca/course/psy460h1,True,PSY,A&S catalogue,400
+PSY470H1,1776,1,9,1934,Seminar in Human Memory,PSY,https://artsci.calendar.utoronto.ca/course/psy470h1,True,PSY,A&S catalogue,400
+PSY471H1,1777,1,9,1935,Seminar in Cognition,PSY,https://artsci.calendar.utoronto.ca/course/psy471h1,True,PSY,A&S catalogue,400
+PSY473H1,1778,1,9,1899,Social Cognitive Neuroscience,PSY,https://artsci.calendar.utoronto.ca/course/psy473h1,True,PSY,A&S catalogue,400
+PSY474H1,1779,1,9,1936,Computation in Psychology,PSY,https://artsci.calendar.utoronto.ca/course/psy474h1,True,PSY,A&S catalogue,400
+PSY475H1,1780,1,9,1900,Attention and Performance,PSY,https://artsci.calendar.utoronto.ca/course/psy475h1,True,PSY,A&S catalogue,400
+PSY480H1,1781,1,9,1937,Seminar in Perception,PSY,https://artsci.calendar.utoronto.ca/course/psy480h1,True,PSY,A&S catalogue,400
+PSY490H1,1782,1,9,1938,Seminar in Behavioural Neuroscience,PSY,https://artsci.calendar.utoronto.ca/course/psy490h1,True,PSY,A&S catalogue,400
+PSY492H1,1783,1,9,1901,Neurobiology of Learning and Memory,PSY,https://artsci.calendar.utoronto.ca/course/psy492h1,True,PSY,A&S catalogue,400
+PSY493H1,1784,1,9,1902,Cognitive Neuroscience,PSY,https://artsci.calendar.utoronto.ca/course/psy493h1,True,PSY,A&S catalogue,400
+PSY494H1,1785,1,9,1903,Physiology and Psychology of Emotion,PSY,https://artsci.calendar.utoronto.ca/course/psy494h1,True,PSY,A&S catalogue,400
+PSY495H1,1786,1,9,1904,Sex and the Brain,PSY,https://artsci.calendar.utoronto.ca/course/psy495h1,True,PSY,A&S catalogue,400
+PSY496H1,1787,1,9,1905,Cognitive Dysfunction in Neurological Disorders,PSY,https://artsci.calendar.utoronto.ca/course/psy496h1,True,PSY,A&S catalogue,400
+PSY497H1,1788,1,9,1939,Seminar in Biological Timing,PSY,https://artsci.calendar.utoronto.ca/course/psy497h1,True,PSY,A&S catalogue,400

@@ -1,0 +1,104 @@
+[
+  {
+    "courses": [
+      "HIS394H1",
+      "HIS481H1"
+    ],
+    "cycle": [
+      [
+        "HIS394H1",
+        "HIS481H1"
+      ],
+      [
+        "HIS481H1",
+        "HIS394H1"
+      ]
+    ],
+    "edges": [
+      {
+        "source": "HIS394H1",
+        "target": "HIS481H1",
+        "mentions": [
+          {
+            "source": "HIS394H1",
+            "target": "HIS481H1",
+            "field": "prereq",
+            "literal": "HIS394H1",
+            "start": 117,
+            "end": 125,
+            "role": "credit_pool_option",
+            "scope": "inside_artsci",
+            "source_catalogues": [
+              "artsci"
+            ],
+            "urls": [
+              "https://artsci.calendar.utoronto.ca/course/HIS394H1"
+            ],
+            "detail_evidence": null,
+            "possible_current_codes": [],
+            "relation_confirmed": true,
+            "included": true,
+            "page": "https://artsci.calendar.utoronto.ca/search-courses?page=83",
+            "prior_status": "in_catalogue",
+            "clause": {
+              "role": "credit_pool_option",
+              "span": [
+                117,
+                125
+              ],
+              "path": [
+                "all",
+                "credit_from",
+                "any",
+                "course"
+              ],
+              "minimum_grade": null
+            }
+          }
+        ],
+        "prerequisite": "14.0 credits and 1.0 credit from the following: HIS319H1 , AFR370H1 , HIS322H1 1, HIS342H1 1, HIS352H1 1, HIS383Y1 , HIS394H1"
+      },
+      {
+        "source": "HIS481H1",
+        "target": "HIS394H1",
+        "mentions": [
+          {
+            "source": "HIS481H1",
+            "target": "HIS394H1",
+            "field": "prereq",
+            "literal": "HIS481H1",
+            "start": 55,
+            "end": 63,
+            "role": "option",
+            "scope": "inside_artsci",
+            "source_catalogues": [
+              "artsci"
+            ],
+            "urls": [
+              "https://artsci.calendar.utoronto.ca/course/HIS481H1"
+            ],
+            "detail_evidence": null,
+            "possible_current_codes": [],
+            "relation_confirmed": true,
+            "included": true,
+            "page": "https://artsci.calendar.utoronto.ca/search-courses?page=81",
+            "prior_status": "in_catalogue",
+            "clause": {
+              "role": "option",
+              "span": [
+                55,
+                63
+              ],
+              "path": [
+                "any",
+                "course"
+              ],
+              "minimum_grade": null
+            }
+          }
+        ],
+        "prerequisite": "HIS295Y1 / HIS297Y1 / HIS383H1 / HIS383Y1 / HIS386H1 / HIS481H1 / NEW160Y1 / NEW261Y1 / AFR351Y1 / POL301Y1 / POL361H1 or by permission from the Instructor."
+      }
+    ]
+  }
+]

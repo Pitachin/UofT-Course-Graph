@@ -1,0 +1,153 @@
+{
+  "pairs_reviewed": 2502,
+  "accepted": 1790,
+  "excluded": 1,
+  "remaining": 711,
+  "by_prior_reason": [
+    {
+      "reason": "also_listed_as_corequisite",
+      "status": "pending",
+      "pairs": 5
+    },
+    {
+      "reason": "cohort_program_or_substitution",
+      "status": "accepted",
+      "pairs": 121
+    },
+    {
+      "reason": "cohort_program_or_substitution",
+      "status": "pending",
+      "pairs": 99
+    },
+    {
+      "reason": "credit_pool_or_open_course_list",
+      "status": "accepted",
+      "pairs": 1214
+    },
+    {
+      "reason": "credit_pool_or_open_course_list",
+      "status": "pending",
+      "pairs": 279
+    },
+    {
+      "reason": "disqualified_or_reclassified_context",
+      "status": "accepted",
+      "pairs": 11
+    },
+    {
+      "reason": "grade_or_grade_scope",
+      "status": "accepted",
+      "pairs": 142
+    },
+    {
+      "reason": "grade_or_grade_scope",
+      "status": "pending",
+      "pairs": 54
+    },
+    {
+      "reason": "grouping_or_punctuation",
+      "status": "accepted",
+      "pairs": 113
+    },
+    {
+      "reason": "grouping_or_punctuation",
+      "status": "pending",
+      "pairs": 143
+    },
+    {
+      "reason": "permission_waiver_or_equivalence",
+      "status": "accepted",
+      "pairs": 125
+    },
+    {
+      "reason": "permission_waiver_or_equivalence",
+      "status": "pending",
+      "pairs": 71
+    },
+    {
+      "reason": "recommendation_timing_or_negation",
+      "status": "accepted",
+      "pairs": 46
+    },
+    {
+      "reason": "recommendation_timing_or_negation",
+      "status": "excluded",
+      "pairs": 1
+    },
+    {
+      "reason": "recommendation_timing_or_negation",
+      "status": "pending",
+      "pairs": 56
+    },
+    {
+      "reason": "self_mention_in_prose",
+      "status": "pending",
+      "pairs": 1
+    },
+    {
+      "reason": "unsupported_prose_or_annotation",
+      "status": "accepted",
+      "pairs": 18
+    },
+    {
+      "reason": "unsupported_prose_or_annotation",
+      "status": "pending",
+      "pairs": 3
+    }
+  ],
+  "remaining_by_reason": {
+    "unsupported_remaining_prose": 669,
+    "negation_recommendation_or_timing_needs_clause_review": 6,
+    "no_verified_occurrence_after_scope_check": 25,
+    "explicit_prerequisite_corequisite_conflict": 5,
+    "self_mention_only_or_invalid_precedence": 1,
+    "no_named_antecedent_in_checked_clause": 5
+  },
+  "input_sha256": {
+    "evidence/manifest.json": "8d143687fb4f80a411f163e5572d09e73951022c881e8ba8a1f0d5c1df405b65",
+    "networks/all_internal_pairs.csv": "bba62b247268fdf1b202fba17d96b65bc54509a9001cf411332fd5924c0909dd",
+    "output/courses.json": "525377e2b5c13c3435197c3c5869548e42b1789766fbd91dfdd642bf7de6f0f7",
+    "output/reference_occurrences.json": "af91a8210f18281bb22845e94499067bfd446455cf3d73c41b86856d1f3419c1"
+  },
+  "structure": {
+    "nodes": 5368,
+    "edges": 7386,
+    "isolates": 2721,
+    "isolate_pct": 50.689269746646794,
+    "weak_components": 2830,
+    "density": 0.0002563688178877542,
+    "sources": 3272,
+    "sinks": 4299,
+    "component_size_frequency": {
+      "1": 2721,
+      "2": 43,
+      "3": 15,
+      "4": 9,
+      "5": 7,
+      "6": 7,
+      "7": 4,
+      "8": 3,
+      "9": 3,
+      "10": 4,
+      "11": 1,
+      "12": 2,
+      "14": 1,
+      "15": 2,
+      "16": 1,
+      "18": 1,
+      "20": 2,
+      "27": 1,
+      "41": 1,
+      "43": 1,
+      "2020": 1
+    },
+    "lcc_nodes": 2020,
+    "lcc_edges": 6643,
+    "lcc_node_pct": 37.63040238450075,
+    "lcc_edge_pct": 89.94042783644733,
+    "is_dag": false,
+    "self_loops": 0,
+    "cyclic_components": 1,
+    "cyclic_courses": 2
+  }
+}

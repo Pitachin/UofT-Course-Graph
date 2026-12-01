@@ -1,0 +1,219 @@
+{
+  "legacy_counts": {
+    "in_no_unresolved": 7107,
+    "out_contains_unresolved": 998,
+    "in_contains_unresolved": 8,
+    "out_no_unresolved": 3
+  },
+  "internal_pairs": 8116,
+  "legacy_edges_by_reviewed_category": {
+    "mandatory": 955,
+    "alternative": 3850,
+    "unconfirmed": 1949,
+    "credit_pool_member": 255,
+    "conditional": 106
+  },
+  "all_pairs_by_category": {
+    "mandatory": 956,
+    "alternative": 4171,
+    "unconfirmed": 2502,
+    "credit_pool_member": 352,
+    "conditional": 117,
+    "non_strict_or_non_prerequisite": 18
+  },
+  "earlier_unconfirmed_by_new_category": {
+    "unconfirmed": 560,
+    "non_strict_or_non_prerequisite": 15,
+    "conditional": 12,
+    "alternative": 321,
+    "credit_pool_member": 97,
+    "mandatory": 1
+  },
+  "unconfirmed_by_reason": {
+    "unsupported_prose_or_annotation": 21,
+    "grouping_or_punctuation": 256,
+    "credit_pool_or_open_course_list": 1493,
+    "recommendation_timing_or_negation": 103,
+    "permission_waiver_or_equivalence": 196,
+    "grade_or_grade_scope": 196,
+    "cohort_program_or_substitution": 220,
+    "also_listed_as_corequisite": 5,
+    "self_mention_in_prose": 1,
+    "disqualified_or_reclassified_context": 11
+  },
+  "original_unconfirmed_by_reason_and_classification": [
+    {
+      "reason": "cohort_program_or_substitution",
+      "classification": "unconfirmed",
+      "pairs": 84
+    },
+    {
+      "reason": "credit_pool_or_open_course_list",
+      "classification": "unconfirmed",
+      "pairs": 221
+    },
+    {
+      "reason": "explicitly_not_accepted",
+      "classification": "non_strict_or_non_prerequisite",
+      "pairs": 1
+    },
+    {
+      "reason": "grade_or_grade_scope",
+      "classification": "unconfirmed",
+      "pairs": 86
+    },
+    {
+      "reason": "grouping_or_punctuation",
+      "classification": "unconfirmed",
+      "pairs": 61
+    },
+    {
+      "reason": "permission_waiver_or_equivalence",
+      "classification": "unconfirmed",
+      "pairs": 57
+    },
+    {
+      "reason": "recommendation_timing_or_negation",
+      "classification": "unconfirmed",
+      "pairs": 46
+    },
+    {
+      "reason": "self_mention_in_prose",
+      "classification": "unconfirmed",
+      "pairs": 1
+    },
+    {
+      "reason": "self_reference_is_context_only",
+      "classification": "non_strict_or_non_prerequisite",
+      "pairs": 14
+    },
+    {
+      "reason": "source_verified",
+      "classification": "alternative",
+      "pairs": 321
+    },
+    {
+      "reason": "source_verified",
+      "classification": "conditional",
+      "pairs": 12
+    },
+    {
+      "reason": "source_verified",
+      "classification": "credit_pool_member",
+      "pairs": 97
+    },
+    {
+      "reason": "source_verified",
+      "classification": "mandatory",
+      "pairs": 1
+    },
+    {
+      "reason": "unsupported_prose_or_annotation",
+      "classification": "unconfirmed",
+      "pairs": 4
+    }
+  ],
+  "reviewed_sample": {
+    "nested_and_or": 4,
+    "grade": 4,
+    "credit_pool": 3,
+    "cohort": 5,
+    "substitution": 2,
+    "negation": 1,
+    "permission": 1
+  },
+  "sample_verdicts": {
+    "agree": 8,
+    "corrected": 10,
+    "partial": 2
+  },
+  "graph_stats": {
+    "possible": {
+      "nodes": 5368,
+      "edges": 5596,
+      "isolates": 3298,
+      "isolate_pct": 61.438152011922504,
+      "weak_components": 3402,
+      "density": 0.0001942377342133594,
+      "sources": 3761,
+      "sinks": 4537,
+      "component_size_frequency": {
+        "1": 3298,
+        "2": 46,
+        "3": 13,
+        "4": 11,
+        "5": 8,
+        "6": 3,
+        "7": 4,
+        "8": 3,
+        "9": 5,
+        "10": 3,
+        "13": 1,
+        "14": 1,
+        "17": 1,
+        "18": 1,
+        "20": 2,
+        "27": 1,
+        "1581": 1
+      },
+      "lcc_nodes": 1581,
+      "lcc_edges": 5154,
+      "lcc_node_pct": 29.45230998509687,
+      "lcc_edge_pct": 92.10150107219442,
+      "is_dag": false,
+      "self_loops": 0,
+      "cyclic_components": 1,
+      "cyclic_courses": 2
+    },
+    "mandatory": {
+      "nodes": 5368,
+      "edges": 956,
+      "isolates": 4412,
+      "isolate_pct": 82.19076005961251,
+      "weak_components": 4565,
+      "density": 3.318285809649242e-05,
+      "sources": 4629,
+      "sinks": 5041,
+      "component_size_frequency": {
+        "1": 4412,
+        "2": 83,
+        "3": 24,
+        "4": 4,
+        "5": 9,
+        "6": 5,
+        "7": 2,
+        "8": 5,
+        "9": 4,
+        "10": 2,
+        "11": 2,
+        "13": 2,
+        "14": 3,
+        "19": 1,
+        "24": 1,
+        "35": 1,
+        "36": 1,
+        "37": 1,
+        "41": 1,
+        "81": 1,
+        "154": 1
+      },
+      "lcc_nodes": 154,
+      "lcc_edges": 213,
+      "lcc_node_pct": 2.8688524590163933,
+      "lcc_edge_pct": 22.280334728033473,
+      "is_dag": true,
+      "self_loops": 0,
+      "cyclic_components": 0,
+      "cyclic_courses": 0
+    }
+  },
+  "certification_methods": {
+    "independent_complete_expression": 1618,
+    "manual_membership": 9
+  },
+  "inputs_sha256": {
+    "output/courses.json": "525377e2b5c13c3435197c3c5869548e42b1789766fbd91dfdd642bf7de6f0f7",
+    "output/reference_occurrences.json": "af91a8210f18281bb22845e94499067bfd446455cf3d73c41b86856d1f3419c1",
+    "evidence/manifest.json": "8d143687fb4f80a411f163e5572d09e73951022c881e8ba8a1f0d5c1df405b65"
+  }
+}

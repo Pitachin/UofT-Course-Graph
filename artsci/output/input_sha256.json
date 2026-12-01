@@ -1,0 +1,16 @@
+{
+  "artsci/evidence/manifest.json": "8d143687fb4f80a411f163e5572d09e73951022c881e8ba8a1f0d5c1df405b65",
+  "data/uoft_structured.json": "244384ffbafb39ab4ed90a09d801dd45dc58d6477d21d37f5ed6f220ece6a12b",
+  "data/raw/art&sci_raw.json": "48fa24bfded3ac2ebcc2173638da172618f64f012be7985b330f3be42f0c9230",
+  "data/raw/daniels_raw.json": "9ed21173e879c2d0fadfd44b1fa125d7d4e37f0f18740a070f8cc47cbebb9ef0",
+  "data/raw/engineering_raw.json": "304a39a88f4fce965580df666863e0bf0b0484c4a5cd1e527ed279d78de3b518",
+  "data/raw/ischool_raw.json": "c789efb302f80e30b80b74a9f469c869659ab95e411bd03e3be74e7618192e35",
+  "data/raw/kpe_raw.json": "c21accd9fb6bb692e95bcea11c17325cc95d63cff9d57b6bf0521a1f5db9d04c",
+  "data/raw/music_raw.json": "8ae4340eca8b5053c5512c475e3a07e0d611aa79902ef639bdaadd7c5e4be828",
+  "data/raw/nursing_raw.json": "c9c89ae1c179498a0de5eb1194a31d30c7a34813f0269bbe645def11721fecb8",
+  "data/raw/oise_raw.json": "daf8fbdd621ff00d328afc01620985c27dff0606280b3f696b27ade277eca0ca",
+  "data/raw/pharmacy_raw.json": "b05760456b38f3223b9d1fe185aeab302bda798e98dd28daffe86105c0892f50",
+  "data/raw/sgs_raw.json": "9d3516bdea02953b086c1d3593d18a6ac68507828ef16ab276ffcf7e141cd27e",
+  "data/raw/utm_raw.json": "6059ea47973cd99a66b58d71c14fe271913b68e85b82b5483658ff3b05c9b277",
+  "data/raw/utsc_raw.json": "64f5223f83b633b25599b4a442b0c92127afd640f22c8a6d453ffb580cc38ad4"
+}

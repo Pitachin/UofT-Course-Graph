@@ -1,0 +1,13 @@
+code,block,block_size,stratum,block_order,title,subject_code,url,in_lcc,domain,scope_method,area,campus,level
+PHC230H1,537,1,8,402,Pharmaceutics 1,PHC,https://artsci.calendar.utoronto.ca/course/phc230h1,True,life,science_area_and_course_series,PHC,A&S catalogue,200
+PHC301H1,539,1,8,404,Molecular Pharmacology 2,PHC,https://artsci.calendar.utoronto.ca/course/phc301h1,True,life,science_area_and_course_series,PHC,A&S catalogue,300
+PHC320H1,540,1,8,375,Chemistry and Technologies in Drug Discovery,PHC,https://artsci.calendar.utoronto.ca/course/phc320h1,True,life,science_area_and_course_series,PHC,A&S catalogue,300
+PHC330H1,541,1,8,405,Pharmaceutics 2,PHC,https://artsci.calendar.utoronto.ca/course/phc330h1,True,life,science_area_and_course_series,PHC,A&S catalogue,300
+PHC340Y1,543,1,8,407,Pharmaceutical Chemistry Laboratory,PHC,https://artsci.calendar.utoronto.ca/course/phc340y1,True,life,science_area_and_course_series,PHC,A&S catalogue,300
+PHC300H1,538,1,9,403,Molecular Pharmacology 1,PHC,https://artsci.calendar.utoronto.ca/course/phc300h1,True,life,science_area_and_course_series,PHC,A&S catalogue,300
+PHC331H1,542,1,9,406,Establishing the Bioequivalence of Pharmaceutical Products,PHC,https://artsci.calendar.utoronto.ca/course/phc331h1,True,life,science_area_and_course_series,PHC,A&S catalogue,300
+PHC401H1,544,1,9,408,Drug Transport across Biological Membranes,PHC,https://artsci.calendar.utoronto.ca/course/phc401h1,True,life,science_area_and_course_series,PHC,A&S catalogue,400
+PHC420H1,545,1,9,409,Application of Medicinal Chemistry to Pharmacology,PHC,https://artsci.calendar.utoronto.ca/course/phc420h1,True,life,science_area_and_course_series,PHC,A&S catalogue,400
+PHC432H1,546,1,9,410,Nanomedicines in Oncology,PHC,https://artsci.calendar.utoronto.ca/course/phc432h1,True,life,science_area_and_course_series,PHC,A&S catalogue,400
+PHC435H1,547,1,9,411,Pharmaceutical Data Acquisition and Analysis,PHC,https://artsci.calendar.utoronto.ca/course/phc435h1,True,life,science_area_and_course_series,PHC,A&S catalogue,400
+PHC462H1,548,1,9,412,Clinical Drug Development,PHC,https://artsci.calendar.utoronto.ca/course/phc462h1,True,life,science_area_and_course_series,PHC,A&S catalogue,400

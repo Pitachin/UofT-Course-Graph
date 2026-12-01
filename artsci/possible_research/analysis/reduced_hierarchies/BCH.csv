@@ -1,0 +1,25 @@
+code,block,block_size,stratum,block_order,title,subject_code,url,in_lcc,area,campus,level
+BCH210H1,133,1,6,125,"Biochemistry I: Proteins, Lipids and Metabolism",BCH,https://artsci.calendar.utoronto.ca/course/bch210h1,True,BCH,A&S catalogue,200
+BCH242Y1,134,1,6,126,Introduction to Biochemistry,BCH,https://artsci.calendar.utoronto.ca/course/bch242y1,True,BCH,A&S catalogue,200
+BCH311H1,135,1,7,127,Biochemistry II: Nucleic Acids and Biological Information Flow,BCH,https://artsci.calendar.utoronto.ca/course/bch311h1,True,BCH,A&S catalogue,300
+BCH377H1,141,1,7,130,Biochemistry Laboratory I,BCH,https://artsci.calendar.utoronto.ca/course/bch377h1,True,BCH,A&S catalogue,300
+BCH340H1,136,1,8,128,Proteins: From Structure to Function,BCH,https://artsci.calendar.utoronto.ca/course/bch340h1,True,BCH,A&S catalogue,300
+BCH370H1,137,1,8,129,Laboratory Course in Biochemical Techniques,BCH,https://artsci.calendar.utoronto.ca/course/bch370h1,True,BCH,A&S catalogue,300
+BCH378H1,142,1,8,131,Biochemistry Laboratory II,BCH,https://artsci.calendar.utoronto.ca/course/bch378h1,True,BCH,A&S catalogue,300
+BCH373H1,138,1,9,140,Independent Research Project,BCH,https://artsci.calendar.utoronto.ca/course/bch373h1,True,BCH,A&S catalogue,300
+BCH374Y1,139,1,9,141,Research Project in Biochemistry,BCH,https://artsci.calendar.utoronto.ca/course/bch374y1,True,BCH,A&S catalogue,300
+BCH375H1,140,1,9,142,Independent Research Project,BCH,https://artsci.calendar.utoronto.ca/course/bch375h1,True,BCH,A&S catalogue,300
+BCH422H1,143,1,9,1491,"Membrane Proteins: Structure, and Function",BCH,https://artsci.calendar.utoronto.ca/course/bch422h1,True,BCH,A&S catalogue,400
+BCH426H1,144,1,9,1492,Regulation of Signalling Pathways,BCH,https://artsci.calendar.utoronto.ca/course/bch426h1,True,BCH,A&S catalogue,400
+BCH428H1,145,1,9,1087,Genomics of Microbial Communities in Human Health and Beyond,BCH,https://artsci.calendar.utoronto.ca/course/bch428h1,True,BCH,A&S catalogue,400
+BCH440H1,146,1,9,1493,Protein Homeostasis,BCH,https://artsci.calendar.utoronto.ca/course/bch440h1,True,BCH,A&S catalogue,400
+BCH444H1,147,1,9,1494,Protein Trafficking in the Secretory & Endocytic Pathways,BCH,https://artsci.calendar.utoronto.ca/course/bch444h1,True,BCH,A&S catalogue,400
+BCH445H1,148,1,9,1495,Organelles in Cell Function and Death,BCH,https://artsci.calendar.utoronto.ca/course/bch445h1,True,BCH,A&S catalogue,400
+BCH446H1,149,1,9,1496,Membrane Dynamics of the Cell Surface,BCH,https://artsci.calendar.utoronto.ca/course/bch446h1,True,BCH,A&S catalogue,400
+BCH448H1,150,1,9,1497,Structure and Function of the Nucleus,BCH,https://artsci.calendar.utoronto.ca/course/bch448h1,True,BCH,A&S catalogue,400
+BCH449H1,151,1,9,134,Medical Biochemistry,BCH,https://artsci.calendar.utoronto.ca/course/bch449h1,True,BCH,A&S catalogue,400
+BCH450H1,152,1,9,132,Antibiotics and Antibiotic Targets,BCH,https://artsci.calendar.utoronto.ca/course/bch450h1,True,BCH,A&S catalogue,400
+BCH470H1,153,1,9,1088,Independent Research Project,BCH,https://artsci.calendar.utoronto.ca/course/bch470h1,True,BCH,A&S catalogue,400
+BCH471H1,154,1,9,1089,Independent Research Project,BCH,https://artsci.calendar.utoronto.ca/course/bch471h1,True,BCH,A&S catalogue,400
+BCH473Y1,155,1,9,1090,Advanced Research Project in Biochemistry,BCH,https://artsci.calendar.utoronto.ca/course/bch473y1,True,BCH,A&S catalogue,400
+BCH478H1,156,1,9,1091,Advanced Biochemistry Laboratory,BCH,https://artsci.calendar.utoronto.ca/course/bch478h1,True,BCH,A&S catalogue,400

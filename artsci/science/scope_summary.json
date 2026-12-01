@@ -1,0 +1,32 @@
+{
+  "catalogue_courses": 5368,
+  "science_courses": 1109,
+  "excluded_courses": 4259,
+  "science_edges": 3175,
+  "boundary_edges": 1152,
+  "boundary_directions": {
+    "science_to_excluded": 1075,
+    "excluded_to_science": 77
+  },
+  "decision_counts": {
+    "outside_science_content": 3642,
+    "individual_content_review": 211,
+    "science_area_and_course_series": 898,
+    "content_exclusion": 26,
+    "variable_topic": 585,
+    "description_unavailable": 6
+  },
+  "domain_counts": {
+    "formal": 317,
+    "physical": 183,
+    "life": 437,
+    "earth_environment": 102,
+    "behavioural": 70
+  },
+  "sources_sha256": {
+    "output/courses.json": "525377e2b5c13c3435197c3c5869548e42b1789766fbd91dfdd642bf7de6f0f7",
+    "possible_research/possible.graphml": "a782a3a343f7c26b6c7303923271f6ca039a2cad5203ef4cded3a0bd5cfcdd6b",
+    "possible_research/possible_edges.csv": "fdadb7bcbbdbfa9cc5db848724bafe334a312990e741ed2bc054851c29aaea51",
+    "evidence/manifest.json": "8d143687fb4f80a411f163e5572d09e73951022c881e8ba8a1f0d5c1df405b65"
+  }
+}

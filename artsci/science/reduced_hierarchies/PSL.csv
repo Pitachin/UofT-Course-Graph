@@ -1,0 +1,31 @@
+code,block,block_size,stratum,block_order,title,subject_code,url,in_lcc,domain,scope_method,area,campus,level
+PSL300H1,595,1,5,461,Human Physiology I,PSL,https://artsci.calendar.utoronto.ca/course/psl300h1,True,life,science_area_and_course_series,PSL,A&S catalogue,300
+PSL301H1,596,1,5,476,Human Physiology II,PSL,https://artsci.calendar.utoronto.ca/course/psl301h1,True,life,science_area_and_course_series,PSL,A&S catalogue,300
+PSL350H1,600,1,7,506,Mammalian Molecular Biology,PSL,https://artsci.calendar.utoronto.ca/course/psl350h1,True,life,science_area_and_course_series,PSL,A&S catalogue,300
+PSL372H1,601,1,7,521,Mammalian Physiology Laboratory,PSL,https://artsci.calendar.utoronto.ca/course/psl372h1,True,life,science_area_and_course_series,PSL,A&S catalogue,300
+PSL201Y1,593,1,8,459,Basic Human Physiology,PSL,https://artsci.calendar.utoronto.ca/course/psl201y1,True,life,science_area_and_course_series,PSL,A&S catalogue,200
+PSL280H1,594,1,8,460,Introduction to Physiologic Adaptations of Marine Mammals,PSL,https://artsci.calendar.utoronto.ca/course/psl280h1,True,life,science_area_and_course_series,PSL,A&S catalogue,200
+PSL304H1,597,1,8,504,"Topics in Cellular, Molecular and Organismic Physiology I",PSL,https://artsci.calendar.utoronto.ca/course/psl304h1,True,life,science_area_and_course_series,PSL,A&S catalogue,300
+PSL305H1,598,1,8,505,"Topics in Cellular, Molecular and Organismic Physiology II",PSL,https://artsci.calendar.utoronto.ca/course/psl305h1,True,life,science_area_and_course_series,PSL,A&S catalogue,300
+PSL310H1,599,1,8,522,Clinical Reasoning,PSL,https://artsci.calendar.utoronto.ca/course/psl310h1,True,life,science_area_and_course_series,PSL,A&S catalogue,300
+PSL374H1,602,1,8,523,Advanced Physiology Laboratory,PSL,https://artsci.calendar.utoronto.ca/course/psl374h1,True,life,science_area_and_course_series,PSL,A&S catalogue,300
+PSL441H1,609,1,8,529,"Systems Neuroscience I: Neuroanatomy, Neurophysiology and Higher Cognition",PSL,https://artsci.calendar.utoronto.ca/course/psl441h1,True,life,science_area_and_course_series,PSL,A&S catalogue,400
+PSL378H1,603,1,9,524,Field Physiology: Marine Mammal Autopsy,PSL,https://artsci.calendar.utoronto.ca/course/psl378h1,True,life,science_area_and_course_series,PSL,A&S catalogue,300
+PSL379H0,604,1,9,617,Comparative Marine Mammal Physiology in the Field,PSL,https://artsci.calendar.utoronto.ca/course/psl379h0,True,life,science_area_and_course_series,PSL,A&S catalogue,300
+PSL404H1,605,1,9,525,Regenerative Medicine,PSL,https://artsci.calendar.utoronto.ca/course/psl404h1,True,life,science_area_and_course_series,PSL,A&S catalogue,400
+PSL424H1,606,1,9,526,Cellular and Molecular Basis of Endocrine Disorders,PSL,https://artsci.calendar.utoronto.ca/course/psl424h1,True,life,science_area_and_course_series,PSL,A&S catalogue,400
+PSL425H1,607,1,9,527,Integrative Metabolism and its Endocrine Regulation,PSL,https://artsci.calendar.utoronto.ca/course/psl425h1,True,life,science_area_and_course_series,PSL,A&S catalogue,400
+PSL432H1,608,1,9,528,Theoretical Physiology,PSL,https://artsci.calendar.utoronto.ca/course/psl432h1,True,life,science_area_and_course_series,PSL,A&S catalogue,400
+PSL442H1,610,1,9,530,Systems Neuroscience II: Sensory and Motor,PSL,https://artsci.calendar.utoronto.ca/course/psl442h1,True,life,science_area_and_course_series,PSL,A&S catalogue,400
+PSL445H1,611,1,9,531,Neuroscience: Cellular and Molecular,PSL,https://artsci.calendar.utoronto.ca/course/psl445h1,True,life,science_area_and_course_series,PSL,A&S catalogue,400
+PSL446H1,612,1,9,532,Neural Disorders,PSL,https://artsci.calendar.utoronto.ca/course/psl446h1,True,life,science_area_and_course_series,PSL,A&S catalogue,400
+PSL450H1,613,1,9,533,Mechanisms of Neural and Endocrinal Secretion,PSL,https://artsci.calendar.utoronto.ca/course/psl450h1,True,life,science_area_and_course_series,PSL,A&S catalogue,400
+PSL452H1,614,1,9,534,Membrane Physiology,PSL,https://artsci.calendar.utoronto.ca/course/psl452h1,True,life,science_area_and_course_series,PSL,A&S catalogue,400
+PSL462H1,615,1,9,535,Molecular Aspects of Cardiovascular Function,PSL,https://artsci.calendar.utoronto.ca/course/psl462h1,True,life,science_area_and_course_series,PSL,A&S catalogue,400
+PSL470H1,616,1,9,536,Cardiovascular Physiology,PSL,https://artsci.calendar.utoronto.ca/course/psl470h1,True,life,science_area_and_course_series,PSL,A&S catalogue,400
+PSL472H1,617,1,9,537,Sleep Physiology and Chronobiology,PSL,https://artsci.calendar.utoronto.ca/course/psl472h1,True,life,science_area_and_course_series,PSL,A&S catalogue,400
+PSL480H1,618,1,9,538,Diving Physiology of Marine Mammals,PSL,https://artsci.calendar.utoronto.ca/course/psl480h1,True,life,science_area_and_course_series,PSL,A&S catalogue,400
+PSL496Y1,619,1,9,539,Translational Physiology Research Project,PSL,https://artsci.calendar.utoronto.ca/course/psl496y1,True,life,science_area_and_course_series,PSL,A&S catalogue,400
+PSL497H1,620,1,9,540,Translational Physiology Research Project,PSL,https://artsci.calendar.utoronto.ca/course/psl497h1,True,life,science_area_and_course_series,PSL,A&S catalogue,400
+PSL498Y1,621,1,9,541,Project in Physiology,PSL,https://artsci.calendar.utoronto.ca/course/psl498y1,True,life,science_area_and_course_series,PSL,A&S catalogue,400
+PSL499H1,622,1,9,542,Project in Physiology,PSL,https://artsci.calendar.utoronto.ca/course/psl499h1,True,life,science_area_and_course_series,PSL,A&S catalogue,400

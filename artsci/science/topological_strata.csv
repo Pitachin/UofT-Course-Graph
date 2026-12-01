@@ -1,0 +1,719 @@
+code,block,block_size,stratum,block_order,title,subject_code,url,in_lcc,domain,scope_method,area,campus,level
+ACT240H1,0,1,6,223,Mathematics of Investment & Credit,ACT,https://artsci.calendar.utoronto.ca/course/act240h1,True,formal,science_area_and_course_series,ACT,A&S catalogue,200
+ACT245H1,1,1,7,224,Financial Principles for Actuarial Science I,ACT,https://artsci.calendar.utoronto.ca/course/act245h1,True,formal,science_area_and_course_series,ACT,A&S catalogue,200
+ACT247H1,2,1,7,225,Introductory Life Contingencies,ACT,https://artsci.calendar.utoronto.ca/course/act247h1,True,formal,science_area_and_course_series,ACT,A&S catalogue,200
+ACT348H1,3,1,8,226,Life Contingencies II,ACT,https://artsci.calendar.utoronto.ca/course/act348h1,True,formal,science_area_and_course_series,ACT,A&S catalogue,300
+ACT349H1,4,1,8,227,Corporate Finance for Actuarial Science,ACT,https://artsci.calendar.utoronto.ca/course/act349h1,True,formal,science_area_and_course_series,ACT,A&S catalogue,300
+ACT350H1,5,1,8,572,Applied Probability for Actuarial Science,ACT,https://artsci.calendar.utoronto.ca/course/act350h1,True,formal,science_area_and_course_series,ACT,A&S catalogue,300
+ACT351H1,6,1,8,228,Loss Models: From Data to Decisions,ACT,https://artsci.calendar.utoronto.ca/course/act351h1,True,formal,science_area_and_course_series,ACT,A&S catalogue,300
+ACT352H1,7,1,9,229,Statistical Methods for Actuarial Loss Models,ACT,https://artsci.calendar.utoronto.ca/course/act352h1,True,formal,science_area_and_course_series,ACT,A&S catalogue,300
+ACT370H1,8,1,9,230,Financial Principles for Actuarial Science II,ACT,https://artsci.calendar.utoronto.ca/course/act370h1,True,formal,science_area_and_course_series,ACT,A&S catalogue,300
+ACT371H1,9,1,8,573,Reserving Methods For Property & Casualty Insurance,ACT,https://artsci.calendar.utoronto.ca/course/act371h1,True,formal,science_area_and_course_series,ACT,A&S catalogue,300
+ACT372H1,10,1,9,574,Ratemaking Methods For Property & Casualty Insurance,ACT,https://artsci.calendar.utoronto.ca/course/act372h1,True,formal,science_area_and_course_series,ACT,A&S catalogue,300
+ACT455H1,11,1,9,231,Advanced Life Contingencies - Modeling and Applications,ACT,https://artsci.calendar.utoronto.ca/course/act455h1,True,formal,science_area_and_course_series,ACT,A&S catalogue,400
+ACT460H1,12,1,9,702,Stochastic Methods for Finance,ACT,https://artsci.calendar.utoronto.ca/course/act460h1,True,formal,science_area_and_course_series,ACT,A&S catalogue,400
+ACT466H1,13,1,9,232,Advanced Statistical Modeling in Property & Casualty Insurance,ACT,https://artsci.calendar.utoronto.ca/course/act466h1,True,formal,science_area_and_course_series,ACT,A&S catalogue,400
+ACT470H1,14,1,9,233,Advanced Pension Mathematics,ACT,https://artsci.calendar.utoronto.ca/course/act470h1,True,formal,science_area_and_course_series,ACT,A&S catalogue,400
+ACT473H1,15,1,9,234,Issues In Actuarial Practice,ACT,https://artsci.calendar.utoronto.ca/course/act473h1,True,formal,science_area_and_course_series,ACT,A&S catalogue,400
+ACT475H1,16,1,9,235,Insurance Products and Regulation with AXIS,ACT,https://artsci.calendar.utoronto.ca/course/act475h1,True,formal,science_area_and_course_series,ACT,A&S catalogue,400
+ANA200H1,17,1,6,1,Human Visceral Anatomy,ANA,https://artsci.calendar.utoronto.ca/course/ana200h1,True,life,science_area_and_course_series,ANA,A&S catalogue,200
+ANA300Y1,18,1,7,8,Human Anatomy and Histology,ANA,https://artsci.calendar.utoronto.ca/course/ana300y1,True,life,science_area_and_course_series,ANA,A&S catalogue,300
+ANA301H1,19,1,8,9,Human Embryology,ANA,https://artsci.calendar.utoronto.ca/course/ana301h1,True,life,science_area_and_course_series,ANA,A&S catalogue,300
+ANA411H1,20,1,9,10,Anatomy in Application: Exercise & Biomechanics,ANA,https://artsci.calendar.utoronto.ca/course/ana411h1,True,life,science_area_and_course_series,ANA,A&S catalogue,400
+ANA420H1,21,1,9,462,Anatomy of the Stem Cell Niche,ANA,https://artsci.calendar.utoronto.ca/course/ana420h1,True,life,science_area_and_course_series,ANA,A&S catalogue,400
+ANT415Y1,22,1,9,636,Laboratory in Faunal Archaeo-Osteology,ANT,https://artsci.calendar.utoronto.ca/course/ant415y1,True,life,individual_content_review,ANT,A&S catalogue,400
+APM236H1,23,1,9,254,Applications of Linear Programming,APM,https://artsci.calendar.utoronto.ca/course/apm236h1,True,formal,science_area_and_course_series,APM,A&S catalogue,200
+APM306Y1,24,1,9,255,Mathematics and Law,APM,https://artsci.calendar.utoronto.ca/course/apm306y1,True,formal,science_area_and_course_series,APM,A&S catalogue,300
+APM346H1,25,1,8,271,Partial Differential Equations,APM,https://artsci.calendar.utoronto.ca/course/apm346h1,True,formal,science_area_and_course_series,APM,A&S catalogue,300
+APM348H1,26,1,9,575,Mathematical Modelling,APM,https://artsci.calendar.utoronto.ca/course/apm348h1,True,formal,science_area_and_course_series,APM,A&S catalogue,300
+APM421H1,27,1,9,291,Mathematical Foundations of Quantum Mechanics and Quantum Information Theory,APM,https://artsci.calendar.utoronto.ca/course/apm421h1,True,formal,science_area_and_course_series,APM,A&S catalogue,400
+APM426H1,28,1,9,294,General Relativity,APM,https://artsci.calendar.utoronto.ca/course/apm426h1,True,formal,science_area_and_course_series,APM,A&S catalogue,400
+APM441H1,29,1,9,289,Asymptotic and Perturbation Methods,APM,https://artsci.calendar.utoronto.ca/course/apm441h1,True,formal,science_area_and_course_series,APM,A&S catalogue,400
+APM446H1,30,1,9,287,Applied Nonlinear Equations,APM,https://artsci.calendar.utoronto.ca/course/apm446h1,True,formal,science_area_and_course_series,APM,A&S catalogue,400
+APM461H1,31,1,9,285,Combinatorial Methods,APM,https://artsci.calendar.utoronto.ca/course/apm461h1,True,formal,science_area_and_course_series,APM,A&S catalogue,400
+APM462H1,32,1,9,265,Nonlinear Optimization,APM,https://artsci.calendar.utoronto.ca/course/apm462h1,True,formal,science_area_and_course_series,APM,A&S catalogue,400
+APM466H1,33,1,9,703,Mathematical Theory of Finance,APM,https://artsci.calendar.utoronto.ca/course/apm466h1,True,formal,science_area_and_course_series,APM,A&S catalogue,400
+ARH312Y1,34,1,8,635,Archaeological Laboratory,ARH,https://artsci.calendar.utoronto.ca/course/arh312y1,True,formal,individual_content_review,ARH,A&S catalogue,300
+AST221H1,35,1,8,381,Stars and Planets,AST,https://artsci.calendar.utoronto.ca/course/ast221h1,True,physical,science_area_and_course_series,AST,A&S catalogue,200
+AST222H1,36,1,9,382,Galaxies and Cosmology,AST,https://artsci.calendar.utoronto.ca/course/ast222h1,True,physical,science_area_and_course_series,AST,A&S catalogue,200
+AST320H1,37,1,8,2,Introduction to Astrophysics,AST,https://artsci.calendar.utoronto.ca/course/ast320h1,True,physical,science_area_and_course_series,AST,A&S catalogue,300
+AST325H1,38,1,8,3,Introduction to Practical Astronomy,AST,https://artsci.calendar.utoronto.ca/course/ast325h1,True,physical,science_area_and_course_series,AST,A&S catalogue,300
+AST326Y1,39,1,8,4,Practical Astronomy,AST,https://artsci.calendar.utoronto.ca/course/ast326y1,True,physical,science_area_and_course_series,AST,A&S catalogue,300
+AST425Y1,40,1,9,445,Research Topic in Astronomy,AST,https://artsci.calendar.utoronto.ca/course/ast425y1,True,physical,science_area_and_course_series,AST,A&S catalogue,400
+BCB330Y1,41,1,8,5,Special Project in Bioinformatics and Computational Biology,BCB,https://artsci.calendar.utoronto.ca/course/bcb330y1,True,life,science_area_and_course_series,BCB,A&S catalogue,300
+BCB410H1,42,1,9,668,Applied Bioinformatics,BCB,https://artsci.calendar.utoronto.ca/course/bcb410h1,True,life,science_area_and_course_series,BCB,A&S catalogue,400
+BCH210H1,43,1,6,19,"Biochemistry I: Proteins, Lipids and Metabolism",BCH,https://artsci.calendar.utoronto.ca/course/bch210h1,True,life,science_area_and_course_series,BCH,A&S catalogue,200
+BCH242Y1,44,1,6,20,Introduction to Biochemistry,BCH,https://artsci.calendar.utoronto.ca/course/bch242y1,True,life,science_area_and_course_series,BCH,A&S catalogue,200
+BCH311H1,45,1,7,21,Biochemistry II: Nucleic Acids and Biological Information Flow,BCH,https://artsci.calendar.utoronto.ca/course/bch311h1,True,life,science_area_and_course_series,BCH,A&S catalogue,300
+BCH340H1,46,1,8,22,Proteins: From Structure to Function,BCH,https://artsci.calendar.utoronto.ca/course/bch340h1,True,life,science_area_and_course_series,BCH,A&S catalogue,300
+BCH370H1,47,1,8,23,Laboratory Course in Biochemical Techniques,BCH,https://artsci.calendar.utoronto.ca/course/bch370h1,True,life,science_area_and_course_series,BCH,A&S catalogue,300
+BCH373H1,48,1,9,34,Independent Research Project,BCH,https://artsci.calendar.utoronto.ca/course/bch373h1,True,life,science_area_and_course_series,BCH,A&S catalogue,300
+BCH374Y1,49,1,9,35,Research Project in Biochemistry,BCH,https://artsci.calendar.utoronto.ca/course/bch374y1,True,life,science_area_and_course_series,BCH,A&S catalogue,300
+BCH375H1,50,1,9,36,Independent Research Project,BCH,https://artsci.calendar.utoronto.ca/course/bch375h1,True,life,science_area_and_course_series,BCH,A&S catalogue,300
+BCH377H1,51,1,7,24,Biochemistry Laboratory I,BCH,https://artsci.calendar.utoronto.ca/course/bch377h1,True,life,science_area_and_course_series,BCH,A&S catalogue,300
+BCH378H1,52,1,8,25,Biochemistry Laboratory II,BCH,https://artsci.calendar.utoronto.ca/course/bch378h1,True,life,science_area_and_course_series,BCH,A&S catalogue,300
+BCH422H1,53,1,9,507,"Membrane Proteins: Structure, and Function",BCH,https://artsci.calendar.utoronto.ca/course/bch422h1,True,life,science_area_and_course_series,BCH,A&S catalogue,400
+BCH426H1,54,1,9,508,Regulation of Signalling Pathways,BCH,https://artsci.calendar.utoronto.ca/course/bch426h1,True,life,science_area_and_course_series,BCH,A&S catalogue,400
+BCH428H1,55,1,9,321,Genomics of Microbial Communities in Human Health and Beyond,BCH,https://artsci.calendar.utoronto.ca/course/bch428h1,True,life,science_area_and_course_series,BCH,A&S catalogue,400
+BCH440H1,56,1,9,509,Protein Homeostasis,BCH,https://artsci.calendar.utoronto.ca/course/bch440h1,True,life,science_area_and_course_series,BCH,A&S catalogue,400
+BCH444H1,57,1,9,510,Protein Trafficking in the Secretory & Endocytic Pathways,BCH,https://artsci.calendar.utoronto.ca/course/bch444h1,True,life,science_area_and_course_series,BCH,A&S catalogue,400
+BCH445H1,58,1,9,511,Organelles in Cell Function and Death,BCH,https://artsci.calendar.utoronto.ca/course/bch445h1,True,life,science_area_and_course_series,BCH,A&S catalogue,400
+BCH446H1,59,1,9,512,Membrane Dynamics of the Cell Surface,BCH,https://artsci.calendar.utoronto.ca/course/bch446h1,True,life,science_area_and_course_series,BCH,A&S catalogue,400
+BCH448H1,60,1,9,513,Structure and Function of the Nucleus,BCH,https://artsci.calendar.utoronto.ca/course/bch448h1,True,life,science_area_and_course_series,BCH,A&S catalogue,400
+BCH449H1,61,1,9,28,Medical Biochemistry,BCH,https://artsci.calendar.utoronto.ca/course/bch449h1,True,life,science_area_and_course_series,BCH,A&S catalogue,400
+BCH450H1,62,1,9,26,Antibiotics and Antibiotic Targets,BCH,https://artsci.calendar.utoronto.ca/course/bch450h1,True,life,science_area_and_course_series,BCH,A&S catalogue,400
+BCH470H1,63,1,9,322,Independent Research Project,BCH,https://artsci.calendar.utoronto.ca/course/bch470h1,True,life,science_area_and_course_series,BCH,A&S catalogue,400
+BCH471H1,64,1,9,323,Independent Research Project,BCH,https://artsci.calendar.utoronto.ca/course/bch471h1,True,life,science_area_and_course_series,BCH,A&S catalogue,400
+BCH473Y1,65,1,9,324,Advanced Research Project in Biochemistry,BCH,https://artsci.calendar.utoronto.ca/course/bch473y1,True,life,science_area_and_course_series,BCH,A&S catalogue,400
+BCH478H1,66,1,9,325,Advanced Biochemistry Laboratory,BCH,https://artsci.calendar.utoronto.ca/course/bch478h1,True,life,science_area_and_course_series,BCH,A&S catalogue,400
+BIO120H1,67,1,3,6,Adaptation and Biodiversity,BIO,https://artsci.calendar.utoronto.ca/course/bio120h1,True,life,science_area_and_course_series,BIO,A&S catalogue,100
+BIO130H1,68,1,3,7,Molecular and Cell Biology,BIO,https://artsci.calendar.utoronto.ca/course/bio130h1,True,life,science_area_and_course_series,BIO,A&S catalogue,100
+BIO220H1,69,1,7,11,From Genomes to Ecosystems in a Changing World,BIO,https://artsci.calendar.utoronto.ca/course/bio220h1,True,life,science_area_and_course_series,BIO,A&S catalogue,200
+BIO230H1,70,1,5,27,From Genes to Organisms,BIO,https://artsci.calendar.utoronto.ca/course/bio230h1,True,life,science_area_and_course_series,BIO,A&S catalogue,200
+BIO251H1,71,1,9,12,"Form, Function and Development in Plants",BIO,https://artsci.calendar.utoronto.ca/course/bio251h1,True,life,science_area_and_course_series,BIO,A&S catalogue,200
+BIO255H1,72,1,5,13,From Genes to Organisms with Advanced Laboratory,BIO,https://artsci.calendar.utoronto.ca/course/bio255h1,True,life,science_area_and_course_series,BIO,A&S catalogue,200
+BIO260H1,73,1,6,29,Concepts in Genetics,BIO,https://artsci.calendar.utoronto.ca/course/bio260h1,True,life,science_area_and_course_series,BIO,A&S catalogue,200
+BIO270H1,74,1,5,14,Animal Physiology I,BIO,https://artsci.calendar.utoronto.ca/course/bio270h1,True,life,science_area_and_course_series,BIO,A&S catalogue,200
+BIO271H1,75,1,6,15,Animal Physiology II,BIO,https://artsci.calendar.utoronto.ca/course/bio271h1,True,life,science_area_and_course_series,BIO,A&S catalogue,200
+CHM135H1,76,1,1,16,Chemistry: Physical Principles,CHM,https://artsci.calendar.utoronto.ca/course/chm135h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,100
+CHM136H1,77,1,2,17,Introductory Organic Chemistry I,CHM,https://artsci.calendar.utoronto.ca/course/chm136h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,100
+CHM151Y1,78,1,2,18,Chemistry: The Molecular Science,CHM,https://artsci.calendar.utoronto.ca/course/chm151y1,True,physical,science_area_and_course_series,CHM,A&S catalogue,100
+CHM210H1,79,1,8,217,Chemistry of Environmental Change,CHM,https://artsci.calendar.utoronto.ca/course/chm210h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,200
+CHM217H1,80,1,8,236,Introduction to Analytical Chemistry,CHM,https://artsci.calendar.utoronto.ca/course/chm217h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,200
+CHM220H1,81,1,3,237,Physical Chemistry for Life Sciences,CHM,https://artsci.calendar.utoronto.ca/course/chm220h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,200
+CHM222H1,82,1,3,383,Introduction to Physical Chemistry,CHM,https://artsci.calendar.utoronto.ca/course/chm222h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,200
+CHM223H1,83,1,4,384,Physical Chemistry: The Molecular Viewpoint,CHM,https://artsci.calendar.utoronto.ca/course/chm223h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,200
+CHM228H1,84,1,3,238,Mathematical Methods for Chemical Sciences,CHM,https://artsci.calendar.utoronto.ca/course/chm228h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,200
+CHM229H1,85,1,9,239,Data Analysis in Chemistry,CHM,https://artsci.calendar.utoronto.ca/course/chm229h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,200
+CHM236H1,86,1,6,30,Introductory Inorganic Chemistry I,CHM,https://artsci.calendar.utoronto.ca/course/chm236h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,200
+CHM237H1,87,1,7,31,Introductory Inorganic Chemistry II,CHM,https://artsci.calendar.utoronto.ca/course/chm237h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,200
+CHM247H1,88,1,7,32,Introductory Organic Chemistry II,CHM,https://artsci.calendar.utoronto.ca/course/chm247h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,200
+CHM249H1,89,1,7,33,Organic Chemistry,CHM,https://artsci.calendar.utoronto.ca/course/chm249h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,200
+CHM295H1,90,1,9,240,Research Experience in Chemistry,CHM,https://artsci.calendar.utoronto.ca/course/chm295h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,200
+CHM310H1,91,1,8,241,Environmental Fate and Toxicity of Organic Contaminants,CHM,https://artsci.calendar.utoronto.ca/course/chm310h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,300
+CHM326H1,92,1,8,385,Introductory Quantum Mechanics and Spectroscopy,CHM,https://artsci.calendar.utoronto.ca/course/chm326h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,300
+CHM328H1,93,1,8,386,Modern Physical Chemistry,CHM,https://artsci.calendar.utoronto.ca/course/chm328h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,300
+CHM338H1,94,1,8,37,Intermediate Inorganic Chemistry,CHM,https://artsci.calendar.utoronto.ca/course/chm338h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,300
+CHM342H1,95,1,8,38,"Synthetic Organic Chemistry: Fundamental Principles, Methods and Applications in Pharmaceutical and Natural Product Synthesis",CHM,https://artsci.calendar.utoronto.ca/course/chm342h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,300
+CHM343H1,96,1,8,39,Organic Synthesis Techniques,CHM,https://artsci.calendar.utoronto.ca/course/chm343h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,300
+CHM347H1,97,1,8,40,Organic Chemistry of Biological Compounds,CHM,https://artsci.calendar.utoronto.ca/course/chm347h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,300
+CHM348H1,98,1,8,41,Organic Reaction Mechanisms,CHM,https://artsci.calendar.utoronto.ca/course/chm348h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,300
+CHM355H1,99,1,8,387,Introduction to Inorganic and Polymer Materials Chemistry,CHM,https://artsci.calendar.utoronto.ca/course/chm355h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,300
+CHM379H1,100,1,9,42,Biomolecular Chemistry,CHM,https://artsci.calendar.utoronto.ca/course/chm379h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,300
+CHM410H1,101,1,9,242,Analytical Environmental Chemistry,CHM,https://artsci.calendar.utoronto.ca/course/chm410h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,400
+CHM414H1,102,1,9,388,Biosensors and Chemical Sensors,CHM,https://artsci.calendar.utoronto.ca/course/chm414h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,400
+CHM415H1,103,1,9,389,Topics in Atmospheric Chemistry,CHM,https://artsci.calendar.utoronto.ca/course/chm415h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,400
+CHM423H1,104,1,9,390,Applications of Quantum Mechanics,CHM,https://artsci.calendar.utoronto.ca/course/chm423h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,400
+CHM427H1,105,1,9,391,Statistical Mechanics,CHM,https://artsci.calendar.utoronto.ca/course/chm427h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,400
+CHM432H1,106,1,9,43,Organometallic Chemistry and Catalysis,CHM,https://artsci.calendar.utoronto.ca/course/chm432h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,400
+CHM437H1,107,1,9,44,Bioinorganic Chemistry,CHM,https://artsci.calendar.utoronto.ca/course/chm437h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,400
+CHM440H1,108,1,9,45,Advanced Synthetic Organic Chemistry: Synthetic Methods and Applications from the Pharmaceutical and Biotech Sectors,CHM,https://artsci.calendar.utoronto.ca/course/chm440h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,400
+CHM441H1,109,1,9,46,Spectroscopic Analysis in Organic Chemistry,CHM,https://artsci.calendar.utoronto.ca/course/chm441h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,400
+CHM443H1,110,1,9,392,Physical Organic Chemistry,CHM,https://artsci.calendar.utoronto.ca/course/chm443h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,400
+CHM447H1,111,1,9,47,Bio-organic Chemistry,CHM,https://artsci.calendar.utoronto.ca/course/chm447h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,400
+CHM455H1,112,1,9,393,Advanced Materials Chemistry,CHM,https://artsci.calendar.utoronto.ca/course/chm455h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,400
+CHM456H1,113,1,9,394,Organic Materials Chemistry,CHM,https://artsci.calendar.utoronto.ca/course/chm456h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,400
+CHM457H1,114,1,9,395,Polymer Chemistry,CHM,https://artsci.calendar.utoronto.ca/course/chm457h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,400
+CHM458H1,115,1,9,396,"Soft Materials for Life, Energy, and the Environment",CHM,https://artsci.calendar.utoronto.ca/course/chm458h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,400
+CHM479H1,116,1,9,48,Biological Chemistry,CHM,https://artsci.calendar.utoronto.ca/course/chm479h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,400
+CJH332H1,117,1,7,463,Cellular and Molecular Neurobiology of the Synapse,CJH,https://artsci.calendar.utoronto.ca/course/cjh332h1,True,life,individual_content_review,CJH,A&S catalogue,300
+COG250Y1,118,1,3,49,Introduction to Cognitive Science,COG,https://artsci.calendar.utoronto.ca/course/cog250y1,True,behavioural,individual_content_review,COG,A&S catalogue,200
+COG260H1,119,1,8,66,"Data, Computation, and the Mind",COG,https://artsci.calendar.utoronto.ca/course/cog260h1,True,formal,individual_content_review,COG,A&S catalogue,200
+COG341H1,120,1,8,550,"Issues in Cognitive Science I: Attention, Perception, and Consciousness",COG,https://artsci.calendar.utoronto.ca/course/cog341h1,True,behavioural,individual_content_review,COG,A&S catalogue,300
+COG342H1,121,1,9,551,"Issues in Cognitive Science II: Concepts, Theories of Mind, and Cognitive Evolution",COG,https://artsci.calendar.utoronto.ca/course/cog342h1,True,behavioural,individual_content_review,COG,A&S catalogue,300
+COG403H1,122,1,9,219,Seminar in Cognitive Science,COG,https://artsci.calendar.utoronto.ca/course/cog403h1,True,behavioural,individual_content_review,COG,A&S catalogue,400
+CSB280H1,123,1,8,50,Data Science for Cell and Systems Biology,CSB,https://artsci.calendar.utoronto.ca/course/csb280h1,True,life,science_area_and_course_series,CSB,A&S catalogue,200
+CSB325H1,124,1,8,51,Endocrine Physiology,CSB,https://artsci.calendar.utoronto.ca/course/csb325h1,True,life,science_area_and_course_series,CSB,A&S catalogue,300
+CSB327H1,125,1,9,52,Extracellular Matrix Dynamics and Associated Pathologies,CSB,https://artsci.calendar.utoronto.ca/course/csb327h1,True,life,science_area_and_course_series,CSB,A&S catalogue,300
+CSB328H1,126,1,8,137,Animal Developmental Biology,CSB,https://artsci.calendar.utoronto.ca/course/csb328h1,True,life,science_area_and_course_series,CSB,A&S catalogue,300
+CSB329H1,127,1,8,53,Stem Cell Biology: Developmental Models and Cell-based Therapeutics,CSB,https://artsci.calendar.utoronto.ca/course/csb329h1,True,life,science_area_and_course_series,CSB,A&S catalogue,300
+CSB330H1,128,1,8,138,Techniques in Molecular and Cell Biology,CSB,https://artsci.calendar.utoronto.ca/course/csb330h1,True,life,science_area_and_course_series,CSB,A&S catalogue,300
+CSB331H1,129,1,8,54,Advanced Cell Biology,CSB,https://artsci.calendar.utoronto.ca/course/csb331h1,True,life,science_area_and_course_series,CSB,A&S catalogue,300
+CSB334H1,130,1,9,477,Methods and Analysis in Behavioral Neuroscience,CSB,https://artsci.calendar.utoronto.ca/course/csb334h1,True,life,science_area_and_course_series,CSB,A&S catalogue,300
+CSB340H1,131,1,8,139,Plant Development,CSB,https://artsci.calendar.utoronto.ca/course/csb340h1,True,life,science_area_and_course_series,CSB,A&S catalogue,300
+CSB343H1,132,1,8,478,Animal Energetics,CSB,https://artsci.calendar.utoronto.ca/course/csb343h1,True,life,science_area_and_course_series,CSB,A&S catalogue,300
+CSB345H1,133,1,9,479,Introductory Biology of Sleep,CSB,https://artsci.calendar.utoronto.ca/course/csb345h1,True,life,science_area_and_course_series,CSB,A&S catalogue,300
+CSB346H1,134,1,9,480,Neurobiology of Respiration,CSB,https://artsci.calendar.utoronto.ca/course/csb346h1,True,life,science_area_and_course_series,CSB,A&S catalogue,300
+CSB348H1,135,1,9,55,Laboratory in Comparative Animal Physiology,CSB,https://artsci.calendar.utoronto.ca/course/csb348h1,True,life,science_area_and_course_series,CSB,A&S catalogue,300
+CSB349H1,136,1,7,140,Eukaryotic Gene Expression,CSB,https://artsci.calendar.utoronto.ca/course/csb349h1,True,life,science_area_and_course_series,CSB,A&S catalogue,300
+CSB350H1,137,1,8,56,Laboratory in Molecular Plant Biology,CSB,https://artsci.calendar.utoronto.ca/course/csb350h1,True,life,science_area_and_course_series,CSB,A&S catalogue,300
+CSB352H1,138,1,8,141,Bioinformatic Methods,CSB,https://artsci.calendar.utoronto.ca/course/csb352h1,True,life,science_area_and_course_series,CSB,A&S catalogue,300
+CSB353H1,139,1,9,57,Plant-Microorganism Interactions and Plant Immunity,CSB,https://artsci.calendar.utoronto.ca/course/csb353h1,True,life,science_area_and_course_series,CSB,A&S catalogue,300
+CSB360H1,140,1,9,142,Genetic Foundation of Molecular Biology,CSB,https://artsci.calendar.utoronto.ca/course/csb360h1,True,life,science_area_and_course_series,CSB,A&S catalogue,300
+CSB397Y0,141,1,8,58,Research Abroad in Cell & Systems Biology,CSB,https://artsci.calendar.utoronto.ca/course/csb397y0,True,life,science_area_and_course_series,CSB,A&S catalogue,300
+CSB426H1,142,1,9,59,Physiology of Stress and Reproduction,CSB,https://artsci.calendar.utoronto.ca/course/csb426h1,True,life,science_area_and_course_series,CSB,A&S catalogue,400
+CSB427H1,143,1,9,340,Drosophila as a Model in Cancer Research,CSB,https://artsci.calendar.utoronto.ca/course/csb427h1,True,life,science_area_and_course_series,CSB,A&S catalogue,400
+CSB428H1,144,1,9,464,Cytoskeletal Networks of the Cell,CSB,https://artsci.calendar.utoronto.ca/course/csb428h1,True,life,science_area_and_course_series,CSB,A&S catalogue,400
+CSB429H1,145,1,9,326,Germ Cell Biology,CSB,https://artsci.calendar.utoronto.ca/course/csb429h1,True,life,science_area_and_course_series,CSB,A&S catalogue,400
+CSB430H1,146,1,9,468,Neurogenesis,CSB,https://artsci.calendar.utoronto.ca/course/csb430h1,True,life,science_area_and_course_series,CSB,A&S catalogue,400
+CSB431H1,147,1,9,143,Evolution and Development: Gastrulation,CSB,https://artsci.calendar.utoronto.ca/course/csb431h1,True,life,science_area_and_course_series,CSB,A&S catalogue,400
+CSB432H1,148,1,9,465,Advanced Topics in Cellular Neurophysiology,CSB,https://artsci.calendar.utoronto.ca/course/csb432h1,True,life,science_area_and_course_series,CSB,A&S catalogue,400
+CSB434H1,149,1,9,466,Advanced Methods in Systems Neuroscience,CSB,https://artsci.calendar.utoronto.ca/course/csb434h1,True,life,science_area_and_course_series,CSB,A&S catalogue,400
+CSB435H1,150,1,9,327,Regulatory Networks and Systems in Molecular Biology,CSB,https://artsci.calendar.utoronto.ca/course/csb435h1,True,life,science_area_and_course_series,CSB,A&S catalogue,400
+CSB445H1,151,1,9,481,Sleep Biology in Health and Disease,CSB,https://artsci.calendar.utoronto.ca/course/csb445h1,True,life,science_area_and_course_series,CSB,A&S catalogue,400
+CSB447H1,152,1,9,482,Living Without Oxygen: Microbes to Mammals,CSB,https://artsci.calendar.utoronto.ca/course/csb447h1,True,life,science_area_and_course_series,CSB,A&S catalogue,400
+CSB450H1,153,1,9,60,Proteomics in Systems Biology,CSB,https://artsci.calendar.utoronto.ca/course/csb450h1,True,life,science_area_and_course_series,CSB,A&S catalogue,400
+CSB451H1,154,1,9,144,Seminar in Plant Cell Biology,CSB,https://artsci.calendar.utoronto.ca/course/csb451h1,True,life,science_area_and_course_series,CSB,A&S catalogue,400
+CSB452H1,155,1,9,328,Molecular Interactions Between Plants and Microorganisms,CSB,https://artsci.calendar.utoronto.ca/course/csb452h1,True,life,science_area_and_course_series,CSB,A&S catalogue,400
+CSB453H1,156,1,9,329,Topics in Cell and Developmental Biology: Biology of Adherens Junctions,CSB,https://artsci.calendar.utoronto.ca/course/csb453h1,True,life,science_area_and_course_series,CSB,A&S catalogue,400
+CSB454H1,157,1,9,330,Pathogenic Effector Biology,CSB,https://artsci.calendar.utoronto.ca/course/csb454h1,True,life,science_area_and_course_series,CSB,A&S catalogue,400
+CSB457H1,158,1,9,331,Post-transcriptional Gene Regulation,CSB,https://artsci.calendar.utoronto.ca/course/csb457h1,True,life,science_area_and_course_series,CSB,A&S catalogue,400
+CSB458H1,159,1,9,332,Epigenetics,CSB,https://artsci.calendar.utoronto.ca/course/csb458h1,True,life,science_area_and_course_series,CSB,A&S catalogue,400
+CSB459H1,160,1,9,333,Plant Molecular Biology and Biotechnology,CSB,https://artsci.calendar.utoronto.ca/course/csb459h1,True,life,science_area_and_course_series,CSB,A&S catalogue,400
+CSB460H1,161,1,9,334,Plant Signal Transduction,CSB,https://artsci.calendar.utoronto.ca/course/csb460h1,True,life,science_area_and_course_series,CSB,A&S catalogue,400
+CSB471H1,162,1,9,685,Foundational Discoveries in Genome Biology and Bioinformatics: AlphaFold2 and its implications,CSB,https://artsci.calendar.utoronto.ca/course/csb471h1,True,life,science_area_and_course_series,CSB,A&S catalogue,400
+CSB472H1,163,1,8,61,Computational Genomics and Bioinformatics,CSB,https://artsci.calendar.utoronto.ca/course/csb472h1,True,life,science_area_and_course_series,CSB,A&S catalogue,400
+CSB474H1,164,1,9,145,Methods in Genomics and Proteomics,CSB,https://artsci.calendar.utoronto.ca/course/csb474h1,True,life,science_area_and_course_series,CSB,A&S catalogue,400
+CSB475H1,165,1,9,335,Plant Metabolomics,CSB,https://artsci.calendar.utoronto.ca/course/csb475h1,True,life,science_area_and_course_series,CSB,A&S catalogue,400
+CSB483H1,166,1,9,146,Seminar in Development,CSB,https://artsci.calendar.utoronto.ca/course/csb483h1,True,life,science_area_and_course_series,CSB,A&S catalogue,400
+CSB490H1,167,1,9,147,Team-Based Learning: Current Topics in Cell and Molecular Biology,CSB,https://artsci.calendar.utoronto.ca/course/csb490h1,True,life,science_area_and_course_series,CSB,A&S catalogue,400
+CSB491H1,168,1,9,148,Team-Based Research: Research in Cell and Molecular Biology,CSB,https://artsci.calendar.utoronto.ca/course/csb491h1,True,life,science_area_and_course_series,CSB,A&S catalogue,400
+CSB492H1,169,1,9,149,Advanced Topics in Cell and Systems Biology,CSB,https://artsci.calendar.utoronto.ca/course/csb492h1,True,life,science_area_and_course_series,CSB,A&S catalogue,400
+CSC108H1,170,1,3,62,Introduction to Computer Programming,CSC,https://artsci.calendar.utoronto.ca/course/csc108h1,True,formal,science_area_and_course_series,CSC,A&S catalogue,100
+CSC110Y1,171,1,3,63,Foundations of Computer Science I,CSC,https://artsci.calendar.utoronto.ca/course/csc110y1,True,formal,science_area_and_course_series,CSC,A&S catalogue,100
+CSC111H1,172,1,4,64,Foundations of Computer Science II,CSC,https://artsci.calendar.utoronto.ca/course/csc111h1,True,formal,science_area_and_course_series,CSC,A&S catalogue,100
+CSC148H1,173,1,4,65,Introduction to Computer Science,CSC,https://artsci.calendar.utoronto.ca/course/csc148h1,True,formal,science_area_and_course_series,CSC,A&S catalogue,100
+CSC165H1,174,1,5,67,Mathematical Expression and Reasoning for Computer Science,CSC,https://artsci.calendar.utoronto.ca/course/csc165h1,True,formal,science_area_and_course_series,CSC,A&S catalogue,100
+CSC207H1,175,1,6,68,Software Design,CSC,https://artsci.calendar.utoronto.ca/course/csc207h1,True,formal,science_area_and_course_series,CSC,A&S catalogue,200
+CSC209H1,176,1,7,69,Software Tools and Systems Programming,CSC,https://artsci.calendar.utoronto.ca/course/csc209h1,True,formal,science_area_and_course_series,CSC,A&S catalogue,200
+CSC236H1,177,1,6,70,Introduction to the Theory of Computation,CSC,https://artsci.calendar.utoronto.ca/course/csc236h1,True,formal,science_area_and_course_series,CSC,A&S catalogue,200
+CSC240H1,178,1,6,71,Enriched Introduction to the Theory of Computation,CSC,https://artsci.calendar.utoronto.ca/course/csc240h1,True,formal,science_area_and_course_series,CSC,A&S catalogue,200
+CSC258H1,179,1,7,72,Computer Organization,CSC,https://artsci.calendar.utoronto.ca/course/csc258h1,True,formal,science_area_and_course_series,CSC,A&S catalogue,200
+CSC263H1,180,1,7,660,Data Structures and Analysis,CSC,https://artsci.calendar.utoronto.ca/course/csc263h1,True,formal,science_area_and_course_series,CSC,A&S catalogue,200
+CSC265H1,181,1,7,73,Enriched Data Structures and Analysis,CSC,https://artsci.calendar.utoronto.ca/course/csc265h1,True,formal,science_area_and_course_series,CSC,A&S catalogue,200
+CSC271H1,182,1,9,74,Computational Principles and Methods for Data Science,CSC,https://artsci.calendar.utoronto.ca/course/csc271h1,True,formal,science_area_and_course_series,CSC,A&S catalogue,200
+CSC301H1,183,1,8,75,Introduction to Software Engineering,CSC,https://artsci.calendar.utoronto.ca/course/csc301h1,True,formal,science_area_and_course_series,CSC,A&S catalogue,300
+CSC302H1,184,1,9,76,Engineering Large Software Systems,CSC,https://artsci.calendar.utoronto.ca/course/csc302h1,True,formal,science_area_and_course_series,CSC,A&S catalogue,300
+CSC303H1,185,1,9,661,Social and Information Networks,CSC,https://artsci.calendar.utoronto.ca/course/csc303h1,True,formal,science_area_and_course_series,CSC,A&S catalogue,300
+CSC304H1,186,1,9,662,Algorithmic Game Theory and Mechanism Design,CSC,https://artsci.calendar.utoronto.ca/course/csc304h1,True,formal,science_area_and_course_series,CSC,A&S catalogue,300
+CSC308H1,187,1,9,77,Technology Leadership,CSC,https://artsci.calendar.utoronto.ca/course/csc308h1,True,formal,science_area_and_course_series,CSC,A&S catalogue,300
+CSC309H1,188,1,9,78,Programming on the Web,CSC,https://artsci.calendar.utoronto.ca/course/csc309h1,True,formal,science_area_and_course_series,CSC,A&S catalogue,300
+CSC310H1,189,1,9,663,Information Theory,CSC,https://artsci.calendar.utoronto.ca/course/csc310h1,True,formal,science_area_and_course_series,CSC,A&S catalogue,300
+CSC311H1,190,1,8,664,Introduction to Machine Learning,CSC,https://artsci.calendar.utoronto.ca/course/csc311h1,True,formal,science_area_and_course_series,CSC,A&S catalogue,300
+CSC316H1,191,1,9,79,Data Visualization: Foundations and Advanced Programming,CSC,https://artsci.calendar.utoronto.ca/course/csc316h1,True,formal,science_area_and_course_series,CSC,A&S catalogue,300
+CSC317H1,192,1,8,266,Computer Graphics,CSC,https://artsci.calendar.utoronto.ca/course/csc317h1,True,formal,science_area_and_course_series,CSC,A&S catalogue,300
+CSC318H1,193,1,8,80,The Design of Interactive Computational Media,CSC,https://artsci.calendar.utoronto.ca/course/csc318h1,True,formal,science_area_and_course_series,CSC,A&S catalogue,300
+CSC320H1,194,1,8,665,Introduction to Visual Computing,CSC,https://artsci.calendar.utoronto.ca/course/csc320h1,True,formal,science_area_and_course_series,CSC,A&S catalogue,300
+CSC324H1,195,1,8,666,Principles of Programming Languages,CSC,https://artsci.calendar.utoronto.ca/course/csc324h1,True,formal,science_area_and_course_series,CSC,A&S catalogue,300
+CSC336H1,196,1,8,256,Numerical Methods,CSC,https://artsci.calendar.utoronto.ca/course/csc336h1,True,formal,science_area_and_course_series,CSC,A&S catalogue,300
+CSC343H1,197,1,7,248,Introduction to Databases,CSC,https://artsci.calendar.utoronto.ca/course/csc343h1,True,formal,science_area_and_course_series,CSC,A&S catalogue,300
+CSC364H1,198,1,9,81,Foundations of Computer Security,CSC,https://artsci.calendar.utoronto.ca/course/csc364h1,True,formal,science_area_and_course_series,CSC,A&S catalogue,300
+CSC367H1,199,1,9,82,Parallel Programming,CSC,https://artsci.calendar.utoronto.ca/course/csc367h1,True,formal,science_area_and_course_series,CSC,A&S catalogue,300
+CSC368H1,200,1,9,83,Computer Architecture,CSC,https://artsci.calendar.utoronto.ca/course/csc368h1,True,formal,science_area_and_course_series,CSC,A&S catalogue,300
+CSC369H1,201,1,8,84,Operating Systems,CSC,https://artsci.calendar.utoronto.ca/course/csc369h1,True,formal,science_area_and_course_series,CSC,A&S catalogue,300
+CSC373H1,202,1,8,667,"Algorithm Design, Analysis & Complexity",CSC,https://artsci.calendar.utoronto.ca/course/csc373h1,True,formal,science_area_and_course_series,CSC,A&S catalogue,300
+CSC374H1,203,1,9,669,Introduction to Quantum Computing,CSC,https://artsci.calendar.utoronto.ca/course/csc374h1,True,formal,science_area_and_course_series,CSC,A&S catalogue,300
+CSC384H1,204,1,8,670,Introduction to Artificial Intelligence,CSC,https://artsci.calendar.utoronto.ca/course/csc384h1,True,formal,science_area_and_course_series,CSC,A&S catalogue,300
+CSC385H1,205,1,9,85,Microprocessor Systems,CSC,https://artsci.calendar.utoronto.ca/course/csc385h1,True,formal,science_area_and_course_series,CSC,A&S catalogue,300
+CSC401H1,206,1,9,671,Natural Language Computing,CSC,https://artsci.calendar.utoronto.ca/course/csc401h1,True,formal,science_area_and_course_series,CSC,A&S catalogue,400
+CSC404H1,207,1,9,672,Introduction to Video Game Design,CSC,https://artsci.calendar.utoronto.ca/course/csc404h1,True,formal,science_area_and_course_series,CSC,A&S catalogue,400
+CSC410H1,208,1,9,86,Software Testing and Verification,CSC,https://artsci.calendar.utoronto.ca/course/csc410h1,True,formal,science_area_and_course_series,CSC,A&S catalogue,400
+CSC412H1,209,1,9,697,Probabilistic Learning and Reasoning,CSC,https://artsci.calendar.utoronto.ca/course/csc412h1,True,formal,science_area_and_course_series,CSC,A&S catalogue,400
+CSC413H1,210,1,9,698,Neural Networks and Deep Learning,CSC,https://artsci.calendar.utoronto.ca/course/csc413h1,True,formal,science_area_and_course_series,CSC,A&S catalogue,400
+CSC417H1,211,1,8,267,Physics-Based Animation,CSC,https://artsci.calendar.utoronto.ca/course/csc417h1,True,formal,science_area_and_course_series,CSC,A&S catalogue,400
+CSC419H1,212,1,8,268,Geometry Processing,CSC,https://artsci.calendar.utoronto.ca/course/csc419h1,True,formal,science_area_and_course_series,CSC,A&S catalogue,400
+CSC420H1,213,1,9,699,Introduction to Image Understanding,CSC,https://artsci.calendar.utoronto.ca/course/csc420h1,True,formal,science_area_and_course_series,CSC,A&S catalogue,400
+CSC428H1,214,1,9,673,Human-Computer Interaction,CSC,https://artsci.calendar.utoronto.ca/course/csc428h1,True,formal,science_area_and_course_series,CSC,A&S catalogue,400
+CSC436H1,215,1,9,257,Numerical Algorithms,CSC,https://artsci.calendar.utoronto.ca/course/csc436h1,True,formal,science_area_and_course_series,CSC,A&S catalogue,400
+CSC438H1,216,1,9,674,Computability and Logic,CSC,https://artsci.calendar.utoronto.ca/course/csc438h1,True,formal,science_area_and_course_series,CSC,A&S catalogue,400
+CSC443H1,217,1,9,675,Database System Technology,CSC,https://artsci.calendar.utoronto.ca/course/csc443h1,True,formal,science_area_and_course_series,CSC,A&S catalogue,400
+CSC448H1,218,1,9,676,Formal Languages and Automata,CSC,https://artsci.calendar.utoronto.ca/course/csc448h1,True,formal,science_area_and_course_series,CSC,A&S catalogue,400
+CSC457H1,219,1,9,677,Principles of Computer Networks,CSC,https://artsci.calendar.utoronto.ca/course/csc457h1,True,formal,science_area_and_course_series,CSC,A&S catalogue,400
+CSC458H1,220,1,9,678,Computer Networking Systems,CSC,https://artsci.calendar.utoronto.ca/course/csc458h1,True,formal,science_area_and_course_series,CSC,A&S catalogue,400
+CSC463H1,221,1,8,87,Computational Complexity and Computability,CSC,https://artsci.calendar.utoronto.ca/course/csc463h1,True,formal,science_area_and_course_series,CSC,A&S catalogue,400
+CSC465H1,222,1,9,274,Formal Methods in Software Design,CSC,https://artsci.calendar.utoronto.ca/course/csc465h1,True,formal,science_area_and_course_series,CSC,A&S catalogue,400
+CSC466H1,223,1,9,269,Numerical Methods for Optimization Problems,CSC,https://artsci.calendar.utoronto.ca/course/csc466h1,True,formal,science_area_and_course_series,CSC,A&S catalogue,400
+CSC469H1,224,1,9,88,Operating Systems Design and Implementation,CSC,https://artsci.calendar.utoronto.ca/course/csc469h1,True,formal,science_area_and_course_series,CSC,A&S catalogue,400
+CSC473H1,225,1,9,679,Advanced Algorithm Design,CSC,https://artsci.calendar.utoronto.ca/course/csc473h1,True,formal,science_area_and_course_series,CSC,A&S catalogue,400
+CSC485H1,226,1,9,680,Computational Linguistics,CSC,https://artsci.calendar.utoronto.ca/course/csc485h1,True,formal,science_area_and_course_series,CSC,A&S catalogue,400
+CSC486H1,227,1,9,681,Knowledge Representation and Reasoning,CSC,https://artsci.calendar.utoronto.ca/course/csc486h1,True,formal,science_area_and_course_series,CSC,A&S catalogue,400
+CSC488H1,228,1,9,682,Compilers and Interpreters,CSC,https://artsci.calendar.utoronto.ca/course/csc488h1,True,formal,science_area_and_course_series,CSC,A&S catalogue,400
+CTA200H1,229,1,9,397,Computational Astrophysics,CTA,https://artsci.calendar.utoronto.ca/course/cta200h1,True,physical,science_area_and_course_series,CTA,A&S catalogue,200
+CTA299H1,230,1,9,398,Research Opportunity Program,CTA,https://artsci.calendar.utoronto.ca/course/cta299h1,True,physical,science_area_and_course_series,CTA,A&S catalogue,200
+CTA299Y1,231,1,9,399,Research Opportunity Program,CTA,https://artsci.calendar.utoronto.ca/course/cta299y1,True,physical,science_area_and_course_series,CTA,A&S catalogue,200
+CTA495Y1,232,1,9,438,Independent Topics in Astrophysics,CTA,https://artsci.calendar.utoronto.ca/course/cta495y1,True,physical,science_area_and_course_series,CTA,A&S catalogue,400
+ECO220Y1,233,1,7,243,Introduction to Data Analysis and Applied Econometrics,ECO,https://artsci.calendar.utoronto.ca/course/eco220y1,True,formal,individual_content_review,ECO,A&S catalogue,200
+ECO225H1,234,1,9,244,Big-Data Tools for Economists,ECO,https://artsci.calendar.utoronto.ca/course/eco225h1,True,formal,individual_content_review,ECO,A&S catalogue,200
+ECO227Y1,235,1,6,220,Foundations of Econometrics,ECO,https://artsci.calendar.utoronto.ca/course/eco227y1,True,formal,individual_content_review,ECO,A&S catalogue,200
+ECO372H1,236,1,8,580,Data Analysis and Applied Econometrics in Practice,ECO,https://artsci.calendar.utoronto.ca/course/eco372h1,True,formal,individual_content_review,ECO,A&S catalogue,300
+ECO374H1,237,1,8,581,Forecasting and Time Series Econometrics,ECO,https://artsci.calendar.utoronto.ca/course/eco374h1,True,formal,individual_content_review,ECO,A&S catalogue,300
+ECO375H1,238,1,8,582,Applied Econometrics I,ECO,https://artsci.calendar.utoronto.ca/course/eco375h1,True,formal,individual_content_review,ECO,A&S catalogue,300
+ECO462H1,239,1,9,583,Financial Econometrics,ECO,https://artsci.calendar.utoronto.ca/course/eco462h1,True,formal,individual_content_review,ECO,A&S catalogue,400
+ECO475H1,240,1,9,584,Applied Econometrics II,ECO,https://artsci.calendar.utoronto.ca/course/eco475h1,True,formal,individual_content_review,ECO,A&S catalogue,400
+ECO482H1,241,1,9,585,Machine Learning Applications in Macroeconomic Finance,ECO,https://artsci.calendar.utoronto.ca/course/eco482h1,True,formal,individual_content_review,ECO,A&S catalogue,400
+ECO489H1,242,1,9,586,Big-Data Tools for Economists,ECO,https://artsci.calendar.utoronto.ca/course/eco489h1,True,formal,individual_content_review,ECO,A&S catalogue,400
+EEB125H1,243,1,8,89,Introductory Computation and Data Science for the Life Sciences,EEB,https://artsci.calendar.utoronto.ca/course/eeb125h1,True,life,science_area_and_course_series,EEB,A&S catalogue,100
+EEB225H1,244,1,4,90,Biostatistics for Biological Sciences,EEB,https://artsci.calendar.utoronto.ca/course/eeb225h1,True,life,science_area_and_course_series,EEB,A&S catalogue,200
+EEB240H1,245,1,8,91,Environmental Biology: From Organisms to Ecosystems,EEB,https://artsci.calendar.utoronto.ca/course/eeb240h1,True,life,science_area_and_course_series,EEB,A&S catalogue,200
+EEB255H1,246,1,8,92,Essentials of Biodiversity Science and Conservation Biology,EEB,https://artsci.calendar.utoronto.ca/course/eeb255h1,True,life,science_area_and_course_series,EEB,A&S catalogue,200
+EEB263H1,247,1,8,93,Comparative Vertebrate Anatomy,EEB,https://artsci.calendar.utoronto.ca/course/eeb263h1,True,life,science_area_and_course_series,EEB,A&S catalogue,200
+EEB266H1,248,1,8,94,Animal Diversity: Invertebrates,EEB,https://artsci.calendar.utoronto.ca/course/eeb266h1,True,life,science_area_and_course_series,EEB,A&S catalogue,200
+EEB267H1,249,1,8,95,Animal Diversity: Vertebrates,EEB,https://artsci.calendar.utoronto.ca/course/eeb267h1,True,life,science_area_and_course_series,EEB,A&S catalogue,200
+EEB268H1,250,1,8,96,Plant and Microbial Diversity,EEB,https://artsci.calendar.utoronto.ca/course/eeb268h1,True,life,science_area_and_course_series,EEB,A&S catalogue,200
+EEB313H1,251,1,8,588,Quantitative Methods in R for Biology,EEB,https://artsci.calendar.utoronto.ca/course/eeb313h1,True,life,science_area_and_course_series,EEB,A&S catalogue,300
+EEB314H1,252,1,9,221,Modeling in Ecology and Evolution,EEB,https://artsci.calendar.utoronto.ca/course/eeb314h1,True,life,science_area_and_course_series,EEB,A&S catalogue,300
+EEB318H1,253,1,8,97,Principles of Evolution,EEB,https://artsci.calendar.utoronto.ca/course/eeb318h1,True,life,science_area_and_course_series,EEB,A&S catalogue,300
+EEB319H1,254,1,8,98,Population Ecology,EEB,https://artsci.calendar.utoronto.ca/course/eeb319h1,True,life,science_area_and_course_series,EEB,A&S catalogue,300
+EEB320H1,255,1,9,99,Dynamics of Ecosystem Processes,EEB,https://artsci.calendar.utoronto.ca/course/eeb320h1,True,life,science_area_and_course_series,EEB,A&S catalogue,300
+EEB321H1,256,1,8,100,Community Ecology,EEB,https://artsci.calendar.utoronto.ca/course/eeb321h1,True,life,science_area_and_course_series,EEB,A&S catalogue,300
+EEB323H1,257,1,8,150,Evolutionary Genetics,EEB,https://artsci.calendar.utoronto.ca/course/eeb323h1,True,life,science_area_and_course_series,EEB,A&S catalogue,300
+EEB324H1,258,1,8,101,Evolutionary Ecology,EEB,https://artsci.calendar.utoronto.ca/course/eeb324h1,True,life,science_area_and_course_series,EEB,A&S catalogue,300
+EEB325H1,259,1,9,102,Evolutionary Medicine,EEB,https://artsci.calendar.utoronto.ca/course/eeb325h1,True,life,science_area_and_course_series,EEB,A&S catalogue,300
+EEB328H1,260,1,8,103,Physiological Ecology,EEB,https://artsci.calendar.utoronto.ca/course/eeb328h1,True,life,science_area_and_course_series,EEB,A&S catalogue,300
+EEB340H1,261,1,9,104,Comparative Plant Morphology,EEB,https://artsci.calendar.utoronto.ca/course/eeb340h1,True,life,science_area_and_course_series,EEB,A&S catalogue,300
+EEB362H1,262,1,8,105,Macroevolution,EEB,https://artsci.calendar.utoronto.ca/course/eeb362h1,True,life,science_area_and_course_series,EEB,A&S catalogue,300
+EEB365H1,263,1,8,589,Topics in Applied Conservation Biology,EEB,https://artsci.calendar.utoronto.ca/course/eeb365h1,True,life,science_area_and_course_series,EEB,A&S catalogue,300
+EEB380H1,264,1,8,106,Diversity of Insects,EEB,https://artsci.calendar.utoronto.ca/course/eeb380h1,True,life,science_area_and_course_series,EEB,A&S catalogue,300
+EEB382H1,265,1,8,107,Diversity of Fishes,EEB,https://artsci.calendar.utoronto.ca/course/eeb382h1,True,life,science_area_and_course_series,EEB,A&S catalogue,300
+EEB384H1,266,1,8,108,Diversity of Amphibians and Reptiles,EEB,https://artsci.calendar.utoronto.ca/course/eeb384h1,True,life,science_area_and_course_series,EEB,A&S catalogue,300
+EEB386H1,267,1,8,109,Diversity of Birds,EEB,https://artsci.calendar.utoronto.ca/course/eeb386h1,True,life,science_area_and_course_series,EEB,A&S catalogue,300
+EEB388H1,268,1,8,110,Diversity of Mammals,EEB,https://artsci.calendar.utoronto.ca/course/eeb388h1,True,life,science_area_and_course_series,EEB,A&S catalogue,300
+EEB390H1,269,1,9,111,Vertebrate Paleontology: Major Transitions in Vertebrate History,EEB,https://artsci.calendar.utoronto.ca/course/eeb390h1,True,life,science_area_and_course_series,EEB,A&S catalogue,300
+EEB401H1,270,1,8,112,Marine Field Ecology,EEB,https://artsci.calendar.utoronto.ca/course/eeb401h1,True,life,science_area_and_course_series,EEB,A&S catalogue,400
+EEB403H1,271,1,8,113,Tropical Field Biology,EEB,https://artsci.calendar.utoronto.ca/course/eeb403h1,True,life,science_area_and_course_series,EEB,A&S catalogue,400
+EEB405H1,272,1,8,114,Temperate Field Biology,EEB,https://artsci.calendar.utoronto.ca/course/eeb405h1,True,life,science_area_and_course_series,EEB,A&S catalogue,400
+EEB406H1,273,1,8,115,Inter-University Field Course,EEB,https://artsci.calendar.utoronto.ca/course/eeb406h1,True,life,science_area_and_course_series,EEB,A&S catalogue,400
+EEB428H1,274,1,9,116,Global Change Ecology,EEB,https://artsci.calendar.utoronto.ca/course/eeb428h1,True,life,science_area_and_course_series,EEB,A&S catalogue,400
+EEB434H1,275,1,9,117,Marine Ecology,EEB,https://artsci.calendar.utoronto.ca/course/eeb434h1,True,life,science_area_and_course_series,EEB,A&S catalogue,400
+EEB440H1,276,1,9,590,Ecology and Evolution of Plant-Animal Interactions,EEB,https://artsci.calendar.utoronto.ca/course/eeb440h1,True,life,science_area_and_course_series,EEB,A&S catalogue,400
+EEB455H1,277,1,9,151,"Genes, Environment and Behaviour",EEB,https://artsci.calendar.utoronto.ca/course/eeb455h1,True,life,science_area_and_course_series,EEB,A&S catalogue,400
+EEB458H1,278,1,9,683,Evolutionary Quantitative Genetics,EEB,https://artsci.calendar.utoronto.ca/course/eeb458h1,True,life,science_area_and_course_series,EEB,A&S catalogue,400
+EEB459H1,279,1,9,152,Population Genetics,EEB,https://artsci.calendar.utoronto.ca/course/eeb459h1,True,life,science_area_and_course_series,EEB,A&S catalogue,400
+EEB460H1,280,1,9,153,Molecular Evolution and Genomics,EEB,https://artsci.calendar.utoronto.ca/course/eeb460h1,True,life,science_area_and_course_series,EEB,A&S catalogue,400
+EEB462H1,281,1,9,591,Phylogenetic Inference: Methods and Applications,EEB,https://artsci.calendar.utoronto.ca/course/eeb462h1,True,life,science_area_and_course_series,EEB,A&S catalogue,400
+EEB463H1,282,1,9,592,Computing Stochastic Models in Evolutionary Biology,EEB,https://artsci.calendar.utoronto.ca/course/eeb463h1,True,life,science_area_and_course_series,EEB,A&S catalogue,400
+EEB465H1,283,1,9,118,Advanced Topics in Biodiversity Science and Conservation Biology,EEB,https://artsci.calendar.utoronto.ca/course/eeb465h1,True,life,science_area_and_course_series,EEB,A&S catalogue,400
+EEB466H1,284,1,9,593,Approaches to the Study of Biodiversity,EEB,https://artsci.calendar.utoronto.ca/course/eeb466h1,True,life,science_area_and_course_series,EEB,A&S catalogue,400
+EHJ352H1,285,1,8,154,Human Evolutionary Genomics,EHJ,https://artsci.calendar.utoronto.ca/course/ehj352h1,True,life,individual_content_review,EHJ,A&S catalogue,300
+ENG286H1,286,1,8,119,Literature and Data,ENG,https://artsci.calendar.utoronto.ca/course/eng286h1,True,formal,individual_content_review,ENG,A&S catalogue,200
+ENV237H1,287,1,8,245,Physics of the Changing Environment A,ENV,https://artsci.calendar.utoronto.ca/course/env237h1,True,earth_environment,individual_content_review,ENV,A&S catalogue,200
+ENV238H1,288,1,8,400,Physics of the Changing Environment B,ENV,https://artsci.calendar.utoronto.ca/course/env238h1,True,earth_environment,individual_content_review,ENV,A&S catalogue,200
+ENV316H1,289,1,9,594,Laboratory and Field Methods in Environmental Science,ENV,https://artsci.calendar.utoronto.ca/course/env316h1,True,earth_environment,individual_content_review,ENV,A&S catalogue,300
+ENV341H1,290,1,8,120,Environment and Health,ENV,https://artsci.calendar.utoronto.ca/course/env341h1,True,life,individual_content_review,ENV,A&S catalogue,300
+ENV346H1,291,1,9,401,Terrestrial Energy Systems,ENV,https://artsci.calendar.utoronto.ca/course/env346h1,True,earth_environment,individual_content_review,ENV,A&S catalogue,300
+ENV432H1,292,1,9,595,Urban Ecology,ENV,https://artsci.calendar.utoronto.ca/course/env432h1,True,earth_environment,individual_content_review,ENV,A&S catalogue,400
+ENV441H1,293,1,9,121,Planetary Health: Environmental Change and Human Health,ENV,https://artsci.calendar.utoronto.ca/course/env441h1,True,life,individual_content_review,ENV,A&S catalogue,400
+ESS223H1,294,1,8,211,Introduction to Geochemistry,ESS,https://artsci.calendar.utoronto.ca/course/ess223h1,True,earth_environment,science_area_and_course_series,ESS,A&S catalogue,200
+ESS224H1,295,1,5,184,Introduction to Mineralogy and Petrology,ESS,https://artsci.calendar.utoronto.ca/course/ess224h1,True,earth_environment,science_area_and_course_series,ESS,A&S catalogue,200
+ESS234H1,296,1,6,185,Introduction to Geological Field Methods,ESS,https://artsci.calendar.utoronto.ca/course/ess234h1,True,earth_environment,science_area_and_course_series,ESS,A&S catalogue,200
+ESS241H1,297,1,5,122,Geologic Structures and Maps,ESS,https://artsci.calendar.utoronto.ca/course/ess241h1,True,earth_environment,science_area_and_course_series,ESS,A&S catalogue,200
+ESS245H1,298,1,7,123,Computational Geology,ESS,https://artsci.calendar.utoronto.ca/course/ess245h1,True,earth_environment,science_area_and_course_series,ESS,A&S catalogue,200
+ESS261H1,299,1,8,124,Earth System Evolution,ESS,https://artsci.calendar.utoronto.ca/course/ess261h1,True,earth_environment,science_area_and_course_series,ESS,A&S catalogue,200
+ESS262H1,300,1,4,125,Earth System Processes,ESS,https://artsci.calendar.utoronto.ca/course/ess262h1,True,earth_environment,science_area_and_course_series,ESS,A&S catalogue,200
+ESS311H1,301,1,9,212,Aqueous Geochemistry,ESS,https://artsci.calendar.utoronto.ca/course/ess311h1,True,earth_environment,science_area_and_course_series,ESS,A&S catalogue,300
+ESS313H1,302,1,9,186,Contaminants in the Environment and Geoethics,ESS,https://artsci.calendar.utoronto.ca/course/ess313h1,True,earth_environment,science_area_and_course_series,ESS,A&S catalogue,300
+ESS321H1,303,1,7,187,Advanced Mineralogy,ESS,https://artsci.calendar.utoronto.ca/course/ess321h1,True,earth_environment,science_area_and_course_series,ESS,A&S catalogue,300
+ESS322H1,304,1,8,188,Igneous Petrology,ESS,https://artsci.calendar.utoronto.ca/course/ess322h1,True,earth_environment,science_area_and_course_series,ESS,A&S catalogue,300
+ESS324H1,305,1,9,189,Advanced Geological Field Methods,ESS,https://artsci.calendar.utoronto.ca/course/ess324h1,True,earth_environment,science_area_and_course_series,ESS,A&S catalogue,300
+ESS331H1,306,1,8,190,Sedimentation and Stratigraphy,ESS,https://artsci.calendar.utoronto.ca/course/ess331h1,True,earth_environment,science_area_and_course_series,ESS,A&S catalogue,300
+ESS362H1,307,1,8,126,Oceanography,ESS,https://artsci.calendar.utoronto.ca/course/ess362h1,True,earth_environment,science_area_and_course_series,ESS,A&S catalogue,300
+ESS363H1,308,1,9,379,Global Biogeochemical Cycles,ESS,https://artsci.calendar.utoronto.ca/course/ess363h1,True,earth_environment,science_area_and_course_series,ESS,A&S catalogue,300
+ESS423H1,309,1,9,191,Mineral Deposits,ESS,https://artsci.calendar.utoronto.ca/course/ess423h1,True,earth_environment,science_area_and_course_series,ESS,A&S catalogue,400
+ESS424H1,310,1,9,192,Metamorphic Petrology,ESS,https://artsci.calendar.utoronto.ca/course/ess424h1,True,earth_environment,science_area_and_course_series,ESS,A&S catalogue,400
+ESS431H1,311,1,9,193,Basin Analysis,ESS,https://artsci.calendar.utoronto.ca/course/ess431h1,True,earth_environment,science_area_and_course_series,ESS,A&S catalogue,400
+ESS441H1,312,1,9,194,Advanced Structural Geology,ESS,https://artsci.calendar.utoronto.ca/course/ess441h1,True,earth_environment,science_area_and_course_series,ESS,A&S catalogue,400
+ESS452H1,313,1,9,420,Electrical and Electromagnetic Imaging,ESS,https://artsci.calendar.utoronto.ca/course/ess452h1,True,earth_environment,science_area_and_course_series,ESS,A&S catalogue,400
+ESS453H1,314,1,9,421,Gravity and Magnetics,ESS,https://artsci.calendar.utoronto.ca/course/ess453h1,True,earth_environment,science_area_and_course_series,ESS,A&S catalogue,400
+ESS461H1,315,1,9,127,Palaeoenvironmental Studies,ESS,https://artsci.calendar.utoronto.ca/course/ess461h1,True,earth_environment,science_area_and_course_series,ESS,A&S catalogue,400
+ESS464H1,316,1,9,128,Biological Perspectives on Earth System Evolution,ESS,https://artsci.calendar.utoronto.ca/course/ess464h1,True,earth_environment,science_area_and_course_series,ESS,A&S catalogue,400
+GGR203H1,317,1,8,129,Introduction to Climatology,GGR,https://artsci.calendar.utoronto.ca/course/ggr203h1,True,earth_environment,individual_content_review,GGR,A&S catalogue,200
+GGR270H1,318,1,4,130,Introductory Analytical Methods,GGR,https://artsci.calendar.utoronto.ca/course/ggr270h1,True,formal,individual_content_review,GGR,A&S catalogue,200
+GGR390H1,319,1,9,195,Field Methods,GGR,https://artsci.calendar.utoronto.ca/course/ggr390h1,True,earth_environment,individual_content_review,GGR,A&S catalogue,300
+HMB200H1,320,1,7,131,Introduction to Neuroscience,HMB,https://artsci.calendar.utoronto.ca/course/hmb200h1,True,life,science_area_and_course_series,HMB,A&S catalogue,200
+HMB201H1,321,1,7,132,Introduction to Applied Genetics and Biotechnology,HMB,https://artsci.calendar.utoronto.ca/course/hmb201h1,True,life,science_area_and_course_series,HMB,A&S catalogue,200
+HMB202H1,322,1,7,133,Introduction to Health and Disease,HMB,https://artsci.calendar.utoronto.ca/course/hmb202h1,True,life,science_area_and_course_series,HMB,A&S catalogue,200
+HMB203H1,323,1,7,134,Introduction to Global Health,HMB,https://artsci.calendar.utoronto.ca/course/hmb203h1,True,life,science_area_and_course_series,HMB,A&S catalogue,200
+HMB204H1,324,1,7,135,Introduction to Human Biology,HMB,https://artsci.calendar.utoronto.ca/course/hmb204h1,True,life,science_area_and_course_series,HMB,A&S catalogue,200
+HMB265H1,325,1,6,136,General & Human Genetics,HMB,https://artsci.calendar.utoronto.ca/course/hmb265h1,True,life,science_area_and_course_series,HMB,A&S catalogue,200
+HMB300H1,326,1,8,554,Neurobiology of Behaviour,HMB,https://artsci.calendar.utoronto.ca/course/hmb300h1,True,life,science_area_and_course_series,HMB,A&S catalogue,300
+HMB301H1,327,1,8,596,Biotechnology,HMB,https://artsci.calendar.utoronto.ca/course/hmb301h1,True,life,science_area_and_course_series,HMB,A&S catalogue,300
+HMB302H1,328,1,8,155,Vertebrate Histology and Histopathology,HMB,https://artsci.calendar.utoronto.ca/course/hmb302h1,True,life,science_area_and_course_series,HMB,A&S catalogue,300
+HMB303H1,329,1,8,156,Global Health and Human Rights,HMB,https://artsci.calendar.utoronto.ca/course/hmb303h1,True,life,science_area_and_course_series,HMB,A&S catalogue,300
+HMB304H1,330,1,9,157,Challenges of Antimicrobial Resistance in Human Biology,HMB,https://artsci.calendar.utoronto.ca/course/hmb304h1,True,life,science_area_and_course_series,HMB,A&S catalogue,300
+HMB310H1,331,1,8,555,Laboratory in Neuroscience,HMB,https://artsci.calendar.utoronto.ca/course/hmb310h1,True,life,science_area_and_course_series,HMB,A&S catalogue,300
+HMB311H1,332,1,8,158,Laboratory in Applied Genetics and Biotechnology,HMB,https://artsci.calendar.utoronto.ca/course/hmb311h1,True,life,science_area_and_course_series,HMB,A&S catalogue,300
+HMB312H1,333,1,8,159,Laboratory in Health and Disease,HMB,https://artsci.calendar.utoronto.ca/course/hmb312h1,True,life,science_area_and_course_series,HMB,A&S catalogue,300
+HMB314H1,334,1,8,160,Laboratory in Human Biology,HMB,https://artsci.calendar.utoronto.ca/course/hmb314h1,True,life,science_area_and_course_series,HMB,A&S catalogue,300
+HMB320H1,335,1,8,467,Neuroanatomy,HMB,https://artsci.calendar.utoronto.ca/course/hmb320h1,True,life,science_area_and_course_series,HMB,A&S catalogue,300
+HMB321H1,336,1,8,161,Topics in Genetics,HMB,https://artsci.calendar.utoronto.ca/course/hmb321h1,True,life,science_area_and_course_series,HMB,A&S catalogue,300
+HMB322H1,337,1,8,469,Topics in Health & Disease,HMB,https://artsci.calendar.utoronto.ca/course/hmb322h1,True,life,science_area_and_course_series,HMB,A&S catalogue,300
+HMB323H1,338,1,8,162,Global Health Research,HMB,https://artsci.calendar.utoronto.ca/course/hmb323h1,True,life,science_area_and_course_series,HMB,A&S catalogue,300
+HMB325H1,339,1,9,597,Biostatistics and Data Science for Human Biology,HMB,https://artsci.calendar.utoronto.ca/course/hmb325h1,True,life,science_area_and_course_series,HMB,A&S catalogue,300
+HMB342H1,340,1,8,163,Epidemiology of Health & Disease,HMB,https://artsci.calendar.utoronto.ca/course/hmb342h1,True,life,science_area_and_course_series,HMB,A&S catalogue,300
+HMB360H1,341,1,8,164,Neurogenomics,HMB,https://artsci.calendar.utoronto.ca/course/hmb360h1,True,life,science_area_and_course_series,HMB,A&S catalogue,300
+HMB385H1,342,1,9,165,The Human Microbiome in Health & Disease,HMB,https://artsci.calendar.utoronto.ca/course/hmb385h1,True,life,science_area_and_course_series,HMB,A&S catalogue,300
+HMB401H1,343,1,9,598,Biomedical Advances & Technologies,HMB,https://artsci.calendar.utoronto.ca/course/hmb401h1,True,life,science_area_and_course_series,HMB,A&S catalogue,400
+HMB402H1,344,1,9,514,Topics in Translational Medicine,HMB,https://artsci.calendar.utoronto.ca/course/hmb402h1,True,life,science_area_and_course_series,HMB,A&S catalogue,400
+HMB420H1,345,1,9,560,Seminar in Neurobiology of Behaviour,HMB,https://artsci.calendar.utoronto.ca/course/hmb420h1,True,life,science_area_and_course_series,HMB,A&S catalogue,400
+HMB421H1,346,1,9,166,Seminar in Applied Genetics and Biotechnology,HMB,https://artsci.calendar.utoronto.ca/course/hmb421h1,True,life,science_area_and_course_series,HMB,A&S catalogue,400
+HMB422H1,347,1,9,483,Seminar in Health & Disease,HMB,https://artsci.calendar.utoronto.ca/course/hmb422h1,True,life,science_area_and_course_series,HMB,A&S catalogue,400
+HMB423H1,348,1,9,484,Non-Communicable Diseases: A Global Health Challenge,HMB,https://artsci.calendar.utoronto.ca/course/hmb423h1,True,life,science_area_and_course_series,HMB,A&S catalogue,400
+HMB430H1,349,1,9,561,Trends in Neuroscience,HMB,https://artsci.calendar.utoronto.ca/course/hmb430h1,True,life,science_area_and_course_series,HMB,A&S catalogue,400
+HMB431H1,350,1,9,599,Innovation in Genome Engineering and Translational Research,HMB,https://artsci.calendar.utoronto.ca/course/hmb431h1,True,life,science_area_and_course_series,HMB,A&S catalogue,400
+HMB432H1,351,1,9,470,Topics in Histology & Histopathology,HMB,https://artsci.calendar.utoronto.ca/course/hmb432h1,True,life,science_area_and_course_series,HMB,A&S catalogue,400
+HMB433H1,352,1,9,167,Topics in Global Health,HMB,https://artsci.calendar.utoronto.ca/course/hmb433h1,True,life,science_area_and_course_series,HMB,A&S catalogue,400
+HMB434H1,353,1,9,471,Complementary & Integrative Medicine,HMB,https://artsci.calendar.utoronto.ca/course/hmb434h1,True,life,science_area_and_course_series,HMB,A&S catalogue,400
+HMB435H1,354,1,9,515,Selected Topics in Molecular Cell Biology,HMB,https://artsci.calendar.utoronto.ca/course/hmb435h1,True,life,science_area_and_course_series,HMB,A&S catalogue,400
+HMB437H1,355,1,9,168,The Biology of the Human Metallome,HMB,https://artsci.calendar.utoronto.ca/course/hmb437h1,True,life,science_area_and_course_series,HMB,A&S catalogue,400
+HMB440H1,356,1,9,556,Dementia,HMB,https://artsci.calendar.utoronto.ca/course/hmb440h1,True,life,science_area_and_course_series,HMB,A&S catalogue,400
+HMB441H1,357,1,9,516,Genetics of Human Disease,HMB,https://artsci.calendar.utoronto.ca/course/hmb441h1,True,life,science_area_and_course_series,HMB,A&S catalogue,400
+HMB442H1,358,1,9,557,Brain Tumours: From Diagnosis to Treatment Effects,HMB,https://artsci.calendar.utoronto.ca/course/hmb442h1,True,life,science_area_and_course_series,HMB,A&S catalogue,400
+HMB443H1,359,1,9,361,Global Hidden Hunger,HMB,https://artsci.calendar.utoronto.ca/course/hmb443h1,True,life,science_area_and_course_series,HMB,A&S catalogue,400
+HMB450H1,360,1,9,562,Neurodevelopmental Diversity and Diseases,HMB,https://artsci.calendar.utoronto.ca/course/hmb450h1,True,life,science_area_and_course_series,HMB,A&S catalogue,400
+HMB452H1,361,1,9,472,Personalized Medicine,HMB,https://artsci.calendar.utoronto.ca/course/hmb452h1,True,life,science_area_and_course_series,HMB,A&S catalogue,400
+HMB460H1,362,1,9,563,Seminars in Neurobiology of Mental Health,HMB,https://artsci.calendar.utoronto.ca/course/hmb460h1,True,life,science_area_and_course_series,HMB,A&S catalogue,400
+HMB462H1,363,1,9,169,Topics in Epidemiology,HMB,https://artsci.calendar.utoronto.ca/course/hmb462h1,True,life,science_area_and_course_series,HMB,A&S catalogue,400
+HMB470H1,364,1,9,485,Exercise and Sports Medicine,HMB,https://artsci.calendar.utoronto.ca/course/hmb470h1,True,life,science_area_and_course_series,HMB,A&S catalogue,400
+HMB471H1,365,1,9,473,Performance Enhancement,HMB,https://artsci.calendar.utoronto.ca/course/hmb471h1,True,life,science_area_and_course_series,HMB,A&S catalogue,400
+HMB472H1,366,1,9,486,Exercise Physiology,HMB,https://artsci.calendar.utoronto.ca/course/hmb472h1,True,life,science_area_and_course_series,HMB,A&S catalogue,400
+HMB473H1,367,1,9,487,Exercise and Mental Health,HMB,https://artsci.calendar.utoronto.ca/course/hmb473h1,True,life,science_area_and_course_series,HMB,A&S catalogue,400
+HMB474H1,368,1,9,488,Dental Sciences,HMB,https://artsci.calendar.utoronto.ca/course/hmb474h1,True,life,science_area_and_course_series,HMB,A&S catalogue,400
+HMB489H1,369,1,9,558,Advanced Laboratory in Human Biology,HMB,https://artsci.calendar.utoronto.ca/course/hmb489h1,True,life,science_area_and_course_series,HMB,A&S catalogue,400
+HMB490Y1,370,1,9,489,Health in Community,HMB,https://artsci.calendar.utoronto.ca/course/hmb490y1,True,life,science_area_and_course_series,HMB,A&S catalogue,400
+IMM250H1,371,1,8,170,The Immune System and Infectious Disease,IMM,https://artsci.calendar.utoronto.ca/course/imm250h1,True,life,science_area_and_course_series,IMM,A&S catalogue,200
+IMM340H1,372,1,7,171,Fundamental Immunology,IMM,https://artsci.calendar.utoronto.ca/course/imm340h1,True,life,science_area_and_course_series,IMM,A&S catalogue,300
+IMM341H1,373,1,7,172,Fundamental Immunology (Advanced),IMM,https://artsci.calendar.utoronto.ca/course/imm341h1,True,life,science_area_and_course_series,IMM,A&S catalogue,300
+IMM350H1,374,1,8,173,The Immune System in Action,IMM,https://artsci.calendar.utoronto.ca/course/imm350h1,True,life,science_area_and_course_series,IMM,A&S catalogue,300
+IMM351H1,375,1,8,174,The Immune System in Action (Advanced),IMM,https://artsci.calendar.utoronto.ca/course/imm351h1,True,life,science_area_and_course_series,IMM,A&S catalogue,300
+IMM360H1,376,1,9,600,Scientific Methods and Research in Immunology,IMM,https://artsci.calendar.utoronto.ca/course/imm360h1,True,life,science_area_and_course_series,IMM,A&S catalogue,300
+IMM385Y1,377,1,9,175,Special Research Project in Immunology,IMM,https://artsci.calendar.utoronto.ca/course/imm385y1,True,life,science_area_and_course_series,IMM,A&S catalogue,300
+IMM428H1,378,1,9,517,Molecular Immunology,IMM,https://artsci.calendar.utoronto.ca/course/imm428h1,True,life,science_area_and_course_series,IMM,A&S catalogue,400
+IMM429H1,379,1,9,176,Developmental Immunology,IMM,https://artsci.calendar.utoronto.ca/course/imm429h1,True,life,science_area_and_course_series,IMM,A&S catalogue,400
+IMM430H1,380,1,9,177,Clinical Immunology,IMM,https://artsci.calendar.utoronto.ca/course/imm430h1,True,life,science_area_and_course_series,IMM,A&S catalogue,400
+IMM431H1,381,1,9,178,Immunotherapy,IMM,https://artsci.calendar.utoronto.ca/course/imm431h1,True,life,science_area_and_course_series,IMM,A&S catalogue,400
+IMM432H1,382,1,9,179,Mechanisms of Autoimmune Diseases,IMM,https://artsci.calendar.utoronto.ca/course/imm432h1,True,life,science_area_and_course_series,IMM,A&S catalogue,400
+IMM433H1,383,1,9,180,Neuroimmunology,IMM,https://artsci.calendar.utoronto.ca/course/imm433h1,True,life,science_area_and_course_series,IMM,A&S catalogue,400
+IMM435H1,384,1,9,181,Practical Immunology,IMM,https://artsci.calendar.utoronto.ca/course/imm435h1,True,life,science_area_and_course_series,IMM,A&S catalogue,400
+IRW220H1,385,1,6,182,Statistics for Work and Organizations,IRW,https://artsci.calendar.utoronto.ca/course/irw220h1,True,formal,individual_content_review,IRW,A&S catalogue,200
+JEG100H1,386,1,4,183,Introduction to Physical Geography and Earth Science,JEG,https://artsci.calendar.utoronto.ca/course/jeg100h1,True,earth_environment,individual_content_review,JEG,A&S catalogue,100
+JEH455H1,387,1,9,474,Current Issues in Environment and Health,JEH,https://artsci.calendar.utoronto.ca/course/jeh455h1,True,life,individual_content_review,JEH,A&S catalogue,400
+JFL484H1,388,1,9,196,Computational Tools for Language Corpora,JFL,https://artsci.calendar.utoronto.ca/course/jfl484h1,True,formal,individual_content_review,JFL,A&S catalogue,400
+JGA305H1,389,1,8,419,Environmental and Archaeological Geophysics,JGA,https://artsci.calendar.utoronto.ca/course/jga305h1,True,earth_environment,individual_content_review,JGA,A&S catalogue,300
+JHA410H1,390,1,8,559,Clinical Neuroimaging,JHA,https://artsci.calendar.utoronto.ca/course/jha410h1,True,behavioural,individual_content_review,JHA,A&S catalogue,400
+JPE395H1,391,1,8,422,Physics of the Earth,JPE,https://artsci.calendar.utoronto.ca/course/jpe395h1,True,earth_environment,individual_content_review,JPE,A&S catalogue,300
+JPE493H1,392,1,9,423,Seismology,JPE,https://artsci.calendar.utoronto.ca/course/jpe493h1,True,earth_environment,individual_content_review,JPE,A&S catalogue,400
+JPM300H1,393,1,9,197,Research Readiness and Advancing Biomedical Discoveries,JPM,https://artsci.calendar.utoronto.ca/course/jpm300h1,True,life,individual_content_review,JPM,A&S catalogue,300
+JSC270H1,394,1,7,576,Data Science I,JSC,https://artsci.calendar.utoronto.ca/course/jsc270h1,True,formal,individual_content_review,JSC,A&S catalogue,200
+JSC370H1,395,1,8,691,Data Science II,JSC,https://artsci.calendar.utoronto.ca/course/jsc370h1,True,formal,individual_content_review,JSC,A&S catalogue,300
+JSC470H1,396,1,9,700,Data Science III,JSC,https://artsci.calendar.utoronto.ca/course/jsc470h1,True,formal,individual_content_review,JSC,A&S catalogue,400
+LMP200H1,397,1,7,198,Pathobiology of the Cell,LMP,https://artsci.calendar.utoronto.ca/course/lmp200h1,True,life,science_area_and_course_series,LMP,A&S catalogue,200
+LMP301H1,398,1,9,199,Introduction to the Biochemistry of Human Disease,LMP,https://artsci.calendar.utoronto.ca/course/lmp301h1,True,life,science_area_and_course_series,LMP,A&S catalogue,300
+LMP310H1,399,1,8,200,Fundamentals of Pathobiology,LMP,https://artsci.calendar.utoronto.ca/course/lmp310h1,True,life,science_area_and_course_series,LMP,A&S catalogue,300
+LMP320H1,400,1,8,201,Pathobiology of Stem Cells,LMP,https://artsci.calendar.utoronto.ca/course/lmp320h1,True,life,science_area_and_course_series,LMP,A&S catalogue,300
+LMP330H1,401,1,8,202,Genetic and Computational Modeling in Human Development and Disease,LMP,https://artsci.calendar.utoronto.ca/course/lmp330h1,True,life,science_area_and_course_series,LMP,A&S catalogue,300
+LMP363H1,402,1,9,203,Principles of Pathobiology,LMP,https://artsci.calendar.utoronto.ca/course/lmp363h1,True,life,science_area_and_course_series,LMP,A&S catalogue,300
+LMP405Y1,403,1,9,204,Project in Pathobiology,LMP,https://artsci.calendar.utoronto.ca/course/lmp405y1,True,life,science_area_and_course_series,LMP,A&S catalogue,400
+LMP410H1,404,1,9,490,Pathobiology of Neurodegenerative Disease,LMP,https://artsci.calendar.utoronto.ca/course/lmp410h1,True,life,science_area_and_course_series,LMP,A&S catalogue,400
+LMP415H1,405,1,9,205,Forensic Pathobiology,LMP,https://artsci.calendar.utoronto.ca/course/lmp415h1,True,life,science_area_and_course_series,LMP,A&S catalogue,400
+LMP420H1,406,1,9,206,Cancer Pathogenesis,LMP,https://artsci.calendar.utoronto.ca/course/lmp420h1,True,life,science_area_and_course_series,LMP,A&S catalogue,400
+LMP430H1,407,1,9,475,Metabolic Disorders,LMP,https://artsci.calendar.utoronto.ca/course/lmp430h1,True,life,science_area_and_course_series,LMP,A&S catalogue,400
+LMP440H1,408,1,9,344,Mechanisms in Host-Microbe Interactions,LMP,https://artsci.calendar.utoronto.ca/course/lmp440h1,True,life,science_area_and_course_series,LMP,A&S catalogue,400
+LMP450H1,409,1,9,207,Organogenesis in Health and Disease,LMP,https://artsci.calendar.utoronto.ca/course/lmp450h1,True,life,science_area_and_course_series,LMP,A&S catalogue,400
+LMP460H1,410,1,9,491,Pathobiology of the Cardiovascular System,LMP,https://artsci.calendar.utoronto.ca/course/lmp460h1,True,life,science_area_and_course_series,LMP,A&S catalogue,400
+MAT130H1,411,1,1,208,Calculus I for Life Sciences,MAT,https://artsci.calendar.utoronto.ca/course/mat130h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,100
+MAT133Y1,412,1,2,209,Calculus and Linear Algebra for Commerce,MAT,https://artsci.calendar.utoronto.ca/course/mat133y1,True,formal,science_area_and_course_series,MAT,A&S catalogue,100
+MAT135H1,413,1,1,210,Calculus I,MAT,https://artsci.calendar.utoronto.ca/course/mat135h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,100
+MAT136H1,414,1,2,213,Calculus II,MAT,https://artsci.calendar.utoronto.ca/course/mat136h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,100
+MAT138H1,415,1,3,214,Introduction to Proofs,MAT,https://artsci.calendar.utoronto.ca/course/mat138h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,100
+MAT148H1,416,1,1,215,Calculus I with Proofs,MAT,https://artsci.calendar.utoronto.ca/course/mat148h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,100
+MAT149H1,417,1,2,218,Calculus II with Proofs,MAT,https://artsci.calendar.utoronto.ca/course/mat149h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,100
+MAT158H1,418,1,1,216,Analysis 1A,MAT,https://artsci.calendar.utoronto.ca/course/mat158h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,100
+MAT159H1,419,1,2,222,Analysis 1B,MAT,https://artsci.calendar.utoronto.ca/course/mat159h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,100
+MAT194H1,420,1,6,246,Mathematical Personalities,MAT,https://artsci.calendar.utoronto.ca/course/mat194h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,100
+MAT195H1,421,1,6,247,Mathematics as an Interdisciplinary Pursuit,MAT,https://artsci.calendar.utoronto.ca/course/mat195h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,100
+MAT221H1,422,1,5,249,Applied Linear Algebra,MAT,https://artsci.calendar.utoronto.ca/course/mat221h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,200
+MAT223H1,423,1,2,250,Linear Algebra I,MAT,https://artsci.calendar.utoronto.ca/course/mat223h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,200
+MAT224H1,424,1,6,258,Linear Algebra II,MAT,https://artsci.calendar.utoronto.ca/course/mat224h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,200
+MAT235H1,425,1,3,251,Vector Calculus I,MAT,https://artsci.calendar.utoronto.ca/course/mat235h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,200
+MAT236H1,426,1,4,252,Vector Calculus II,MAT,https://artsci.calendar.utoronto.ca/course/mat236h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,200
+MAT237Y1,427,1,4,261,Multivariable Calculus with Proofs,MAT,https://artsci.calendar.utoronto.ca/course/mat237y1,True,formal,science_area_and_course_series,MAT,A&S catalogue,200
+MAT240H1,428,1,2,253,Algebra I,MAT,https://artsci.calendar.utoronto.ca/course/mat240h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,200
+MAT244H1,429,1,4,259,Introduction to Ordinary Differential Equations,MAT,https://artsci.calendar.utoronto.ca/course/mat244h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,200
+MAT245H1,430,1,9,263,Mathematical Methods in Data Science,MAT,https://artsci.calendar.utoronto.ca/course/mat245h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,200
+MAT246H1,431,1,3,260,Concepts in Abstract Mathematics,MAT,https://artsci.calendar.utoronto.ca/course/mat246h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,200
+MAT247H1,432,1,3,262,Algebra II,MAT,https://artsci.calendar.utoronto.ca/course/mat247h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,200
+MAT257Y1,433,1,4,264,Analysis II,MAT,https://artsci.calendar.utoronto.ca/course/mat257y1,True,formal,science_area_and_course_series,MAT,A&S catalogue,200
+MAT267H1,434,1,4,270,Advanced Ordinary Differential Equations,MAT,https://artsci.calendar.utoronto.ca/course/mat267h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,200
+MAT301H1,435,1,8,272,Groups and Symmetries,MAT,https://artsci.calendar.utoronto.ca/course/mat301h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,300
+MAT309H1,436,1,8,273,Introduction to Mathematical Logic,MAT,https://artsci.calendar.utoronto.ca/course/mat309h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,300
+MAT315H1,437,1,9,275,Introduction to Number Theory,MAT,https://artsci.calendar.utoronto.ca/course/mat315h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,300
+MAT327H1,438,1,6,276,Introduction to Topology,MAT,https://artsci.calendar.utoronto.ca/course/mat327h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,300
+MAT329Y1,439,1,9,277,Concepts in Elementary Mathematics,MAT,https://artsci.calendar.utoronto.ca/course/mat329y1,True,formal,science_area_and_course_series,MAT,A&S catalogue,300
+MAT332H1,440,1,9,278,Introduction to Graph Theory,MAT,https://artsci.calendar.utoronto.ca/course/mat332h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,300
+MAT334H1,441,1,8,279,Complex Variables,MAT,https://artsci.calendar.utoronto.ca/course/mat334h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,300
+MAT335H1,442,1,9,280,"Chaos, Fractals and Dynamics",MAT,https://artsci.calendar.utoronto.ca/course/mat335h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,300
+MAT336H1,443,1,9,281,Elements of Analysis,MAT,https://artsci.calendar.utoronto.ca/course/mat336h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,300
+MAT337H1,444,1,8,282,Introduction to Real Analysis,MAT,https://artsci.calendar.utoronto.ca/course/mat337h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,300
+MAT344H1,445,1,9,283,Introduction to Combinatorics,MAT,https://artsci.calendar.utoronto.ca/course/mat344h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,300
+MAT347Y1,446,1,8,284,"Groups, Rings and Fields",MAT,https://artsci.calendar.utoronto.ca/course/mat347y1,True,formal,science_area_and_course_series,MAT,A&S catalogue,300
+MAT351Y1,447,1,8,286,Partial Differential Equations,MAT,https://artsci.calendar.utoronto.ca/course/mat351y1,True,formal,science_area_and_course_series,MAT,A&S catalogue,300
+MAT354H1,448,1,8,288,Complex Analysis I,MAT,https://artsci.calendar.utoronto.ca/course/mat354h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,300
+MAT357H1,449,1,7,290,Foundations of Real Analysis,MAT,https://artsci.calendar.utoronto.ca/course/mat357h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,300
+MAT363H1,450,1,8,292,Geometry of Curves and Surfaces,MAT,https://artsci.calendar.utoronto.ca/course/mat363h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,300
+MAT367H1,451,1,8,293,Differential Geometry,MAT,https://artsci.calendar.utoronto.ca/course/mat367h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,300
+MAT370H1,452,1,8,295,Introduction to Mathematical Probability,MAT,https://artsci.calendar.utoronto.ca/course/mat370h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,300
+MAT377H1,453,1,8,296,Mathematical Probability Theory,MAT,https://artsci.calendar.utoronto.ca/course/mat377h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,300
+MAT401H1,454,1,9,297,Polynomial Equations and Fields,MAT,https://artsci.calendar.utoronto.ca/course/mat401h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,400
+MAT402H1,455,1,9,298,Classical Geometries,MAT,https://artsci.calendar.utoronto.ca/course/mat402h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,400
+MAT403H1,456,1,9,299,Classical Geometries II,MAT,https://artsci.calendar.utoronto.ca/course/mat403h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,400
+MAT409H1,457,1,9,300,Set Theory,MAT,https://artsci.calendar.utoronto.ca/course/mat409h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,400
+MAT415H1,458,1,9,301,Algebraic Number Theory,MAT,https://artsci.calendar.utoronto.ca/course/mat415h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,400
+MAT417H1,459,1,9,302,Analytic Number Theory,MAT,https://artsci.calendar.utoronto.ca/course/mat417h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,400
+MAT425H1,460,1,9,303,Differential Topology,MAT,https://artsci.calendar.utoronto.ca/course/mat425h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,400
+MAT436H1,461,1,9,304,Introduction to Linear Operators,MAT,https://artsci.calendar.utoronto.ca/course/mat436h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,400
+MAT437H1,462,1,9,305,K-Theory and C* Algebras,MAT,https://artsci.calendar.utoronto.ca/course/mat437h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,400
+MAT445H1,463,1,9,306,Representation Theory,MAT,https://artsci.calendar.utoronto.ca/course/mat445h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,400
+MAT448H1,464,1,9,307,Introduction to Commutative Algebra and Algebraic Geometry,MAT,https://artsci.calendar.utoronto.ca/course/mat448h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,400
+MAT449H1,465,1,9,308,Algebraic Curves,MAT,https://artsci.calendar.utoronto.ca/course/mat449h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,400
+MAT454H1,466,1,9,309,Complex Analysis II,MAT,https://artsci.calendar.utoronto.ca/course/mat454h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,400
+MAT457H1,467,1,8,310,Advanced Real Analysis I,MAT,https://artsci.calendar.utoronto.ca/course/mat457h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,400
+MAT458H1,468,1,9,311,Advanced Real Analysis II,MAT,https://artsci.calendar.utoronto.ca/course/mat458h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,400
+MAT461H1,469,1,9,312,Hamiltonian Mechanics,MAT,https://artsci.calendar.utoronto.ca/course/mat461h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,400
+MAT464H1,470,1,9,313,Riemannian Geometry,MAT,https://artsci.calendar.utoronto.ca/course/mat464h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,400
+MAT475H1,471,1,9,314,Problem Solving Seminar,MAT,https://artsci.calendar.utoronto.ca/course/mat475h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,400
+MAT477H1,472,1,9,315,Seminar in Mathematics,MAT,https://artsci.calendar.utoronto.ca/course/mat477h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,400
+MAT478H1,473,1,9,316,Seminar in Mathematics,MAT,https://artsci.calendar.utoronto.ca/course/mat478h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,400
+MGY200H1,474,1,9,317,An Introduction to Molecular Genetics and Microbiology,MGY,https://artsci.calendar.utoronto.ca/course/mgy200h1,True,life,science_area_and_course_series,MGY,A&S catalogue,200
+MGY250H1,475,1,9,318,Introduction to Medical Genetics,MGY,https://artsci.calendar.utoronto.ca/course/mgy250h1,True,life,science_area_and_course_series,MGY,A&S catalogue,200
+MGY277H1,476,1,9,319,Introduction to Medical Microbiology,MGY,https://artsci.calendar.utoronto.ca/course/mgy277h1,True,life,science_area_and_course_series,MGY,A&S catalogue,200
+MGY311Y1,477,1,7,320,Molecular Biology,MGY,https://artsci.calendar.utoronto.ca/course/mgy311y1,True,life,science_area_and_course_series,MGY,A&S catalogue,300
+MGY314H1,478,1,7,336,Principles of Genetic Analysis I,MGY,https://artsci.calendar.utoronto.ca/course/mgy314h1,True,life,science_area_and_course_series,MGY,A&S catalogue,300
+MGY315H1,479,1,8,338,Principles of Genetic Analysis II,MGY,https://artsci.calendar.utoronto.ca/course/mgy315h1,True,life,science_area_and_course_series,MGY,A&S catalogue,300
+MGY340H1,480,1,7,337,Molecular Genetics,MGY,https://artsci.calendar.utoronto.ca/course/mgy340h1,True,life,science_area_and_course_series,MGY,A&S catalogue,300
+MGY350H1,481,1,8,339,Model Systems to Disease,MGY,https://artsci.calendar.utoronto.ca/course/mgy350h1,True,life,science_area_and_course_series,MGY,A&S catalogue,300
+MGY360H1,482,1,9,341,Whole-Genome Sequencing and Analysis Laboratory,MGY,https://artsci.calendar.utoronto.ca/course/mgy360h1,True,life,science_area_and_course_series,MGY,A&S catalogue,300
+MGY377H1,483,1,8,342,Microbiology I: Bacteria,MGY,https://artsci.calendar.utoronto.ca/course/mgy377h1,True,life,science_area_and_course_series,MGY,A&S catalogue,300
+MGY378H1,484,1,8,343,Microbiology II: Viruses,MGY,https://artsci.calendar.utoronto.ca/course/mgy378h1,True,life,science_area_and_course_series,MGY,A&S catalogue,300
+MGY380H1,485,1,8,345,Microbiology Laboratory I: Bacteria,MGY,https://artsci.calendar.utoronto.ca/course/mgy380h1,True,life,science_area_and_course_series,MGY,A&S catalogue,300
+MGY381H1,486,1,8,346,Microbiology Laboratory II: Viruses,MGY,https://artsci.calendar.utoronto.ca/course/mgy381h1,True,life,science_area_and_course_series,MGY,A&S catalogue,300
+MGY420H1,487,1,9,347,Regulation of Gene Expression,MGY,https://artsci.calendar.utoronto.ca/course/mgy420h1,True,life,science_area_and_course_series,MGY,A&S catalogue,400
+MGY425H1,488,1,9,348,Signal Transduction and Cell Cycle Regulation,MGY,https://artsci.calendar.utoronto.ca/course/mgy425h1,True,life,science_area_and_course_series,MGY,A&S catalogue,400
+MGY428H1,489,1,8,349,Functional Genomics,MGY,https://artsci.calendar.utoronto.ca/course/mgy428h1,True,life,science_area_and_course_series,MGY,A&S catalogue,400
+MGY440H1,490,1,9,350,Virus-Host Interactions,MGY,https://artsci.calendar.utoronto.ca/course/mgy440h1,True,life,science_area_and_course_series,MGY,A&S catalogue,400
+MGY441H1,491,1,8,684,Bioinformatics,MGY,https://artsci.calendar.utoronto.ca/course/mgy441h1,True,life,science_area_and_course_series,MGY,A&S catalogue,400
+MGY460H1,492,1,9,351,Genetic Analysis of Development,MGY,https://artsci.calendar.utoronto.ca/course/mgy460h1,True,life,science_area_and_course_series,MGY,A&S catalogue,400
+MGY470H1,493,1,9,352,Human and Molecular Genetics,MGY,https://artsci.calendar.utoronto.ca/course/mgy470h1,True,life,science_area_and_course_series,MGY,A&S catalogue,400
+MGY480Y1,494,1,9,353,Special Research Project,MGY,https://artsci.calendar.utoronto.ca/course/mgy480y1,True,life,science_area_and_course_series,MGY,A&S catalogue,400
+MIJ485H1,495,1,9,354,Vaccines and Immunity,MIJ,https://artsci.calendar.utoronto.ca/course/mij485h1,True,life,individual_content_review,MIJ,A&S catalogue,400
+NFS284H1,496,1,7,355,Basic Human Nutrition,NFS,https://artsci.calendar.utoronto.ca/course/nfs284h1,True,life,science_area_and_course_series,NFS,A&S catalogue,200
+NFS301H1,497,1,9,356,Nutrition Literacy: Sorting Science from Snake Oil,NFS,https://artsci.calendar.utoronto.ca/course/nfs301h1,True,life,science_area_and_course_series,NFS,A&S catalogue,300
+NFS302H1,498,1,9,357,"Nutrition, Athletics, Performance and Behaviour",NFS,https://artsci.calendar.utoronto.ca/course/nfs302h1,True,life,science_area_and_course_series,NFS,A&S catalogue,300
+NFS310H1,499,1,8,358,Introduction to Clinical Nutrition,NFS,https://artsci.calendar.utoronto.ca/course/nfs310h1,True,life,science_area_and_course_series,NFS,A&S catalogue,300
+NFS311H1,500,1,9,359,Advanced Clinical Nutrition,NFS,https://artsci.calendar.utoronto.ca/course/nfs311h1,True,life,science_area_and_course_series,NFS,A&S catalogue,300
+NFS382H1,501,1,8,360,Vitamin and Mineral Metabolism Throughout the Life Cycle,NFS,https://artsci.calendar.utoronto.ca/course/nfs382h1,True,life,science_area_and_course_series,NFS,A&S catalogue,300
+NFS386H1,502,1,8,362,Introduction to Food Science,NFS,https://artsci.calendar.utoronto.ca/course/nfs386h1,True,life,science_area_and_course_series,NFS,A&S catalogue,300
+NFS400H1,503,1,9,492,Functional Foods and Nutraceuticals in Human Nutrition,NFS,https://artsci.calendar.utoronto.ca/course/nfs400h1,True,life,science_area_and_course_series,NFS,A&S catalogue,400
+NFS481H1,504,1,9,363,Advanced Food Science,NFS,https://artsci.calendar.utoronto.ca/course/nfs481h1,True,life,science_area_and_course_series,NFS,A&S catalogue,400
+NFS484H1,505,1,9,637,Advanced Nutrition,NFS,https://artsci.calendar.utoronto.ca/course/nfs484h1,True,life,science_area_and_course_series,NFS,A&S catalogue,400
+NFS485H1,506,1,9,518,"Diet, Microbiome & Health",NFS,https://artsci.calendar.utoronto.ca/course/nfs485h1,True,life,science_area_and_course_series,NFS,A&S catalogue,400
+NFS486H1,507,1,9,493,Obesity: Metabolic and Clinical Aspects,NFS,https://artsci.calendar.utoronto.ca/course/nfs486h1,True,life,science_area_and_course_series,NFS,A&S catalogue,400
+NFS487H1,508,1,9,519,Nutrigenomics and Personalized Nutrition,NFS,https://artsci.calendar.utoronto.ca/course/nfs487h1,True,life,science_area_and_course_series,NFS,A&S catalogue,400
+NFS488H1,509,1,9,364,Nutritional Toxicology,NFS,https://artsci.calendar.utoronto.ca/course/nfs488h1,True,life,science_area_and_course_series,NFS,A&S catalogue,400
+NFS489H1,510,1,9,520,Nutritional Neurosciences,NFS,https://artsci.calendar.utoronto.ca/course/nfs489h1,True,life,science_area_and_course_series,NFS,A&S catalogue,400
+NFS490H1,511,1,9,365,International and Community Nutrition,NFS,https://artsci.calendar.utoronto.ca/course/nfs490h1,True,life,science_area_and_course_series,NFS,A&S catalogue,400
+NMC268H1,512,1,7,366,Data Science Applications in Archaeology,NMC,https://artsci.calendar.utoronto.ca/course/nmc268h1,True,formal,individual_content_review,NMC,A&S catalogue,200
+NMC459H1,513,1,9,638,Advanced Data Science Applications in Archaeology,NMC,https://artsci.calendar.utoronto.ca/course/nmc459h1,True,formal,individual_content_review,NMC,A&S catalogue,400
+PCL201H1,514,1,5,367,Introduction to Pharmacology and Pharmacokinetic Principles,PCL,https://artsci.calendar.utoronto.ca/course/pcl201h1,True,life,science_area_and_course_series,PCL,A&S catalogue,200
+PCL297H1,515,1,7,368,Research Experience in Pharmacology & Toxicology I,PCL,https://artsci.calendar.utoronto.ca/course/pcl297h1,True,life,science_area_and_course_series,PCL,A&S catalogue,200
+PCL298H1,516,1,8,369,Research Experience in Pharmacology & Toxicology II,PCL,https://artsci.calendar.utoronto.ca/course/pcl298h1,True,life,science_area_and_course_series,PCL,A&S catalogue,200
+PCL302H1,517,1,6,494,Pharmacodynamic Principles,PCL,https://artsci.calendar.utoronto.ca/course/pcl302h1,True,life,science_area_and_course_series,PCL,A&S catalogue,300
+PCL345H1,518,1,9,495,Experimental Approaches in Drug Discovery,PCL,https://artsci.calendar.utoronto.ca/course/pcl345h1,True,life,science_area_and_course_series,PCL,A&S catalogue,300
+PCL367H1,519,1,7,496,Drug Development Pipeline I,PCL,https://artsci.calendar.utoronto.ca/course/pcl367h1,True,life,science_area_and_course_series,PCL,A&S catalogue,300
+PCL368H1,520,1,7,497,Drug Development Pipeline II,PCL,https://artsci.calendar.utoronto.ca/course/pcl368h1,True,life,science_area_and_course_series,PCL,A&S catalogue,300
+PCL376H1,521,1,9,370,Experimental Design and Data Analysis for Pharmacology and Toxicology,PCL,https://artsci.calendar.utoronto.ca/course/pcl376h1,True,life,science_area_and_course_series,PCL,A&S catalogue,300
+PCL381H1,522,1,6,371,Molecular Toxicology Foundations,PCL,https://artsci.calendar.utoronto.ca/course/pcl381h1,True,life,science_area_and_course_series,PCL,A&S catalogue,300
+PCL382H1,523,1,7,498,Integrative Toxicology,PCL,https://artsci.calendar.utoronto.ca/course/pcl382h1,True,life,science_area_and_course_series,PCL,A&S catalogue,300
+PCL386H1,524,1,9,372,Pharmacology of Cancer Signaling,PCL,https://artsci.calendar.utoronto.ca/course/pcl386h1,True,life,science_area_and_course_series,PCL,A&S catalogue,300
+PCL402H1,525,1,9,499,Pharmacology and Toxicology in Drug Development,PCL,https://artsci.calendar.utoronto.ca/course/pcl402h1,True,life,science_area_and_course_series,PCL,A&S catalogue,400
+PCL469H1,526,1,9,500,Systems Pharmacology I,PCL,https://artsci.calendar.utoronto.ca/course/pcl469h1,True,life,science_area_and_course_series,PCL,A&S catalogue,400
+PCL470H1,527,1,9,501,Systems Pharmacology II,PCL,https://artsci.calendar.utoronto.ca/course/pcl470h1,True,life,science_area_and_course_series,PCL,A&S catalogue,400
+PCL472Y1,528,1,8,601,Project in Pharmacology,PCL,https://artsci.calendar.utoronto.ca/course/pcl472y1,True,life,science_area_and_course_series,PCL,A&S catalogue,400
+PCL474Y1,529,1,8,602,Project in Toxicology,PCL,https://artsci.calendar.utoronto.ca/course/pcl474y1,True,life,science_area_and_course_series,PCL,A&S catalogue,400
+PCL477H1,530,1,9,373,The DNA Damage Response in Pharmacology and Toxicology,PCL,https://artsci.calendar.utoronto.ca/course/pcl477h1,True,life,science_area_and_course_series,PCL,A&S catalogue,400
+PCL482H1,531,1,8,502,Toxicants of Concern,PCL,https://artsci.calendar.utoronto.ca/course/pcl482h1,True,life,science_area_and_course_series,PCL,A&S catalogue,400
+PCL483H1,532,1,9,503,Interdisciplinary and Applied Toxicology,PCL,https://artsci.calendar.utoronto.ca/course/pcl483h1,True,life,science_area_and_course_series,PCL,A&S catalogue,400
+PCL484H1,533,1,9,374,Seminars in Pharmacokinetics and Toxicokinetics,PCL,https://artsci.calendar.utoronto.ca/course/pcl484h1,True,life,science_area_and_course_series,PCL,A&S catalogue,400
+PCL490H1,534,1,9,603,Advanced Topics in Pharmacology and Toxicology,PCL,https://artsci.calendar.utoronto.ca/course/pcl490h1,True,life,science_area_and_course_series,PCL,A&S catalogue,400
+PCL497H1,535,1,9,604,Advanced Research in Pharmacology or Biomedical Toxicology,PCL,https://artsci.calendar.utoronto.ca/course/pcl497h1,True,life,science_area_and_course_series,PCL,A&S catalogue,400
+PCL498Y1,536,1,9,605,Advanced Research in Pharmacology or Biomedical Toxicology,PCL,https://artsci.calendar.utoronto.ca/course/pcl498y1,True,life,science_area_and_course_series,PCL,A&S catalogue,400
+PHC230H1,537,1,8,402,Pharmaceutics 1,PHC,https://artsci.calendar.utoronto.ca/course/phc230h1,True,life,science_area_and_course_series,PHC,A&S catalogue,200
+PHC300H1,538,1,9,403,Molecular Pharmacology 1,PHC,https://artsci.calendar.utoronto.ca/course/phc300h1,True,life,science_area_and_course_series,PHC,A&S catalogue,300
+PHC301H1,539,1,8,404,Molecular Pharmacology 2,PHC,https://artsci.calendar.utoronto.ca/course/phc301h1,True,life,science_area_and_course_series,PHC,A&S catalogue,300
+PHC320H1,540,1,8,375,Chemistry and Technologies in Drug Discovery,PHC,https://artsci.calendar.utoronto.ca/course/phc320h1,True,life,science_area_and_course_series,PHC,A&S catalogue,300
+PHC330H1,541,1,8,405,Pharmaceutics 2,PHC,https://artsci.calendar.utoronto.ca/course/phc330h1,True,life,science_area_and_course_series,PHC,A&S catalogue,300
+PHC331H1,542,1,9,406,Establishing the Bioequivalence of Pharmaceutical Products,PHC,https://artsci.calendar.utoronto.ca/course/phc331h1,True,life,science_area_and_course_series,PHC,A&S catalogue,300
+PHC340Y1,543,1,8,407,Pharmaceutical Chemistry Laboratory,PHC,https://artsci.calendar.utoronto.ca/course/phc340y1,True,life,science_area_and_course_series,PHC,A&S catalogue,300
+PHC401H1,544,1,9,408,Drug Transport across Biological Membranes,PHC,https://artsci.calendar.utoronto.ca/course/phc401h1,True,life,science_area_and_course_series,PHC,A&S catalogue,400
+PHC420H1,545,1,9,409,Application of Medicinal Chemistry to Pharmacology,PHC,https://artsci.calendar.utoronto.ca/course/phc420h1,True,life,science_area_and_course_series,PHC,A&S catalogue,400
+PHC432H1,546,1,9,410,Nanomedicines in Oncology,PHC,https://artsci.calendar.utoronto.ca/course/phc432h1,True,life,science_area_and_course_series,PHC,A&S catalogue,400
+PHC435H1,547,1,9,411,Pharmaceutical Data Acquisition and Analysis,PHC,https://artsci.calendar.utoronto.ca/course/phc435h1,True,life,science_area_and_course_series,PHC,A&S catalogue,400
+PHC462H1,548,1,9,412,Clinical Drug Development,PHC,https://artsci.calendar.utoronto.ca/course/phc462h1,True,life,science_area_and_course_series,PHC,A&S catalogue,400
+PHS373H1,549,1,9,568,Epidemiology,PHS,https://artsci.calendar.utoronto.ca/course/phs373h1,True,life,individual_content_review,PHS,A&S catalogue,300
+PHY131H1,550,1,1,376,Introduction to Physics I,PHY,https://artsci.calendar.utoronto.ca/course/phy131h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,100
+PHY132H1,551,1,2,378,Introduction to Physics II,PHY,https://artsci.calendar.utoronto.ca/course/phy132h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,100
+PHY151H1,552,1,1,377,Foundations of Physics I,PHY,https://artsci.calendar.utoronto.ca/course/phy151h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,100
+PHY152H1,553,1,2,380,Foundations of Physics II,PHY,https://artsci.calendar.utoronto.ca/course/phy152h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,100
+PHY198H1,554,1,9,413,Physics at the Cutting Edge,PHY,https://artsci.calendar.utoronto.ca/course/phy198h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,100
+PHY224H1,555,1,4,414,Practical Physics I,PHY,https://artsci.calendar.utoronto.ca/course/phy224h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,200
+PHY231H1,556,1,4,415,Physics of Living Systems,PHY,https://artsci.calendar.utoronto.ca/course/phy231h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,200
+PHY250H1,557,1,4,416,Electricity and Magnetism,PHY,https://artsci.calendar.utoronto.ca/course/phy250h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,200
+PHY252H1,558,1,4,417,Thermal Physics,PHY,https://artsci.calendar.utoronto.ca/course/phy252h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,200
+PHY254H1,559,1,4,418,Classical Mechanics,PHY,https://artsci.calendar.utoronto.ca/course/phy254h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,200
+PHY256H1,560,1,4,424,Introduction to Quantum Physics,PHY,https://artsci.calendar.utoronto.ca/course/phy256h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,200
+PHY265H1,561,1,9,425,Quantum Information,PHY,https://artsci.calendar.utoronto.ca/course/phy265h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,200
+PHY324H1,562,1,5,426,Practical Physics II,PHY,https://artsci.calendar.utoronto.ca/course/phy324h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,300
+PHY331H1,563,1,8,427,Introduction to Biological Physics,PHY,https://artsci.calendar.utoronto.ca/course/phy331h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,300
+PHY350H1,564,1,5,428,Electromagnetic Theory,PHY,https://artsci.calendar.utoronto.ca/course/phy350h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,300
+PHY354H1,565,1,5,429,Advanced Classical Mechanics,PHY,https://artsci.calendar.utoronto.ca/course/phy354h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,300
+PHY356H1,566,1,5,430,Quantum Mechanics I,PHY,https://artsci.calendar.utoronto.ca/course/phy356h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,300
+PHY357H1,567,1,8,431,Nuclear and Particle Physics,PHY,https://artsci.calendar.utoronto.ca/course/phy357h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,300
+PHY358H1,568,1,8,432,Quantum Materials: from Atoms to Crystals,PHY,https://artsci.calendar.utoronto.ca/course/phy358h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,300
+PHY359H1,569,1,9,433,Understanding Neural Networks using Physics,PHY,https://artsci.calendar.utoronto.ca/course/phy359h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,300
+PHY385H1,570,1,8,434,Introductory Optics,PHY,https://artsci.calendar.utoronto.ca/course/phy385h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,300
+PHY392H1,571,1,9,435,Physics of Climate,PHY,https://artsci.calendar.utoronto.ca/course/phy392h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,300
+PHY407H1,572,1,8,436,Computational Physics,PHY,https://artsci.calendar.utoronto.ca/course/phy407h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,400
+PHY408H1,573,1,8,437,Time Series Analysis,PHY,https://artsci.calendar.utoronto.ca/course/phy408h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,400
+PHY424H1,574,1,6,439,Advanced Physics Laboratory,PHY,https://artsci.calendar.utoronto.ca/course/phy424h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,400
+PHY426H1,575,1,7,440,Advanced Practical Physics I,PHY,https://artsci.calendar.utoronto.ca/course/phy426h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,400
+PHY428H1,576,1,8,441,Advanced Practical Physics II,PHY,https://artsci.calendar.utoronto.ca/course/phy428h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,400
+PHY429H1,577,1,9,442,Advanced Practical Physics III,PHY,https://artsci.calendar.utoronto.ca/course/phy429h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,400
+PHY431H1,578,1,9,443,Topics in Biological Physics,PHY,https://artsci.calendar.utoronto.ca/course/phy431h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,400
+PHY450H1,579,1,8,444,Relativistic Electrodynamics,PHY,https://artsci.calendar.utoronto.ca/course/phy450h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,400
+PHY452H1,580,1,9,446,Statistical Mechanics,PHY,https://artsci.calendar.utoronto.ca/course/phy452h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,400
+PHY454H1,581,1,9,447,Continuum Mechanics,PHY,https://artsci.calendar.utoronto.ca/course/phy454h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,400
+PHY456H1,582,1,8,448,Quantum Mechanics II,PHY,https://artsci.calendar.utoronto.ca/course/phy456h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,400
+PHY460H1,583,1,9,449,Nonlinear Physics,PHY,https://artsci.calendar.utoronto.ca/course/phy460h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,400
+PHY483H1,584,1,8,450,Relativity Theory I,PHY,https://artsci.calendar.utoronto.ca/course/phy483h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,400
+PHY484H1,585,1,9,451,Relativity Theory II,PHY,https://artsci.calendar.utoronto.ca/course/phy484h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,400
+PHY485H1,586,1,9,452,Laser Physics,PHY,https://artsci.calendar.utoronto.ca/course/phy485h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,400
+PHY487H1,587,1,9,453,Condensed Matter Physics,PHY,https://artsci.calendar.utoronto.ca/course/phy487h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,400
+PHY489H1,588,1,9,454,Introduction to High Energy Physics,PHY,https://artsci.calendar.utoronto.ca/course/phy489h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,400
+PHY491H1,589,1,9,455,Current Interpretations of Quantum Mechanics,PHY,https://artsci.calendar.utoronto.ca/course/phy491h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,400
+PHY492H1,590,1,9,456,Advanced Atmospheric Physics,PHY,https://artsci.calendar.utoronto.ca/course/phy492h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,400
+POL222H1,591,1,6,457,Introduction to Quantitative Reasoning I,POL,https://artsci.calendar.utoronto.ca/course/pol222h1,True,formal,individual_content_review,POL,A&S catalogue,200
+POL232H1,592,1,9,458,Introduction to Quantitative Reasoning II,POL,https://artsci.calendar.utoronto.ca/course/pol232h1,True,formal,individual_content_review,POL,A&S catalogue,200
+PSL201Y1,593,1,8,459,Basic Human Physiology,PSL,https://artsci.calendar.utoronto.ca/course/psl201y1,True,life,science_area_and_course_series,PSL,A&S catalogue,200
+PSL280H1,594,1,8,460,Introduction to Physiologic Adaptations of Marine Mammals,PSL,https://artsci.calendar.utoronto.ca/course/psl280h1,True,life,science_area_and_course_series,PSL,A&S catalogue,200
+PSL300H1,595,1,5,461,Human Physiology I,PSL,https://artsci.calendar.utoronto.ca/course/psl300h1,True,life,science_area_and_course_series,PSL,A&S catalogue,300
+PSL301H1,596,1,5,476,Human Physiology II,PSL,https://artsci.calendar.utoronto.ca/course/psl301h1,True,life,science_area_and_course_series,PSL,A&S catalogue,300
+PSL304H1,597,1,8,504,"Topics in Cellular, Molecular and Organismic Physiology I",PSL,https://artsci.calendar.utoronto.ca/course/psl304h1,True,life,science_area_and_course_series,PSL,A&S catalogue,300
+PSL305H1,598,1,8,505,"Topics in Cellular, Molecular and Organismic Physiology II",PSL,https://artsci.calendar.utoronto.ca/course/psl305h1,True,life,science_area_and_course_series,PSL,A&S catalogue,300
+PSL310H1,599,1,8,522,Clinical Reasoning,PSL,https://artsci.calendar.utoronto.ca/course/psl310h1,True,life,science_area_and_course_series,PSL,A&S catalogue,300
+PSL350H1,600,1,7,506,Mammalian Molecular Biology,PSL,https://artsci.calendar.utoronto.ca/course/psl350h1,True,life,science_area_and_course_series,PSL,A&S catalogue,300
+PSL372H1,601,1,7,521,Mammalian Physiology Laboratory,PSL,https://artsci.calendar.utoronto.ca/course/psl372h1,True,life,science_area_and_course_series,PSL,A&S catalogue,300
+PSL374H1,602,1,8,523,Advanced Physiology Laboratory,PSL,https://artsci.calendar.utoronto.ca/course/psl374h1,True,life,science_area_and_course_series,PSL,A&S catalogue,300
+PSL378H1,603,1,9,524,Field Physiology: Marine Mammal Autopsy,PSL,https://artsci.calendar.utoronto.ca/course/psl378h1,True,life,science_area_and_course_series,PSL,A&S catalogue,300
+PSL379H0,604,1,9,617,Comparative Marine Mammal Physiology in the Field,PSL,https://artsci.calendar.utoronto.ca/course/psl379h0,True,life,science_area_and_course_series,PSL,A&S catalogue,300
+PSL404H1,605,1,9,525,Regenerative Medicine,PSL,https://artsci.calendar.utoronto.ca/course/psl404h1,True,life,science_area_and_course_series,PSL,A&S catalogue,400
+PSL424H1,606,1,9,526,Cellular and Molecular Basis of Endocrine Disorders,PSL,https://artsci.calendar.utoronto.ca/course/psl424h1,True,life,science_area_and_course_series,PSL,A&S catalogue,400
+PSL425H1,607,1,9,527,Integrative Metabolism and its Endocrine Regulation,PSL,https://artsci.calendar.utoronto.ca/course/psl425h1,True,life,science_area_and_course_series,PSL,A&S catalogue,400
+PSL432H1,608,1,9,528,Theoretical Physiology,PSL,https://artsci.calendar.utoronto.ca/course/psl432h1,True,life,science_area_and_course_series,PSL,A&S catalogue,400
+PSL441H1,609,1,8,529,"Systems Neuroscience I: Neuroanatomy, Neurophysiology and Higher Cognition",PSL,https://artsci.calendar.utoronto.ca/course/psl441h1,True,life,science_area_and_course_series,PSL,A&S catalogue,400
+PSL442H1,610,1,9,530,Systems Neuroscience II: Sensory and Motor,PSL,https://artsci.calendar.utoronto.ca/course/psl442h1,True,life,science_area_and_course_series,PSL,A&S catalogue,400
+PSL445H1,611,1,9,531,Neuroscience: Cellular and Molecular,PSL,https://artsci.calendar.utoronto.ca/course/psl445h1,True,life,science_area_and_course_series,PSL,A&S catalogue,400
+PSL446H1,612,1,9,532,Neural Disorders,PSL,https://artsci.calendar.utoronto.ca/course/psl446h1,True,life,science_area_and_course_series,PSL,A&S catalogue,400
+PSL450H1,613,1,9,533,Mechanisms of Neural and Endocrinal Secretion,PSL,https://artsci.calendar.utoronto.ca/course/psl450h1,True,life,science_area_and_course_series,PSL,A&S catalogue,400
+PSL452H1,614,1,9,534,Membrane Physiology,PSL,https://artsci.calendar.utoronto.ca/course/psl452h1,True,life,science_area_and_course_series,PSL,A&S catalogue,400
+PSL462H1,615,1,9,535,Molecular Aspects of Cardiovascular Function,PSL,https://artsci.calendar.utoronto.ca/course/psl462h1,True,life,science_area_and_course_series,PSL,A&S catalogue,400
+PSL470H1,616,1,9,536,Cardiovascular Physiology,PSL,https://artsci.calendar.utoronto.ca/course/psl470h1,True,life,science_area_and_course_series,PSL,A&S catalogue,400
+PSL472H1,617,1,9,537,Sleep Physiology and Chronobiology,PSL,https://artsci.calendar.utoronto.ca/course/psl472h1,True,life,science_area_and_course_series,PSL,A&S catalogue,400
+PSL480H1,618,1,9,538,Diving Physiology of Marine Mammals,PSL,https://artsci.calendar.utoronto.ca/course/psl480h1,True,life,science_area_and_course_series,PSL,A&S catalogue,400
+PSL496Y1,619,1,9,539,Translational Physiology Research Project,PSL,https://artsci.calendar.utoronto.ca/course/psl496y1,True,life,science_area_and_course_series,PSL,A&S catalogue,400
+PSL497H1,620,1,9,540,Translational Physiology Research Project,PSL,https://artsci.calendar.utoronto.ca/course/psl497h1,True,life,science_area_and_course_series,PSL,A&S catalogue,400
+PSL498Y1,621,1,9,541,Project in Physiology,PSL,https://artsci.calendar.utoronto.ca/course/psl498y1,True,life,science_area_and_course_series,PSL,A&S catalogue,400
+PSL499H1,622,1,9,542,Project in Physiology,PSL,https://artsci.calendar.utoronto.ca/course/psl499h1,True,life,science_area_and_course_series,PSL,A&S catalogue,400
+PSY100H1,623,1,3,543,Introductory Psychology,PSY,https://artsci.calendar.utoronto.ca/course/psy100h1,True,behavioural,individual_content_review,PSY,A&S catalogue,100
+PSY201H1,624,1,4,544,Statistics I,PSY,https://artsci.calendar.utoronto.ca/course/psy201h1,True,formal,individual_content_review,PSY,A&S catalogue,200
+PSY202H1,625,1,7,606,Statistics II,PSY,https://artsci.calendar.utoronto.ca/course/psy202h1,True,formal,individual_content_review,PSY,A&S catalogue,200
+PSY203H1,626,1,9,545,Psychological Research,PSY,https://artsci.calendar.utoronto.ca/course/psy203h1,True,behavioural,individual_content_review,PSY,A&S catalogue,200
+PSY210H1,627,1,7,546,Introduction to Developmental Psychology,PSY,https://artsci.calendar.utoronto.ca/course/psy210h1,True,behavioural,individual_content_review,PSY,A&S catalogue,200
+PSY240H1,628,1,7,547,Introduction to Psychopathology and Clinical Science,PSY,https://artsci.calendar.utoronto.ca/course/psy240h1,True,behavioural,individual_content_review,PSY,A&S catalogue,200
+PSY260H1,629,1,7,548,Introduction to Learning and Plasticity,PSY,https://artsci.calendar.utoronto.ca/course/psy260h1,True,behavioural,individual_content_review,PSY,A&S catalogue,200
+PSY270H1,630,1,7,549,Introduction to Cognitive Psychology,PSY,https://artsci.calendar.utoronto.ca/course/psy270h1,True,behavioural,individual_content_review,PSY,A&S catalogue,200
+PSY280H1,631,1,7,552,Introduction to Sensation and Perception,PSY,https://artsci.calendar.utoronto.ca/course/psy280h1,True,behavioural,individual_content_review,PSY,A&S catalogue,200
+PSY290H1,632,1,7,553,Behavioural Neuroscience,PSY,https://artsci.calendar.utoronto.ca/course/psy290h1,True,behavioural,individual_content_review,PSY,A&S catalogue,200
+PSY304Y1,633,1,9,607,Group Research Project,PSY,https://artsci.calendar.utoronto.ca/course/psy304y1,True,behavioural,individual_content_review,PSY,A&S catalogue,300
+PSY305H1,634,1,9,639,The Treatment of Psychological Data,PSY,https://artsci.calendar.utoronto.ca/course/psy305h1,True,formal,individual_content_review,PSY,A&S catalogue,300
+PSY309H1,635,1,8,640,Research Specialization: Practicum,PSY,https://artsci.calendar.utoronto.ca/course/psy309h1,True,behavioural,individual_content_review,PSY,A&S catalogue,300
+PSY312H1,636,1,9,608,Cognitive Development,PSY,https://artsci.calendar.utoronto.ca/course/psy312h1,True,behavioural,individual_content_review,PSY,A&S catalogue,300
+PSY313H1,637,1,9,609,Psychology of Aging,PSY,https://artsci.calendar.utoronto.ca/course/psy313h1,True,behavioural,individual_content_review,PSY,A&S catalogue,300
+PSY316H1,638,1,9,610,Perceptual Development,PSY,https://artsci.calendar.utoronto.ca/course/psy316h1,True,behavioural,individual_content_review,PSY,A&S catalogue,300
+PSY319H1,639,1,8,641,Developmental Laboratory,PSY,https://artsci.calendar.utoronto.ca/course/psy319h1,True,behavioural,individual_content_review,PSY,A&S catalogue,300
+PSY329H1,640,1,8,642,Social Psychology Laboratory,PSY,https://artsci.calendar.utoronto.ca/course/psy329h1,True,behavioural,individual_content_review,PSY,A&S catalogue,300
+PSY330H1,641,1,9,611,Psychological Measurement,PSY,https://artsci.calendar.utoronto.ca/course/psy330h1,True,behavioural,individual_content_review,PSY,A&S catalogue,300
+PSY333H1,642,1,9,612,Health Psychology,PSY,https://artsci.calendar.utoronto.ca/course/psy333h1,True,behavioural,individual_content_review,PSY,A&S catalogue,300
+PSY339H1,643,1,8,643,Individual Differences Laboratory,PSY,https://artsci.calendar.utoronto.ca/course/psy339h1,True,behavioural,individual_content_review,PSY,A&S catalogue,300
+PSY341H1,644,1,9,613,Psychopathologies of Childhood,PSY,https://artsci.calendar.utoronto.ca/course/psy341h1,True,behavioural,individual_content_review,PSY,A&S catalogue,300
+PSY342H1,645,1,9,614,Cognition and Psychopathology,PSY,https://artsci.calendar.utoronto.ca/course/psy342h1,True,behavioural,individual_content_review,PSY,A&S catalogue,300
+PSY349H1,646,1,8,644,Laboratory in Social Psychological Field Methods,PSY,https://artsci.calendar.utoronto.ca/course/psy349h1,True,behavioural,individual_content_review,PSY,A&S catalogue,300
+PSY359H1,647,1,8,645,Human Neuroimaging Laboratory,PSY,https://artsci.calendar.utoronto.ca/course/psy359h1,True,behavioural,individual_content_review,PSY,A&S catalogue,300
+PSY360H1,648,1,9,615,Associative Learning,PSY,https://artsci.calendar.utoronto.ca/course/psy360h1,True,behavioural,individual_content_review,PSY,A&S catalogue,300
+PSY362H1,649,1,8,616,Animal Cognition,PSY,https://artsci.calendar.utoronto.ca/course/psy362h1,True,behavioural,individual_content_review,PSY,A&S catalogue,300
+PSY369H1,650,1,8,646,Psychobiology Laboratory,PSY,https://artsci.calendar.utoronto.ca/course/psy369h1,True,behavioural,individual_content_review,PSY,A&S catalogue,300
+PSY370H1,651,1,8,618,Thinking and Reasoning,PSY,https://artsci.calendar.utoronto.ca/course/psy370h1,True,behavioural,individual_content_review,PSY,A&S catalogue,300
+PSY371H1,652,1,9,619,Higher Cognitive Processes,PSY,https://artsci.calendar.utoronto.ca/course/psy371h1,True,behavioural,individual_content_review,PSY,A&S catalogue,300
+PSY372H1,653,1,9,620,Human Memory,PSY,https://artsci.calendar.utoronto.ca/course/psy372h1,True,behavioural,individual_content_review,PSY,A&S catalogue,300
+PSY378H1,654,1,9,621,Engineering Psychology,PSY,https://artsci.calendar.utoronto.ca/course/psy378h1,True,behavioural,individual_content_review,PSY,A&S catalogue,300
+PSY379H1,655,1,8,647,Human Memory and Learning Laboratory,PSY,https://artsci.calendar.utoronto.ca/course/psy379h1,True,behavioural,individual_content_review,PSY,A&S catalogue,300
+PSY380H1,656,1,9,622,Vision Science,PSY,https://artsci.calendar.utoronto.ca/course/psy380h1,True,behavioural,individual_content_review,PSY,A&S catalogue,300
+PSY389H1,657,1,8,648,Perception Laboratory,PSY,https://artsci.calendar.utoronto.ca/course/psy389h1,True,behavioural,individual_content_review,PSY,A&S catalogue,300
+PSY390H1,658,1,9,623,Behavioural Genetics,PSY,https://artsci.calendar.utoronto.ca/course/psy390h1,True,behavioural,individual_content_review,PSY,A&S catalogue,300
+PSY396H1,659,1,9,624,Neurochemical Basis of Behaviour,PSY,https://artsci.calendar.utoronto.ca/course/psy396h1,True,behavioural,individual_content_review,PSY,A&S catalogue,300
+PSY397H1,660,1,9,625,Biological Rhythms,PSY,https://artsci.calendar.utoronto.ca/course/psy397h1,True,behavioural,individual_content_review,PSY,A&S catalogue,300
+PSY400Y1,661,1,9,649,Research Specialization: Thesis,PSY,https://artsci.calendar.utoronto.ca/course/psy400y1,True,behavioural,individual_content_review,PSY,A&S catalogue,400
+PSY410H1,662,1,9,650,Developmental Psychology Seminar,PSY,https://artsci.calendar.utoronto.ca/course/psy410h1,True,behavioural,individual_content_review,PSY,A&S catalogue,400
+PSY417H1,663,1,9,626,Aging and Social Cognition,PSY,https://artsci.calendar.utoronto.ca/course/psy417h1,True,behavioural,individual_content_review,PSY,A&S catalogue,400
+PSY440H1,664,1,9,651,Seminar in Psychopathology and Clinical Science,PSY,https://artsci.calendar.utoronto.ca/course/psy440h1,True,behavioural,individual_content_review,PSY,A&S catalogue,400
+PSY460H1,665,1,9,652,Seminar in Learning,PSY,https://artsci.calendar.utoronto.ca/course/psy460h1,True,behavioural,individual_content_review,PSY,A&S catalogue,400
+PSY470H1,666,1,9,653,Seminar in Human Memory,PSY,https://artsci.calendar.utoronto.ca/course/psy470h1,True,behavioural,individual_content_review,PSY,A&S catalogue,400
+PSY471H1,667,1,9,654,Seminar in Cognition,PSY,https://artsci.calendar.utoronto.ca/course/psy471h1,True,behavioural,individual_content_review,PSY,A&S catalogue,400
+PSY473H1,668,1,9,627,Social Cognitive Neuroscience,PSY,https://artsci.calendar.utoronto.ca/course/psy473h1,True,behavioural,individual_content_review,PSY,A&S catalogue,400
+PSY474H1,669,1,9,655,Computation in Psychology,PSY,https://artsci.calendar.utoronto.ca/course/psy474h1,True,formal,individual_content_review,PSY,A&S catalogue,400
+PSY475H1,670,1,9,628,Attention and Performance,PSY,https://artsci.calendar.utoronto.ca/course/psy475h1,True,behavioural,individual_content_review,PSY,A&S catalogue,400
+PSY480H1,671,1,9,656,Seminar in Perception,PSY,https://artsci.calendar.utoronto.ca/course/psy480h1,True,behavioural,individual_content_review,PSY,A&S catalogue,400
+PSY490H1,672,1,9,657,Seminar in Behavioural Neuroscience,PSY,https://artsci.calendar.utoronto.ca/course/psy490h1,True,behavioural,individual_content_review,PSY,A&S catalogue,400
+PSY492H1,673,1,9,629,Neurobiology of Learning and Memory,PSY,https://artsci.calendar.utoronto.ca/course/psy492h1,True,behavioural,individual_content_review,PSY,A&S catalogue,400
+PSY493H1,674,1,9,630,Cognitive Neuroscience,PSY,https://artsci.calendar.utoronto.ca/course/psy493h1,True,behavioural,individual_content_review,PSY,A&S catalogue,400
+PSY494H1,675,1,9,631,Physiology and Psychology of Emotion,PSY,https://artsci.calendar.utoronto.ca/course/psy494h1,True,behavioural,individual_content_review,PSY,A&S catalogue,400
+PSY495H1,676,1,9,632,Sex and the Brain,PSY,https://artsci.calendar.utoronto.ca/course/psy495h1,True,behavioural,individual_content_review,PSY,A&S catalogue,400
+PSY496H1,677,1,9,633,Cognitive Dysfunction in Neurological Disorders,PSY,https://artsci.calendar.utoronto.ca/course/psy496h1,True,behavioural,individual_content_review,PSY,A&S catalogue,400
+PSY497H1,678,1,9,658,Seminar in Biological Timing,PSY,https://artsci.calendar.utoronto.ca/course/psy497h1,True,behavioural,individual_content_review,PSY,A&S catalogue,400
+RSM338H1,679,1,9,686,Applications of Machine Learning in Finance,RSM,https://artsci.calendar.utoronto.ca/course/rsm338h1,True,formal,individual_content_review,RSM,A&S catalogue,300
+RSM371H1,680,1,9,564,Data and Information Management for Business Analytics,RSM,https://artsci.calendar.utoronto.ca/course/rsm371h1,True,formal,individual_content_review,RSM,A&S catalogue,300
+RSM384H1,681,1,9,687,Sports Analytics,RSM,https://artsci.calendar.utoronto.ca/course/rsm384h1,True,formal,individual_content_review,RSM,A&S catalogue,300
+RSM470H1,682,1,9,688,Management Science Modeling with Spreadsheets,RSM,https://artsci.calendar.utoronto.ca/course/rsm470h1,True,formal,individual_content_review,RSM,A&S catalogue,400
+SOC202H1,683,1,6,565,Introduction to Quantitative Methods in Sociology,SOC,https://artsci.calendar.utoronto.ca/course/soc202h1,True,formal,individual_content_review,SOC,A&S catalogue,200
+SOC252H1,684,1,7,566,Intermediate Quantitative Methods in Sociology,SOC,https://artsci.calendar.utoronto.ca/course/soc252h1,True,formal,individual_content_review,SOC,A&S catalogue,200
+STA220H1,685,1,4,567,The Practice of Statistics I,STA,https://artsci.calendar.utoronto.ca/course/sta220h1,True,formal,science_area_and_course_series,STA,A&S catalogue,200
+STA221H1,686,1,5,634,The Practice of Statistics II,STA,https://artsci.calendar.utoronto.ca/course/sta221h1,True,formal,science_area_and_course_series,STA,A&S catalogue,200
+STA237H1,687,1,5,569,"Probability, Statistics and Data Analysis I",STA,https://artsci.calendar.utoronto.ca/course/sta237h1,True,formal,science_area_and_course_series,STA,A&S catalogue,200
+STA238H1,688,1,6,577,"Probability, Statistics and Data Analysis II",STA,https://artsci.calendar.utoronto.ca/course/sta238h1,True,formal,science_area_and_course_series,STA,A&S catalogue,200
+STA247H1,689,1,5,570,Probability with Computer Applications,STA,https://artsci.calendar.utoronto.ca/course/sta247h1,True,formal,science_area_and_course_series,STA,A&S catalogue,200
+STA248H1,690,1,6,578,Statistics for Computer Scientists,STA,https://artsci.calendar.utoronto.ca/course/sta248h1,True,formal,science_area_and_course_series,STA,A&S catalogue,200
+STA255H1,691,1,6,659,Statistical Theory,STA,https://artsci.calendar.utoronto.ca/course/sta255h1,True,formal,science_area_and_course_series,STA,A&S catalogue,200
+STA257H1,692,1,5,571,Probability and Statistics I,STA,https://artsci.calendar.utoronto.ca/course/sta257h1,True,formal,science_area_and_course_series,STA,A&S catalogue,200
+STA261H1,693,1,6,579,Probability and Statistics II,STA,https://artsci.calendar.utoronto.ca/course/sta261h1,True,formal,science_area_and_course_series,STA,A&S catalogue,200
+STA272H1,694,1,9,689,Statistical Models for Data Science,STA,https://artsci.calendar.utoronto.ca/course/sta272h1,True,formal,science_area_and_course_series,STA,A&S catalogue,200
+STA288H1,695,1,4,587,Statistics and Scientific Inquiry in the Life Sciences,STA,https://artsci.calendar.utoronto.ca/course/sta288h1,True,formal,science_area_and_course_series,STA,A&S catalogue,200
+STA302H1,696,1,7,690,Methods of Data Analysis I,STA,https://artsci.calendar.utoronto.ca/course/sta302h1,True,formal,science_area_and_course_series,STA,A&S catalogue,300
+STA303H1,697,1,8,692,Methods of Data Analysis II,STA,https://artsci.calendar.utoronto.ca/course/sta303h1,True,formal,science_area_and_course_series,STA,A&S catalogue,300
+STA304H1,698,1,8,693,"Surveys, Sampling and Observational Data",STA,https://artsci.calendar.utoronto.ca/course/sta304h1,True,formal,science_area_and_course_series,STA,A&S catalogue,300
+STA305H1,699,1,8,694,Design and Analysis of Experiments,STA,https://artsci.calendar.utoronto.ca/course/sta305h1,True,formal,science_area_and_course_series,STA,A&S catalogue,300
+STA313H1,700,1,9,695,Data Visualization,STA,https://artsci.calendar.utoronto.ca/course/sta313h1,True,formal,science_area_and_course_series,STA,A&S catalogue,300
+STA314H1,701,1,8,696,Statistical Methods for Machine Learning I,STA,https://artsci.calendar.utoronto.ca/course/sta314h1,True,formal,science_area_and_course_series,STA,A&S catalogue,300
+STA347H1,702,1,7,701,Probability,STA,https://artsci.calendar.utoronto.ca/course/sta347h1,True,formal,science_area_and_course_series,STA,A&S catalogue,300
+STA355H1,703,1,7,704,Theory of Statistical Practice,STA,https://artsci.calendar.utoronto.ca/course/sta355h1,True,formal,science_area_and_course_series,STA,A&S catalogue,300
+STA357H1,704,1,8,705,Theoretical Probability,STA,https://artsci.calendar.utoronto.ca/course/sta357h1,True,formal,science_area_and_course_series,STA,A&S catalogue,300
+STA365H1,705,1,9,706,Applied Bayesian Statistics,STA,https://artsci.calendar.utoronto.ca/course/sta365h1,True,formal,science_area_and_course_series,STA,A&S catalogue,300
+STA410H1,706,1,9,707,Statistical Computation,STA,https://artsci.calendar.utoronto.ca/course/sta410h1,True,formal,science_area_and_course_series,STA,A&S catalogue,400
+STA414H1,707,1,9,708,Statistical Methods for Machine Learning II,STA,https://artsci.calendar.utoronto.ca/course/sta414h1,True,formal,science_area_and_course_series,STA,A&S catalogue,400
+STA422H1,708,1,9,709,Theory of Statistical Inference,STA,https://artsci.calendar.utoronto.ca/course/sta422h1,True,formal,science_area_and_course_series,STA,A&S catalogue,400
+STA437H1,709,1,9,710,Methods for Multivariate Data,STA,https://artsci.calendar.utoronto.ca/course/sta437h1,True,formal,science_area_and_course_series,STA,A&S catalogue,400
+STA442H1,710,1,9,711,Methods of Applied Statistics,STA,https://artsci.calendar.utoronto.ca/course/sta442h1,True,formal,science_area_and_course_series,STA,A&S catalogue,400
+STA447H1,711,1,9,712,Stochastic Processes,STA,https://artsci.calendar.utoronto.ca/course/sta447h1,True,formal,science_area_and_course_series,STA,A&S catalogue,400
+STA452H1,712,1,8,713,Mathematical Statistics I,STA,https://artsci.calendar.utoronto.ca/course/sta452h1,True,formal,science_area_and_course_series,STA,A&S catalogue,400
+STA453H1,713,1,9,714,Mathematical Statistics II,STA,https://artsci.calendar.utoronto.ca/course/sta453h1,True,formal,science_area_and_course_series,STA,A&S catalogue,400
+STA457H1,714,1,9,715,Time Series Analysis,STA,https://artsci.calendar.utoronto.ca/course/sta457h1,True,formal,science_area_and_course_series,STA,A&S catalogue,400
+STA465H1,715,1,9,716,Spatial Data Analysis,STA,https://artsci.calendar.utoronto.ca/course/sta465h1,True,formal,science_area_and_course_series,STA,A&S catalogue,400
+STA480H1,716,1,9,717,Fundamentals of Statistical Genetics,STA,https://artsci.calendar.utoronto.ca/course/sta480h1,True,formal,science_area_and_course_series,STA,A&S catalogue,400
+STA490Y1,717,1,9,718,"Statistical Consultation, Communication, and Collaboration",STA,https://artsci.calendar.utoronto.ca/course/sta490y1,True,formal,science_area_and_course_series,STA,A&S catalogue,400

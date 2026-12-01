@@ -1,0 +1,10 @@
+code,block,block_size,stratum,block_order,title,subject_code,url,in_lcc,domain,scope_method,area,campus,level
+BIO120H1,67,1,3,6,Adaptation and Biodiversity,BIO,https://artsci.calendar.utoronto.ca/course/bio120h1,True,life,science_area_and_course_series,BIO,A&S catalogue,100
+BIO130H1,68,1,3,7,Molecular and Cell Biology,BIO,https://artsci.calendar.utoronto.ca/course/bio130h1,True,life,science_area_and_course_series,BIO,A&S catalogue,100
+BIO230H1,70,1,5,27,From Genes to Organisms,BIO,https://artsci.calendar.utoronto.ca/course/bio230h1,True,life,science_area_and_course_series,BIO,A&S catalogue,200
+BIO255H1,72,1,5,13,From Genes to Organisms with Advanced Laboratory,BIO,https://artsci.calendar.utoronto.ca/course/bio255h1,True,life,science_area_and_course_series,BIO,A&S catalogue,200
+BIO270H1,74,1,5,14,Animal Physiology I,BIO,https://artsci.calendar.utoronto.ca/course/bio270h1,True,life,science_area_and_course_series,BIO,A&S catalogue,200
+BIO260H1,73,1,6,29,Concepts in Genetics,BIO,https://artsci.calendar.utoronto.ca/course/bio260h1,True,life,science_area_and_course_series,BIO,A&S catalogue,200
+BIO271H1,75,1,6,15,Animal Physiology II,BIO,https://artsci.calendar.utoronto.ca/course/bio271h1,True,life,science_area_and_course_series,BIO,A&S catalogue,200
+BIO220H1,69,1,7,11,From Genomes to Ecosystems in a Changing World,BIO,https://artsci.calendar.utoronto.ca/course/bio220h1,True,life,science_area_and_course_series,BIO,A&S catalogue,200
+BIO251H1,71,1,9,12,"Form, Function and Development in Plants",BIO,https://artsci.calendar.utoronto.ca/course/bio251h1,True,life,science_area_and_course_series,BIO,A&S catalogue,200

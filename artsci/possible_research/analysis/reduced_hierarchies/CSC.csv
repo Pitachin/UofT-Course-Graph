@@ -1,0 +1,60 @@
+code,block,block_size,stratum,block_order,title,subject_code,url,in_lcc,area,campus,level
+CSC108H1,432,1,3,301,Introduction to Computer Programming,CSC,https://artsci.calendar.utoronto.ca/course/csc108h1,True,CSC,A&S catalogue,100
+CSC110Y1,433,1,3,302,Foundations of Computer Science I,CSC,https://artsci.calendar.utoronto.ca/course/csc110y1,True,CSC,A&S catalogue,100
+CSC111H1,434,1,4,303,Foundations of Computer Science II,CSC,https://artsci.calendar.utoronto.ca/course/csc111h1,True,CSC,A&S catalogue,100
+CSC148H1,435,1,4,304,Introduction to Computer Science,CSC,https://artsci.calendar.utoronto.ca/course/csc148h1,True,CSC,A&S catalogue,100
+CSC165H1,436,1,5,306,Mathematical Expression and Reasoning for Computer Science,CSC,https://artsci.calendar.utoronto.ca/course/csc165h1,True,CSC,A&S catalogue,100
+CSC207H1,437,1,6,307,Software Design,CSC,https://artsci.calendar.utoronto.ca/course/csc207h1,True,CSC,A&S catalogue,200
+CSC236H1,439,1,6,309,Introduction to the Theory of Computation,CSC,https://artsci.calendar.utoronto.ca/course/csc236h1,True,CSC,A&S catalogue,200
+CSC240H1,440,1,6,310,Enriched Introduction to the Theory of Computation,CSC,https://artsci.calendar.utoronto.ca/course/csc240h1,True,CSC,A&S catalogue,200
+CSC209H1,438,1,7,308,Software Tools and Systems Programming,CSC,https://artsci.calendar.utoronto.ca/course/csc209h1,True,CSC,A&S catalogue,200
+CSC258H1,441,1,7,311,Computer Organization,CSC,https://artsci.calendar.utoronto.ca/course/csc258h1,True,CSC,A&S catalogue,200
+CSC263H1,442,1,7,1941,Data Structures and Analysis,CSC,https://artsci.calendar.utoronto.ca/course/csc263h1,True,CSC,A&S catalogue,200
+CSC265H1,443,1,7,312,Enriched Data Structures and Analysis,CSC,https://artsci.calendar.utoronto.ca/course/csc265h1,True,CSC,A&S catalogue,200
+CSC343H1,459,1,7,1014,Introduction to Databases,CSC,https://artsci.calendar.utoronto.ca/course/csc343h1,True,CSC,A&S catalogue,300
+CSC301H1,445,1,8,314,Introduction to Software Engineering,CSC,https://artsci.calendar.utoronto.ca/course/csc301h1,True,CSC,A&S catalogue,300
+CSC311H1,452,1,8,1945,Introduction to Machine Learning,CSC,https://artsci.calendar.utoronto.ca/course/csc311h1,True,CSC,A&S catalogue,300
+CSC317H1,454,1,8,1032,Computer Graphics,CSC,https://artsci.calendar.utoronto.ca/course/csc317h1,True,CSC,A&S catalogue,300
+CSC318H1,455,1,8,319,The Design of Interactive Computational Media,CSC,https://artsci.calendar.utoronto.ca/course/csc318h1,True,CSC,A&S catalogue,300
+CSC320H1,456,1,8,1946,Introduction to Visual Computing,CSC,https://artsci.calendar.utoronto.ca/course/csc320h1,True,CSC,A&S catalogue,300
+CSC324H1,457,1,8,1947,Principles of Programming Languages,CSC,https://artsci.calendar.utoronto.ca/course/csc324h1,True,CSC,A&S catalogue,300
+CSC336H1,458,1,8,1022,Numerical Methods,CSC,https://artsci.calendar.utoronto.ca/course/csc336h1,True,CSC,A&S catalogue,300
+CSC369H1,463,1,8,323,Operating Systems,CSC,https://artsci.calendar.utoronto.ca/course/csc369h1,True,CSC,A&S catalogue,300
+CSC373H1,464,1,8,1948,"Algorithm Design, Analysis & Complexity",CSC,https://artsci.calendar.utoronto.ca/course/csc373h1,True,CSC,A&S catalogue,300
+CSC384H1,466,1,8,1951,Introduction to Artificial Intelligence,CSC,https://artsci.calendar.utoronto.ca/course/csc384h1,True,CSC,A&S catalogue,300
+CSC417H1,473,1,8,1033,Physics-Based Animation,CSC,https://artsci.calendar.utoronto.ca/course/csc417h1,True,CSC,A&S catalogue,400
+CSC419H1,474,1,8,1034,Geometry Processing,CSC,https://artsci.calendar.utoronto.ca/course/csc419h1,True,CSC,A&S catalogue,400
+CSC463H1,483,1,8,326,Computational Complexity and Computability,CSC,https://artsci.calendar.utoronto.ca/course/csc463h1,True,CSC,A&S catalogue,400
+CSC271H1,444,1,9,313,Computational Principles and Methods for Data Science,CSC,https://artsci.calendar.utoronto.ca/course/csc271h1,True,CSC,A&S catalogue,200
+CSC302H1,446,1,9,315,Engineering Large Software Systems,CSC,https://artsci.calendar.utoronto.ca/course/csc302h1,True,CSC,A&S catalogue,300
+CSC303H1,447,1,9,1942,Social and Information Networks,CSC,https://artsci.calendar.utoronto.ca/course/csc303h1,True,CSC,A&S catalogue,300
+CSC304H1,448,1,9,1943,Algorithmic Game Theory and Mechanism Design,CSC,https://artsci.calendar.utoronto.ca/course/csc304h1,True,CSC,A&S catalogue,300
+CSC308H1,449,1,9,316,Technology Leadership,CSC,https://artsci.calendar.utoronto.ca/course/csc308h1,True,CSC,A&S catalogue,300
+CSC309H1,450,1,9,317,Programming on the Web,CSC,https://artsci.calendar.utoronto.ca/course/csc309h1,True,CSC,A&S catalogue,300
+CSC310H1,451,1,9,1944,Information Theory,CSC,https://artsci.calendar.utoronto.ca/course/csc310h1,True,CSC,A&S catalogue,300
+CSC316H1,453,1,9,318,Data Visualization: Foundations and Advanced Programming,CSC,https://artsci.calendar.utoronto.ca/course/csc316h1,True,CSC,A&S catalogue,300
+CSC364H1,460,1,9,320,Foundations of Computer Security,CSC,https://artsci.calendar.utoronto.ca/course/csc364h1,True,CSC,A&S catalogue,300
+CSC367H1,461,1,9,321,Parallel Programming,CSC,https://artsci.calendar.utoronto.ca/course/csc367h1,True,CSC,A&S catalogue,300
+CSC368H1,462,1,9,322,Computer Architecture,CSC,https://artsci.calendar.utoronto.ca/course/csc368h1,True,CSC,A&S catalogue,300
+CSC374H1,465,1,9,1950,Introduction to Quantum Computing,CSC,https://artsci.calendar.utoronto.ca/course/csc374h1,True,CSC,A&S catalogue,300
+CSC385H1,467,1,9,324,Microprocessor Systems,CSC,https://artsci.calendar.utoronto.ca/course/csc385h1,True,CSC,A&S catalogue,300
+CSC401H1,468,1,9,1952,Natural Language Computing,CSC,https://artsci.calendar.utoronto.ca/course/csc401h1,True,CSC,A&S catalogue,400
+CSC404H1,469,1,9,1953,Introduction to Video Game Design,CSC,https://artsci.calendar.utoronto.ca/course/csc404h1,True,CSC,A&S catalogue,400
+CSC410H1,470,1,9,325,Software Testing and Verification,CSC,https://artsci.calendar.utoronto.ca/course/csc410h1,True,CSC,A&S catalogue,400
+CSC412H1,471,1,9,1987,Probabilistic Learning and Reasoning,CSC,https://artsci.calendar.utoronto.ca/course/csc412h1,True,CSC,A&S catalogue,400
+CSC413H1,472,1,9,1988,Neural Networks and Deep Learning,CSC,https://artsci.calendar.utoronto.ca/course/csc413h1,True,CSC,A&S catalogue,400
+CSC420H1,475,1,9,1989,Introduction to Image Understanding,CSC,https://artsci.calendar.utoronto.ca/course/csc420h1,True,CSC,A&S catalogue,400
+CSC428H1,476,1,9,1954,Human-Computer Interaction,CSC,https://artsci.calendar.utoronto.ca/course/csc428h1,True,CSC,A&S catalogue,400
+CSC436H1,477,1,9,1023,Numerical Algorithms,CSC,https://artsci.calendar.utoronto.ca/course/csc436h1,True,CSC,A&S catalogue,400
+CSC438H1,478,1,9,1955,Computability and Logic,CSC,https://artsci.calendar.utoronto.ca/course/csc438h1,True,CSC,A&S catalogue,400
+CSC443H1,479,1,9,1956,Database System Technology,CSC,https://artsci.calendar.utoronto.ca/course/csc443h1,True,CSC,A&S catalogue,400
+CSC448H1,480,1,9,1957,Formal Languages and Automata,CSC,https://artsci.calendar.utoronto.ca/course/csc448h1,True,CSC,A&S catalogue,400
+CSC457H1,481,1,9,1958,Principles of Computer Networks,CSC,https://artsci.calendar.utoronto.ca/course/csc457h1,True,CSC,A&S catalogue,400
+CSC458H1,482,1,9,1959,Computer Networking Systems,CSC,https://artsci.calendar.utoronto.ca/course/csc458h1,True,CSC,A&S catalogue,400
+CSC465H1,484,1,9,1040,Formal Methods in Software Design,CSC,https://artsci.calendar.utoronto.ca/course/csc465h1,True,CSC,A&S catalogue,400
+CSC466H1,485,1,9,1035,Numerical Methods for Optimization Problems,CSC,https://artsci.calendar.utoronto.ca/course/csc466h1,True,CSC,A&S catalogue,400
+CSC469H1,486,1,9,327,Operating Systems Design and Implementation,CSC,https://artsci.calendar.utoronto.ca/course/csc469h1,True,CSC,A&S catalogue,400
+CSC473H1,487,1,9,1960,Advanced Algorithm Design,CSC,https://artsci.calendar.utoronto.ca/course/csc473h1,True,CSC,A&S catalogue,400
+CSC485H1,488,1,9,1961,Computational Linguistics,CSC,https://artsci.calendar.utoronto.ca/course/csc485h1,True,CSC,A&S catalogue,400
+CSC486H1,489,1,9,1962,Knowledge Representation and Reasoning,CSC,https://artsci.calendar.utoronto.ca/course/csc486h1,True,CSC,A&S catalogue,400
+CSC488H1,490,1,9,1963,Compilers and Interpreters,CSC,https://artsci.calendar.utoronto.ca/course/csc488h1,True,CSC,A&S catalogue,400

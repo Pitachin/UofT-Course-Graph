@@ -1,0 +1,1279 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d1" for="edge" attr.name="course_edges" attr.type="long" />
+  <key id="d0" for="edge" attr.name="weight" attr.type="double" />
+  <graph edgedefault="directed">
+    <node id="ACT" />
+    <node id="AFR" />
+    <node id="ANA" />
+    <node id="ANT" />
+    <node id="APM" />
+    <node id="ARH" />
+    <node id="AST" />
+    <node id="BCB" />
+    <node id="BCH" />
+    <node id="BIO" />
+    <node id="CAR" />
+    <node id="CAS" />
+    <node id="CDN" />
+    <node id="CHM" />
+    <node id="CIN" />
+    <node id="CJH" />
+    <node id="CJS" />
+    <node id="CLA" />
+    <node id="COG" />
+    <node id="CRI" />
+    <node id="CSB" />
+    <node id="CSC" />
+    <node id="CSE" />
+    <node id="CTA" />
+    <node id="DTS" />
+    <node id="EAS" />
+    <node id="ECO" />
+    <node id="EEB" />
+    <node id="EHJ" />
+    <node id="ENG" />
+    <node id="ENV" />
+    <node id="ESS" />
+    <node id="EUR" />
+    <node id="FRE" />
+    <node id="FSL" />
+    <node id="GGR" />
+    <node id="HIS" />
+    <node id="HMB" />
+    <node id="HPS" />
+    <node id="IMM" />
+    <node id="INS" />
+    <node id="IRE" />
+    <node id="IRW" />
+    <node id="JAA" />
+    <node id="JAL" />
+    <node id="JAV" />
+    <node id="JCL" />
+    <node id="JEG" />
+    <node id="JEH" />
+    <node id="JFL" />
+    <node id="JGA" />
+    <node id="JGE" />
+    <node id="JHA" />
+    <node id="JHM" />
+    <node id="JHN" />
+    <node id="JHU" />
+    <node id="JIG" />
+    <node id="JIH" />
+    <node id="JJH" />
+    <node id="JLP" />
+    <node id="JLS" />
+    <node id="JNS" />
+    <node id="JPA" />
+    <node id="JPE" />
+    <node id="JPF" />
+    <node id="JPH" />
+    <node id="JPM" />
+    <node id="JQR" />
+    <node id="JSC" />
+    <node id="JSU" />
+    <node id="LAS" />
+    <node id="LIN" />
+    <node id="LMP" />
+    <node id="MAT" />
+    <node id="MGY" />
+    <node id="MIJ" />
+    <node id="MUN" />
+    <node id="NFS" />
+    <node id="NMC" />
+    <node id="PCL" />
+    <node id="PHC" />
+    <node id="PHL" />
+    <node id="PHS" />
+    <node id="PHY" />
+    <node id="POL" />
+    <node id="PRT" />
+    <node id="PSL" />
+    <node id="PSY" />
+    <node id="RLG" />
+    <node id="RSM" />
+    <node id="SDS" />
+    <node id="SOC" />
+    <node id="SPA" />
+    <node id="STA" />
+    <node id="URB" />
+    <node id="WGS" />
+    <edge source="ACT" target="RSM">
+      <data key="d0">0.16713754054540217</data>
+      <data key="d1">3</data>
+    </edge>
+    <edge source="AFR" target="HIS">
+      <data key="d0">0.19736301049255348</data>
+      <data key="d1">6</data>
+    </edge>
+    <edge source="AFR" target="JAA">
+      <data key="d0">1.0195454478232662</data>
+      <data key="d1">3</data>
+    </edge>
+    <edge source="AFR" target="JQR">
+      <data key="d0">0.48089834696298783</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="ANA" target="HMB">
+      <data key="d0">0.2530848692773169</data>
+      <data key="d1">5</data>
+    </edge>
+    <edge source="ANA" target="JHA">
+      <data key="d0">0.36926937306885504</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="ANT" target="ARH">
+      <data key="d0">0.20830135171881145</data>
+      <data key="d1">5</data>
+    </edge>
+    <edge source="ANT" target="EAS">
+      <data key="d0">0.11905101916564337</data>
+      <data key="d1">2</data>
+    </edge>
+    <edge source="ANT" target="ENV">
+      <data key="d0">0.12727352087099064</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="ANT" target="JAA">
+      <data key="d0">0.30939435251019803</data>
+      <data key="d1">3</data>
+    </edge>
+    <edge source="ANT" target="JAL">
+      <data key="d0">0.19904931971422546</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="ANT" target="JGA">
+      <data key="d0">0.23090777506376875</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="ANT" target="LIN">
+      <data key="d0">0.14422890342748268</data>
+      <data key="d1">2</data>
+    </edge>
+    <edge source="ANT" target="RLG">
+      <data key="d0">0.14077920037943145</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="APM" target="MAT">
+      <data key="d0">0.1528811211879243</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="APM" target="PHY">
+      <data key="d0">0.16362682551476665</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="APM" target="PSL">
+      <data key="d0">0.17244076954535698</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="ARH" target="ANT">
+      <data key="d0">0.3053732873471871</data>
+      <data key="d1">23</data>
+    </edge>
+    <edge source="ARH" target="JGA">
+      <data key="d0">0.48089834696298783</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="ARH" target="NMC">
+      <data key="d0">0.27411848938129924</data>
+      <data key="d1">5</data>
+    </edge>
+    <edge source="AST" target="CTA">
+      <data key="d0">0.40242960438184466</data>
+      <data key="d1">2</data>
+    </edge>
+    <edge source="BCB" target="CSB">
+      <data key="d0">0.2201045822301589</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="BCH" target="BCB">
+      <data key="d0">0.25831776680732876</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="BCH" target="CHM">
+      <data key="d0">0.1726217246499671</data>
+      <data key="d1">3</data>
+    </edge>
+    <edge source="BCH" target="CSB">
+      <data key="d0">0.2201045822301589</data>
+      <data key="d1">12</data>
+    </edge>
+    <edge source="BCH" target="HMB">
+      <data key="d0">0.20718035497853549</data>
+      <data key="d1">10</data>
+    </edge>
+    <edge source="BCH" target="IMM">
+      <data key="d0">0.25831776680732876</data>
+      <data key="d1">7</data>
+    </edge>
+    <edge source="BCH" target="JPM">
+      <data key="d0">0.40242960438184466</data>
+      <data key="d1">2</data>
+    </edge>
+    <edge source="BCH" target="LMP">
+      <data key="d0">0.25831776680732876</data>
+      <data key="d1">7</data>
+    </edge>
+    <edge source="BCH" target="MGY">
+      <data key="d0">0.2950406971512412</data>
+      <data key="d1">17</data>
+    </edge>
+    <edge source="BCH" target="NFS">
+      <data key="d0">0.26963756343864875</data>
+      <data key="d1">10</data>
+    </edge>
+    <edge source="BCH" target="PCL">
+      <data key="d0">0.20121480219092233</data>
+      <data key="d1">4</data>
+    </edge>
+    <edge source="BCH" target="PHC">
+      <data key="d0">0.2466990088985621</data>
+      <data key="d1">5</data>
+    </edge>
+    <edge source="BCH" target="PSL">
+      <data key="d0">0.23382699798647663</data>
+      <data key="d1">10</data>
+    </edge>
+    <edge source="BIO" target="ANA">
+      <data key="d0">0.36926937306885504</data>
+      <data key="d1">3</data>
+    </edge>
+    <edge source="BIO" target="BCH">
+      <data key="d0">0.2790553132756236</data>
+      <data key="d1">6</data>
+    </edge>
+    <edge source="BIO" target="CJH">
+      <data key="d0">0.45511961331341866</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="BIO" target="CSB">
+      <data key="d0">0.512025529688158</data>
+      <data key="d1">60</data>
+    </edge>
+    <edge source="BIO" target="EEB">
+      <data key="d0">0.44523305280250935</data>
+      <data key="d1">40</data>
+    </edge>
+    <edge source="BIO" target="EHJ">
+      <data key="d0">0.6648594029425111</data>
+      <data key="d1">2</data>
+    </edge>
+    <edge source="BIO" target="ENV">
+      <data key="d0">0.24306373932068498</data>
+      <data key="d1">5</data>
+    </edge>
+    <edge source="BIO" target="HMB">
+      <data key="d0">0.49472281379197125</data>
+      <data key="d1">62</data>
+    </edge>
+    <edge source="BIO" target="IMM">
+      <data key="d0">0.3099003241864393</data>
+      <data key="d1">5</data>
+    </edge>
+    <edge source="BIO" target="JHA">
+      <data key="d0">0.38421791333501204</data>
+      <data key="d1">2</data>
+    </edge>
+    <edge source="BIO" target="LMP">
+      <data key="d0">0.24136313830927508</data>
+      <data key="d1">2</data>
+    </edge>
+    <edge source="BIO" target="MGY">
+      <data key="d0">0.6968230667795635</data>
+      <data key="d1">45</data>
+    </edge>
+    <edge source="BIO" target="PCL">
+      <data key="d0">0.2506903984389969</data>
+      <data key="d1">4</data>
+    </edge>
+    <edge source="BIO" target="PSL">
+      <data key="d0">0.36926937306885504</data>
+      <data key="d1">18</data>
+    </edge>
+    <edge source="BIO" target="PSY">
+      <data key="d0">0.14931982770559074</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="BIO" target="STA">
+      <data key="d0">0.19997660440737877</data>
+      <data key="d1">2</data>
+    </edge>
+    <edge source="CAR" target="JCL">
+      <data key="d0">1.1422452422715805</data>
+      <data key="d1">5</data>
+    </edge>
+    <edge source="CAR" target="JHN">
+      <data key="d0">1.1422452422715805</data>
+      <data key="d1">5</data>
+    </edge>
+    <edge source="CAR" target="JQR">
+      <data key="d0">1.1422452422715805</data>
+      <data key="d1">5</data>
+    </edge>
+    <edge source="CAS" target="EAS">
+      <data key="d0">0.1525801283525007</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="CAS" target="JHA">
+      <data key="d0">1.701297528018137</data>
+      <data key="d1">10</data>
+    </edge>
+    <edge source="CDN" target="CAR">
+      <data key="d0">0.204800443649844</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="CDN" target="JSU">
+      <data key="d0">0.5865969315659691</data>
+      <data key="d1">2</data>
+    </edge>
+    <edge source="CHM" target="BCH">
+      <data key="d0">0.2269261879165124</data>
+      <data key="d1">12</data>
+    </edge>
+    <edge source="CHM" target="BIO">
+      <data key="d0">0.20780583746414044</data>
+      <data key="d1">3</data>
+    </edge>
+    <edge source="CHM" target="ENV">
+      <data key="d0">0.20652463709330166</data>
+      <data key="d1">11</data>
+    </edge>
+    <edge source="CHM" target="ESS">
+      <data key="d0">0.19085323029540585</data>
+      <data key="d1">5</data>
+    </edge>
+    <edge source="CHM" target="HMB">
+      <data key="d0">0.15229500586071065</data>
+      <data key="d1">3</data>
+    </edge>
+    <edge source="CHM" target="LMP">
+      <data key="d0">0.17669460948483234</data>
+      <data key="d1">2</data>
+    </edge>
+    <edge source="CHM" target="NFS">
+      <data key="d0">0.17083392595748684</data>
+      <data key="d1">2</data>
+    </edge>
+    <edge source="CHM" target="PCL">
+      <data key="d0">0.16132990782710885</data>
+      <data key="d1">2</data>
+    </edge>
+    <edge source="CHM" target="PHC">
+      <data key="d0">0.3617301755699546</data>
+      <data key="d1">31</data>
+    </edge>
+    <edge source="CHM" target="PHY">
+      <data key="d0">0.165539624009078</data>
+      <data key="d1">4</data>
+    </edge>
+    <edge source="CHM" target="PSL">
+      <data key="d0">0.1557238900539657</data>
+      <data key="d1">2</data>
+    </edge>
+    <edge source="CIN" target="CLA">
+      <data key="d0">0.12554067901805485</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="CIN" target="HIS">
+      <data key="d0">0.12128769600315008</data>
+      <data key="d1">2</data>
+    </edge>
+    <edge source="CJH" target="CSB">
+      <data key="d0">0.3634334603158169</data>
+      <data key="d1">3</data>
+    </edge>
+    <edge source="CJH" target="HMB">
+      <data key="d0">0.35055352384951705</data>
+      <data key="d1">3</data>
+    </edge>
+    <edge source="CJH" target="PSL">
+      <data key="d0">0.36926937306885504</data>
+      <data key="d1">2</data>
+    </edge>
+    <edge source="CJS" target="DTS">
+      <data key="d0">0.29851600939821954</data>
+      <data key="d1">2</data>
+    </edge>
+    <edge source="COG" target="JLP">
+      <data key="d0">0.29401410379520604</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="COG" target="PHL">
+      <data key="d0">0.18701699830334648</data>
+      <data key="d1">3</data>
+    </edge>
+    <edge source="COG" target="PSY">
+      <data key="d0">0.29687618927699605</data>
+      <data key="d1">31</data>
+    </edge>
+    <edge source="CSB" target="BCB">
+      <data key="d0">0.2201045822301589</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="CSB" target="BCH">
+      <data key="d0">0.14228391284271702</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="CSB" target="HMB">
+      <data key="d0">0.16149992322794818</data>
+      <data key="d1">5</data>
+    </edge>
+    <edge source="CSB" target="IMM">
+      <data key="d0">0.15410208347292337</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="CSB" target="MGY">
+      <data key="d0">0.18920644845314227</data>
+      <data key="d1">5</data>
+    </edge>
+    <edge source="CSB" target="NFS">
+      <data key="d0">0.1887837322827908</data>
+      <data key="d1">4</data>
+    </edge>
+    <edge source="CSB" target="PSL">
+      <data key="d0">0.16252940760139617</data>
+      <data key="d1">3</data>
+    </edge>
+    <edge source="CSC" target="BCB">
+      <data key="d0">0.2452460618098304</data>
+      <data key="d1">2</data>
+    </edge>
+    <edge source="CSC" target="COG">
+      <data key="d0">0.1893397821834802</data>
+      <data key="d1">3</data>
+    </edge>
+    <edge source="CSC" target="ECO">
+      <data key="d0">0.15442983407431446</data>
+      <data key="d1">9</data>
+    </edge>
+    <edge source="CSC" target="EEB">
+      <data key="d0">0.12795566285608995</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="CSC" target="JFL">
+      <data key="d0">0.2452460618098304</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="CSC" target="JSC">
+      <data key="d0">0.28037028232934846</data>
+      <data key="d1">5</data>
+    </edge>
+    <edge source="CSC" target="MAT">
+      <data key="d0">0.15554729804212294</data>
+      <data key="d1">6</data>
+    </edge>
+    <edge source="CSC" target="RSM">
+      <data key="d0">0.1488849683089902</data>
+      <data key="d1">5</data>
+    </edge>
+    <edge source="CSC" target="STA">
+      <data key="d0">0.2316987812910184</data>
+      <data key="d1">26</data>
+    </edge>
+    <edge source="CSE" target="ENV">
+      <data key="d0">0.157243239979656</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="CSE" target="JNS">
+      <data key="d0">0.46727527263282326</data>
+      <data key="d1">2</data>
+    </edge>
+    <edge source="CSE" target="JQR">
+      <data key="d0">0.35295612386476116</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="DTS" target="JQR">
+      <data key="d0">0.33962327189510855</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="EAS" target="HIS">
+      <data key="d0">0.11301797234959615</data>
+      <data key="d1">2</data>
+    </edge>
+    <edge source="ECO" target="CSC">
+      <data key="d0">0.12532097657356528</data>
+      <data key="d1">2</data>
+    </edge>
+    <edge source="ECO" target="EEB">
+      <data key="d0">0.1439574900080745</data>
+      <data key="d1">4</data>
+    </edge>
+    <edge source="ECO" target="IRE">
+      <data key="d0">0.15657098717496845</data>
+      <data key="d1">3</data>
+    </edge>
+    <edge source="ECO" target="MUN">
+      <data key="d0">0.28599966750267436</data>
+      <data key="d1">6</data>
+    </edge>
+    <edge source="ECO" target="POL">
+      <data key="d0">0.12000783216593823</data>
+      <data key="d1">2</data>
+    </edge>
+    <edge source="ECO" target="PSY">
+      <data key="d0">0.20813949998462075</data>
+      <data key="d1">73</data>
+    </edge>
+    <edge source="ECO" target="RSM">
+      <data key="d0">0.19011059318588658</data>
+      <data key="d1">36</data>
+    </edge>
+    <edge source="ECO" target="STA">
+      <data key="d0">0.1627149374564243</data>
+      <data key="d1">7</data>
+    </edge>
+    <edge source="ECO" target="URB">
+      <data key="d0">0.1756317254872274</data>
+      <data key="d1">3</data>
+    </edge>
+    <edge source="EEB" target="ARH">
+      <data key="d0">0.17190663415246227</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="EEB" target="ENV">
+      <data key="d0">0.18273949876259984</data>
+      <data key="d1">6</data>
+    </edge>
+    <edge source="EEB" target="HMB">
+      <data key="d0">0.14294360012287746</data>
+      <data key="d1">2</data>
+    </edge>
+    <edge source="EEB" target="IRE">
+      <data key="d0">0.15087413358551025</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="EEB" target="PHS">
+      <data key="d0">0.17013354072496667</data>
+      <data key="d1">2</data>
+    </edge>
+    <edge source="EEB" target="PSY">
+      <data key="d0">0.23225277273107928</data>
+      <data key="d1">51</data>
+    </edge>
+    <edge source="EEB" target="STA">
+      <data key="d0">0.1528811211879243</data>
+      <data key="d1">2</data>
+    </edge>
+    <edge source="EHJ" target="CSB">
+      <data key="d0">0.25973030217227155</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="ENG" target="JFL">
+      <data key="d0">inf</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="ENV" target="JEH">
+      <data key="d0">0.2835784920513334</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="ENV" target="JGE">
+      <data key="d0">0.35295612386476116</data>
+      <data key="d1">4</data>
+    </edge>
+    <edge source="ESS" target="ENV">
+      <data key="d0">0.15010834654106317</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="ESS" target="JGA">
+      <data key="d0">0.40944222320511964</data>
+      <data key="d1">2</data>
+    </edge>
+    <edge source="ESS" target="PHY">
+      <data key="d0">0.14600530331201603</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="EUR" target="HIS">
+      <data key="d0">0.22864154261083897</data>
+      <data key="d1">3</data>
+    </edge>
+    <edge source="FRE" target="JFL">
+      <data key="d0">0.28853900817779266</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="FSL" target="FRE">
+      <data key="d0">0.2710850306818168</data>
+      <data key="d1">12</data>
+    </edge>
+    <edge source="GGR" target="ARH">
+      <data key="d0">0.19904931971422546</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="GGR" target="EEB">
+      <data key="d0">0.19713481558223866</data>
+      <data key="d1">5</data>
+    </edge>
+    <edge source="GGR" target="ENV">
+      <data key="d0">0.1545404087107683</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="GGR" target="HIS">
+      <data key="d0">0.1294739316978765</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="GGR" target="IRE">
+      <data key="d0">0.1713851648431404</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="GGR" target="JGE">
+      <data key="d0">0.39385990198598914</data>
+      <data key="d1">3</data>
+    </edge>
+    <edge source="GGR" target="JIG">
+      <data key="d0">0.7490630718728063</data>
+      <data key="d1">10</data>
+    </edge>
+    <edge source="GGR" target="PSY">
+      <data key="d0">0.28628645529508834</data>
+      <data key="d1">52</data>
+    </edge>
+    <edge source="GGR" target="STA">
+      <data key="d0">0.17397962895964827</data>
+      <data key="d1">2</data>
+    </edge>
+    <edge source="GGR" target="URB">
+      <data key="d0">0.2473379469500514</data>
+      <data key="d1">3</data>
+    </edge>
+    <edge source="HIS" target="CAR">
+      <data key="d0">0.2162174871877535</data>
+      <data key="d1">14</data>
+    </edge>
+    <edge source="HIS" target="HPS">
+      <data key="d0">0.17888915777881478</data>
+      <data key="d1">8</data>
+    </edge>
+    <edge source="HIS" target="JCL">
+      <data key="d0">0.24473954901014255</data>
+      <data key="d1">2</data>
+    </edge>
+    <edge source="HIS" target="JHA">
+      <data key="d0">0.37041400357167287</data>
+      <data key="d1">24</data>
+    </edge>
+    <edge source="HIS" target="JHM">
+      <data key="d0">0.209243389805969</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="HIS" target="JHN">
+      <data key="d0">0.24473954901014255</data>
+      <data key="d1">2</data>
+    </edge>
+    <edge source="HIS" target="JIH">
+      <data key="d0">0.209243389805969</data>
+      <data key="d1">3</data>
+    </edge>
+    <edge source="HIS" target="JQR">
+      <data key="d0">0.24473954901014255</data>
+      <data key="d1">2</data>
+    </edge>
+    <edge source="HMB" target="ANA">
+      <data key="d0">0.17983406825924927</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="HMB" target="CSB">
+      <data key="d0">0.19633477840949584</data>
+      <data key="d1">15</data>
+    </edge>
+    <edge source="HMB" target="EEB">
+      <data key="d0">0.15866420036629458</data>
+      <data key="d1">4</data>
+    </edge>
+    <edge source="HMB" target="EHJ">
+      <data key="d0">0.2530848692773169</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="HMB" target="IMM">
+      <data key="d0">0.15173813649584816</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="HMB" target="JEH">
+      <data key="d0">0.3898712452512801</data>
+      <data key="d1">4</data>
+    </edge>
+    <edge source="HMB" target="JHA">
+      <data key="d0">0.19802544836217253</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="HMB" target="JHU">
+      <data key="d0">0.30692767643013485</data>
+      <data key="d1">2</data>
+    </edge>
+    <edge source="HMB" target="LMP">
+      <data key="d0">0.15173813649584816</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="HMB" target="MGY">
+      <data key="d0">0.21307509480457804</data>
+      <data key="d1">10</data>
+    </edge>
+    <edge source="HMB" target="PHS">
+      <data key="d0">0.18524821412271236</data>
+      <data key="d1">4</data>
+    </edge>
+    <edge source="HMB" target="PSL">
+      <data key="d0">0.13600925003899322</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="HMB" target="PSY">
+      <data key="d0">0.17610393983240008</data>
+      <data key="d1">16</data>
+    </edge>
+    <edge source="HPS" target="HIS">
+      <data key="d0">0.13038667699397952</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="IMM" target="LMP">
+      <data key="d0">0.2569491711848753</data>
+      <data key="d1">4</data>
+    </edge>
+    <edge source="IMM" target="MIJ">
+      <data key="d0">0.798235600147928</data>
+      <data key="d1">4</data>
+    </edge>
+    <edge source="INS" target="ANT">
+      <data key="d0">0.14077920037943145</data>
+      <data key="d1">3</data>
+    </edge>
+    <edge source="INS" target="JHN">
+      <data key="d0">0.31465798044412485</data>
+      <data key="d1">2</data>
+    </edge>
+    <edge source="INS" target="JIG">
+      <data key="d0">0.40242960438184466</data>
+      <data key="d1">8</data>
+    </edge>
+    <edge source="INS" target="JIH">
+      <data key="d0">0.37492105007448806</data>
+      <data key="d1">10</data>
+    </edge>
+    <edge source="IRE" target="IRW">
+      <data key="d0">0.43196402222941427</data>
+      <data key="d1">16</data>
+    </edge>
+    <edge source="IRW" target="IRE">
+      <data key="d0">0.34597625626119355</data>
+      <data key="d1">9</data>
+    </edge>
+    <edge source="IRW" target="PSY">
+      <data key="d0">0.36163636790236076</data>
+      <data key="d1">51</data>
+    </edge>
+    <edge source="IRW" target="STA">
+      <data key="d0">0.1756317254872274</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="JAV" target="URB">
+      <data key="d0">0.45511961331341866</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="JEG" target="ESS">
+      <data key="d0">0.5716899628424933</data>
+      <data key="d1">4</data>
+    </edge>
+    <edge source="JEG" target="GGR">
+      <data key="d0">0.33962327189510855</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="JEG" target="JGE">
+      <data key="d0">1.4426950408889634</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="JGA" target="ESS">
+      <data key="d0">0.40944222320511964</data>
+      <data key="d1">2</data>
+    </edge>
+    <edge source="JGA" target="JPE">
+      <data key="d0">1.4426950408889634</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="JHA" target="HMB">
+      <data key="d0">0.2729584204093974</data>
+      <data key="d1">4</data>
+    </edge>
+    <edge source="JJH" target="HIS">
+      <data key="d0">0.209243389805969</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="JLP" target="COG">
+      <data key="d0">0.36926937306885504</data>
+      <data key="d1">2</data>
+    </edge>
+    <edge source="JPE" target="AST">
+      <data key="d0">0.40242960438184466</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="LAS" target="JCL">
+      <data key="d0">0.6213349345596119</data>
+      <data key="d1">2</data>
+    </edge>
+    <edge source="LAS" target="JQR">
+      <data key="d0">0.6213349345596119</data>
+      <data key="d1">2</data>
+    </edge>
+    <edge source="LIN" target="COG">
+      <data key="d0">0.20386217799573403</data>
+      <data key="d1">2</data>
+    </edge>
+    <edge source="LIN" target="JAL">
+      <data key="d0">0.38421791333501204</data>
+      <data key="d1">4</data>
+    </edge>
+    <edge source="LIN" target="JFL">
+      <data key="d0">0.45511961331341866</data>
+      <data key="d1">3</data>
+    </edge>
+    <edge source="LIN" target="JLP">
+      <data key="d0">0.33242970147125556</data>
+      <data key="d1">4</data>
+    </edge>
+    <edge source="LIN" target="JLS">
+      <data key="d0">0.40242960438184466</data>
+      <data key="d1">9</data>
+    </edge>
+    <edge source="MAT" target="ACT">
+      <data key="d0">0.260358773824092</data>
+      <data key="d1">23</data>
+    </edge>
+    <edge source="MAT" target="APM">
+      <data key="d0">0.37747106225400134</data>
+      <data key="d1">49</data>
+    </edge>
+    <edge source="MAT" target="AST">
+      <data key="d0">0.23118948257258742</data>
+      <data key="d1">5</data>
+    </edge>
+    <edge source="MAT" target="CHM">
+      <data key="d0">0.26460841195547397</data>
+      <data key="d1">59</data>
+    </edge>
+    <edge source="MAT" target="COG">
+      <data key="d0">0.20677041149372208</data>
+      <data key="d1">5</data>
+    </edge>
+    <edge source="MAT" target="CSB">
+      <data key="d0">0.17572539157956124</data>
+      <data key="d1">10</data>
+    </edge>
+    <edge source="MAT" target="CSC">
+      <data key="d0">0.2679502698898489</data>
+      <data key="d1">89</data>
+    </edge>
+    <edge source="MAT" target="CTA">
+      <data key="d0">0.394680213706422</data>
+      <data key="d1">20</data>
+    </edge>
+    <edge source="MAT" target="ECO">
+      <data key="d0">0.2365522936558202</data>
+      <data key="d1">91</data>
+    </edge>
+    <edge source="MAT" target="EEB">
+      <data key="d0">0.14744495463149396</data>
+      <data key="d1">3</data>
+    </edge>
+    <edge source="MAT" target="ENV">
+      <data key="d0">0.21163769116559564</data>
+      <data key="d1">19</data>
+    </edge>
+    <edge source="MAT" target="ESS">
+      <data key="d0">0.23072362044607797</data>
+      <data key="d1">19</data>
+    </edge>
+    <edge source="MAT" target="JPE">
+      <data key="d0">0.34597625626119355</data>
+      <data key="d1">7</data>
+    </edge>
+    <edge source="MAT" target="JSC">
+      <data key="d0">0.21984787327636846</data>
+      <data key="d1">2</data>
+    </edge>
+    <edge source="MAT" target="PHC">
+      <data key="d0">0.23118948257258742</data>
+      <data key="d1">10</data>
+    </edge>
+    <edge source="MAT" target="PHL">
+      <data key="d0">0.16712111466308346</data>
+      <data key="d1">10</data>
+    </edge>
+    <edge source="MAT" target="PHY">
+      <data key="d0">0.3018036986443951</data>
+      <data key="d1">94</data>
+    </edge>
+    <edge source="MAT" target="PSL">
+      <data key="d0">0.1623893910845088</data>
+      <data key="d1">4</data>
+    </edge>
+    <edge source="MAT" target="STA">
+      <data key="d0">0.30221442047653585</data>
+      <data key="d1">76</data>
+    </edge>
+    <edge source="MGY" target="BCB">
+      <data key="d0">0.267546386419054</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="MGY" target="BCH">
+      <data key="d0">0.267546386419054</data>
+      <data key="d1">12</data>
+    </edge>
+    <edge source="MGY" target="CSB">
+      <data key="d0">0.23498378921861868</data>
+      <data key="d1">14</data>
+    </edge>
+    <edge source="MGY" target="HMB">
+      <data key="d0">0.17826990428196407</data>
+      <data key="d1">4</data>
+    </edge>
+    <edge source="MGY" target="IMM">
+      <data key="d0">0.17594545003953502</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="MGY" target="LMP">
+      <data key="d0">0.20038343021591398</data>
+      <data key="d1">2</data>
+    </edge>
+    <edge source="MGY" target="MIJ">
+      <data key="d0">0.4252830325374457</data>
+      <data key="d1">2</data>
+    </edge>
+    <edge source="MGY" target="NFS">
+      <data key="d0">0.17013354072496667</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="MGY" target="PSL">
+      <data key="d0">0.1738352668944562</data>
+      <data key="d1">2</data>
+    </edge>
+    <edge source="NFS" target="HMB">
+      <data key="d0">0.14739572979347926</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="NMC" target="ARH">
+      <data key="d0">0.27411848938129924</data>
+      <data key="d1">5</data>
+    </edge>
+    <edge source="NMC" target="HPS">
+      <data key="d0">0.1647873876771633</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="PHL" target="CLA">
+      <data key="d0">0.12578937208197094</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="PHL" target="COG">
+      <data key="d0">0.19765090092715554</data>
+      <data key="d1">4</data>
+    </edge>
+    <edge source="PHL" target="EAS">
+      <data key="d0">0.1370638316434839</data>
+      <data key="d1">5</data>
+    </edge>
+    <edge source="PHL" target="ECO">
+      <data key="d0">0.12429914863552981</data>
+      <data key="d1">2</data>
+    </edge>
+    <edge source="PHL" target="ENV">
+      <data key="d0">0.14334147177031822</data>
+      <data key="d1">2</data>
+    </edge>
+    <edge source="PHL" target="IRW">
+      <data key="d0">0.19077608994233797</data>
+      <data key="d1">3</data>
+    </edge>
+    <edge source="PHL" target="POL">
+      <data key="d0">0.11663233656696109</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="PHS" target="JHU">
+      <data key="d0">0.35295612386476116</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="PHY" target="AST">
+      <data key="d0">0.3218086922212377</data>
+      <data key="d1">11</data>
+    </edge>
+    <edge source="PHY" target="CHM">
+      <data key="d0">0.165539624009078</data>
+      <data key="d1">4</data>
+    </edge>
+    <edge source="PHY" target="CTA">
+      <data key="d0">0.4639450985106117</data>
+      <data key="d1">19</data>
+    </edge>
+    <edge source="PHY" target="ENV">
+      <data key="d0">0.19378000860395603</data>
+      <data key="d1">8</data>
+    </edge>
+    <edge source="PHY" target="ESS">
+      <data key="d0">0.18305724902439832</data>
+      <data key="d1">4</data>
+    </edge>
+    <edge source="PHY" target="JGA">
+      <data key="d0">0.38241505984118324</data>
+      <data key="d1">3</data>
+    </edge>
+    <edge source="PHY" target="JPE">
+      <data key="d0">0.30228768673923667</data>
+      <data key="d1">3</data>
+    </edge>
+    <edge source="PHY" target="JPH">
+      <data key="d0">0.4752548681226257</data>
+      <data key="d1">5</data>
+    </edge>
+    <edge source="POL" target="ECO">
+      <data key="d0">0.1308961810410076</data>
+      <data key="d1">4</data>
+    </edge>
+    <edge source="POL" target="EUR">
+      <data key="d0">0.19516140316748692</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="POL" target="HIS">
+      <data key="d0">0.10857833691642169</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="POL" target="IRE">
+      <data key="d0">0.13658984360940352</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="POL" target="JPA">
+      <data key="d0">0.267546386419054</data>
+      <data key="d1">2</data>
+    </edge>
+    <edge source="POL" target="JPF">
+      <data key="d0">0.22569202144874392</data>
+      <data key="d1">2</data>
+    </edge>
+    <edge source="POL" target="PSY">
+      <data key="d0">0.20082810462422865</data>
+      <data key="d1">52</data>
+    </edge>
+    <edge source="POL" target="URB">
+      <data key="d0">0.19077608994233797</data>
+      <data key="d1">4</data>
+    </edge>
+    <edge source="PRT" target="SPA">
+      <data key="d0">0.16055201627217616</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="PSL" target="ANA">
+      <data key="d0">0.23161615589971676</data>
+      <data key="d1">2</data>
+    </edge>
+    <edge source="PSL" target="BCH">
+      <data key="d0">0.21582697807319998</data>
+      <data key="d1">7</data>
+    </edge>
+    <edge source="PSL" target="CJH">
+      <data key="d0">0.29401410379520604</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="PSL" target="CSB">
+      <data key="d0">0.21338360646956187</data>
+      <data key="d1">13</data>
+    </edge>
+    <edge source="PSL" target="HMB">
+      <data key="d0">0.23955611574701857</data>
+      <data key="d1">24</data>
+    </edge>
+    <edge source="PSL" target="IMM">
+      <data key="d0">0.1655559322908945</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="PSL" target="JHA">
+      <data key="d0">0.2222316216158104</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="PSL" target="LMP">
+      <data key="d0">0.22569202144874392</data>
+      <data key="d1">5</data>
+    </edge>
+    <edge source="PSL" target="MGY">
+      <data key="d0">0.15514171078185685</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="PSL" target="NFS">
+      <data key="d0">0.27813677539567255</data>
+      <data key="d1">14</data>
+    </edge>
+    <edge source="PSL" target="PCL">
+      <data key="d0">0.25379461768825495</data>
+      <data key="d1">14</data>
+    </edge>
+    <edge source="PSL" target="PSY">
+      <data key="d0">0.18740427057693468</data>
+      <data key="d1">13</data>
+    </edge>
+    <edge source="PSY" target="COG">
+      <data key="d0">0.19256851707299927</data>
+      <data key="d1">5</data>
+    </edge>
+    <edge source="PSY" target="CSC">
+      <data key="d0">0.12683595144875354</data>
+      <data key="d1">2</data>
+    </edge>
+    <edge source="PSY" target="ECO">
+      <data key="d0">0.11902236448692835</data>
+      <data key="d1">2</data>
+    </edge>
+    <edge source="PSY" target="EEB">
+      <data key="d0">0.15087413358551025</data>
+      <data key="d1">5</data>
+    </edge>
+    <edge source="PSY" target="HMB">
+      <data key="d0">0.13600925003899322</data>
+      <data key="d1">3</data>
+    </edge>
+    <edge source="PSY" target="IRE">
+      <data key="d0">0.13531467525012983</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="PSY" target="JHA">
+      <data key="d0">0.178621762940304</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="PSY" target="JLP">
+      <data key="d0">0.23740971201909183</data>
+      <data key="d1">4</data>
+    </edge>
+    <edge source="PSY" target="PCL">
+      <data key="d0">0.15199298032191702</data>
+      <data key="d1">3</data>
+    </edge>
+    <edge source="PSY" target="PHL">
+      <data key="d0">0.11570131127758872</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="PSY" target="PSL">
+      <data key="d0">0.1265661444698783</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="PSY" target="STA">
+      <data key="d0">0.13692684039729416</data>
+      <data key="d1">2</data>
+    </edge>
+    <edge source="RLG" target="ANT">
+      <data key="d0">0.15600198409770594</data>
+      <data key="d1">2</data>
+    </edge>
+    <edge source="RSM" target="ECO">
+      <data key="d0">0.11307592987440251</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="SDS" target="CIN">
+      <data key="d0">0.2224518261226684</data>
+      <data key="d1">5</data>
+    </edge>
+    <edge source="SDS" target="DTS">
+      <data key="d0">0.2044843780639489</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="SDS" target="JSU">
+      <data key="d0">0.798235600147928</data>
+      <data key="d1">2</data>
+    </edge>
+    <edge source="SOC" target="CRI">
+      <data key="d0">0.15215414028595545</data>
+      <data key="d1">2</data>
+    </edge>
+    <edge source="SOC" target="ECO">
+      <data key="d0">0.12643334552452795</data>
+      <data key="d1">2</data>
+    </edge>
+    <edge source="SOC" target="IRE">
+      <data key="d0">0.14497575762445178</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="SOC" target="PSY">
+      <data key="d0">0.2536272073984756</data>
+      <data key="d1">96</data>
+    </edge>
+    <edge source="SOC" target="STA">
+      <data key="d0">0.13326508834024958</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="SOC" target="URB">
+      <data key="d0">0.18144175345316585</data>
+      <data key="d1">2</data>
+    </edge>
+    <edge source="SPA" target="JFL">
+      <data key="d0">0.2729584204093974</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="STA" target="ACT">
+      <data key="d0">0.21185170496434064</data>
+      <data key="d1">5</data>
+    </edge>
+    <edge source="STA" target="APM">
+      <data key="d0">0.22182252400470234</data>
+      <data key="d1">4</data>
+    </edge>
+    <edge source="STA" target="ARH">
+      <data key="d0">0.23868315209103041</data>
+      <data key="d1">4</data>
+    </edge>
+    <edge source="STA" target="CSC">
+      <data key="d0">0.2638623118792949</data>
+      <data key="d1">44</data>
+    </edge>
+    <edge source="STA" target="ECO">
+      <data key="d0">0.4396539260952327</data>
+      <data key="d1">336</data>
+    </edge>
+    <edge source="STA" target="EEB">
+      <data key="d0">0.23868315209103041</data>
+      <data key="d1">21</data>
+    </edge>
+    <edge source="STA" target="ENV">
+      <data key="d0">0.15798484876758115</data>
+      <data key="d1">2</data>
+    </edge>
+    <edge source="STA" target="HMB">
+      <data key="d0">0.1712823442378381</data>
+      <data key="d1">5</data>
+    </edge>
+    <edge source="STA" target="IMM">
+      <data key="d0">0.1837418686306834</data>
+      <data key="d1">2</data>
+    </edge>
+    <edge source="STA" target="IRE">
+      <data key="d0">0.19997660440737877</data>
+      <data key="d1">4</data>
+    </edge>
+    <edge source="STA" target="JSC">
+      <data key="d0">0.3567147509149807</data>
+      <data key="d1">6</data>
+    </edge>
+    <edge source="STA" target="MGY">
+      <data key="d0">0.21055865183742928</data>
+      <data key="d1">6</data>
+    </edge>
+    <edge source="STA" target="NFS">
+      <data key="d0">0.17741274199453647</data>
+      <data key="d1">2</data>
+    </edge>
+    <edge source="STA" target="PCL">
+      <data key="d0">0.204800443649844</data>
+      <data key="d1">6</data>
+    </edge>
+    <edge source="STA" target="PHS">
+      <data key="d0">0.21185170496434064</data>
+      <data key="d1">5</data>
+    </edge>
+    <edge source="STA" target="PSY">
+      <data key="d0">0.3888981684268157</data>
+      <data key="d1">227</data>
+    </edge>
+    <edge source="STA" target="RSM">
+      <data key="d0">0.28832264308971595</data>
+      <data key="d1">72</data>
+    </edge>
+    <edge source="URB" target="ENV">
+      <data key="d0">0.1747156689709896</data>
+      <data key="d1">1</data>
+    </edge>
+    <edge source="WGS" target="ENV">
+      <data key="d0">0.2835784920513334</data>
+      <data key="d1">1</data>
+    </edge>
+  </graph>
+</graphml>

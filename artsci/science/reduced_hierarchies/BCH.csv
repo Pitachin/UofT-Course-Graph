@@ -1,0 +1,25 @@
+code,block,block_size,stratum,block_order,title,subject_code,url,in_lcc,domain,scope_method,area,campus,level
+BCH210H1,43,1,6,19,"Biochemistry I: Proteins, Lipids and Metabolism",BCH,https://artsci.calendar.utoronto.ca/course/bch210h1,True,life,science_area_and_course_series,BCH,A&S catalogue,200
+BCH242Y1,44,1,6,20,Introduction to Biochemistry,BCH,https://artsci.calendar.utoronto.ca/course/bch242y1,True,life,science_area_and_course_series,BCH,A&S catalogue,200
+BCH311H1,45,1,7,21,Biochemistry II: Nucleic Acids and Biological Information Flow,BCH,https://artsci.calendar.utoronto.ca/course/bch311h1,True,life,science_area_and_course_series,BCH,A&S catalogue,300
+BCH377H1,51,1,7,24,Biochemistry Laboratory I,BCH,https://artsci.calendar.utoronto.ca/course/bch377h1,True,life,science_area_and_course_series,BCH,A&S catalogue,300
+BCH340H1,46,1,8,22,Proteins: From Structure to Function,BCH,https://artsci.calendar.utoronto.ca/course/bch340h1,True,life,science_area_and_course_series,BCH,A&S catalogue,300
+BCH370H1,47,1,8,23,Laboratory Course in Biochemical Techniques,BCH,https://artsci.calendar.utoronto.ca/course/bch370h1,True,life,science_area_and_course_series,BCH,A&S catalogue,300
+BCH378H1,52,1,8,25,Biochemistry Laboratory II,BCH,https://artsci.calendar.utoronto.ca/course/bch378h1,True,life,science_area_and_course_series,BCH,A&S catalogue,300
+BCH373H1,48,1,9,34,Independent Research Project,BCH,https://artsci.calendar.utoronto.ca/course/bch373h1,True,life,science_area_and_course_series,BCH,A&S catalogue,300
+BCH374Y1,49,1,9,35,Research Project in Biochemistry,BCH,https://artsci.calendar.utoronto.ca/course/bch374y1,True,life,science_area_and_course_series,BCH,A&S catalogue,300
+BCH375H1,50,1,9,36,Independent Research Project,BCH,https://artsci.calendar.utoronto.ca/course/bch375h1,True,life,science_area_and_course_series,BCH,A&S catalogue,300
+BCH422H1,53,1,9,507,"Membrane Proteins: Structure, and Function",BCH,https://artsci.calendar.utoronto.ca/course/bch422h1,True,life,science_area_and_course_series,BCH,A&S catalogue,400
+BCH426H1,54,1,9,508,Regulation of Signalling Pathways,BCH,https://artsci.calendar.utoronto.ca/course/bch426h1,True,life,science_area_and_course_series,BCH,A&S catalogue,400
+BCH428H1,55,1,9,321,Genomics of Microbial Communities in Human Health and Beyond,BCH,https://artsci.calendar.utoronto.ca/course/bch428h1,True,life,science_area_and_course_series,BCH,A&S catalogue,400
+BCH440H1,56,1,9,509,Protein Homeostasis,BCH,https://artsci.calendar.utoronto.ca/course/bch440h1,True,life,science_area_and_course_series,BCH,A&S catalogue,400
+BCH444H1,57,1,9,510,Protein Trafficking in the Secretory & Endocytic Pathways,BCH,https://artsci.calendar.utoronto.ca/course/bch444h1,True,life,science_area_and_course_series,BCH,A&S catalogue,400
+BCH445H1,58,1,9,511,Organelles in Cell Function and Death,BCH,https://artsci.calendar.utoronto.ca/course/bch445h1,True,life,science_area_and_course_series,BCH,A&S catalogue,400
+BCH446H1,59,1,9,512,Membrane Dynamics of the Cell Surface,BCH,https://artsci.calendar.utoronto.ca/course/bch446h1,True,life,science_area_and_course_series,BCH,A&S catalogue,400
+BCH448H1,60,1,9,513,Structure and Function of the Nucleus,BCH,https://artsci.calendar.utoronto.ca/course/bch448h1,True,life,science_area_and_course_series,BCH,A&S catalogue,400
+BCH449H1,61,1,9,28,Medical Biochemistry,BCH,https://artsci.calendar.utoronto.ca/course/bch449h1,True,life,science_area_and_course_series,BCH,A&S catalogue,400
+BCH450H1,62,1,9,26,Antibiotics and Antibiotic Targets,BCH,https://artsci.calendar.utoronto.ca/course/bch450h1,True,life,science_area_and_course_series,BCH,A&S catalogue,400
+BCH470H1,63,1,9,322,Independent Research Project,BCH,https://artsci.calendar.utoronto.ca/course/bch470h1,True,life,science_area_and_course_series,BCH,A&S catalogue,400
+BCH471H1,64,1,9,323,Independent Research Project,BCH,https://artsci.calendar.utoronto.ca/course/bch471h1,True,life,science_area_and_course_series,BCH,A&S catalogue,400
+BCH473Y1,65,1,9,324,Advanced Research Project in Biochemistry,BCH,https://artsci.calendar.utoronto.ca/course/bch473y1,True,life,science_area_and_course_series,BCH,A&S catalogue,400
+BCH478H1,66,1,9,325,Advanced Biochemistry Laboratory,BCH,https://artsci.calendar.utoronto.ca/course/bch478h1,True,life,science_area_and_course_series,BCH,A&S catalogue,400

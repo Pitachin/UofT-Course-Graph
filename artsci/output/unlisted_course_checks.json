@@ -1,0 +1,681 @@
+{
+  "ANA126Y1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/ana126y1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "ANT344Y1": {
+    "classification": "artsci_detail_not_found",
+    "status": 404,
+    "title": null,
+    "requested": "https://artsci.calendar.utoronto.ca/course/ant344y1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course/ant344y1"
+  },
+  "APM351Y1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/apm351y1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "ARC221H1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/arc221h1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "BIO240H1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/bio240h1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "BIO241H1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/bio241h1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "CHM138H1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/chm138h1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "CHM139H1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/chm139h1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "CLA232H1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/cla232h1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "CLA233H1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/cla233h1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "CSB351Y1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/csb351y1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "CSC120H1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/csc120h1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "EAS102Y1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/eas102y1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "EAS204Y1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/eas204y1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "EAS218H1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/eas218h1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "EAS284Y1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/eas284y1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "EAS334Y1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/eas334y1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "EAS411H1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/eas411h1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "EAS467H1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/eas467h1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "ECO220H1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/eco220h1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "ECO227H1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/eco227h1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "EEB401H0": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/eeb401h0",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "EEB403H0": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/eeb403h0",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "EEB405H0": {
+    "classification": "artsci_detail_not_found",
+    "status": 404,
+    "title": null,
+    "requested": "https://artsci.calendar.utoronto.ca/course/eeb405h0",
+    "resolved": "https://artsci.calendar.utoronto.ca/course/eeb405h0"
+  },
+  "EEB406H0": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/eeb406h0",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "ENV334H1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/env334h1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "ESS222H1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/ess222h1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "ESS361H1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/ess361h1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "EST400Y1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/est400y1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "FRE388H1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/fre388h1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "GER305H1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/ger305h1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "GGR100H1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/ggr100h1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "GGR207H1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/ggr207h1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "GGR321H1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/ggr321h1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "HIS104Y1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/his104y1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "HIS251H1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/his251h1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "HIS263Y1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/his263y1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "HIS281Y1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/his281y1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "HIS284Y1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/his284y1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "HIS294Y1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/his294y1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "HIS343Y1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/his343y1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "HIS344Y1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/his344y1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "HIS357Y1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/his357y1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "HIS361Y1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/his361y1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "HIS385H1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/his385h1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "HIS385Y1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/his385y1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "HPS240H1": {
+    "classification": "artsci_detail_not_found",
+    "status": 404,
+    "title": null,
+    "requested": "https://artsci.calendar.utoronto.ca/course/hps240h1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course/hps240h1"
+  },
+  "HPS260H1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/hps260h1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "HPS379H1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/hps379h1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "HPS431H1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/hps431h1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "HST350Y1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/hst350y1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "IAS200Y1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/ias200y1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "ITA151Y1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/ita151y1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "ITA251Y1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/ita251y1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "ITA252Y1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/ita252y1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "ITA351Y1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/ita351y1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "ITA352Y1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/ita352y1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "ITA371Y1": {
+    "classification": "artsci_detail_not_found",
+    "status": 404,
+    "title": null,
+    "requested": "https://artsci.calendar.utoronto.ca/course/ita371y1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course/ita371y1"
+  },
+  "JBS229H1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/jbs229h1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "JLN327H1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/jln327h1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "JMB170Y1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/jmb170y1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "JMC201Y1": {
+    "classification": "artsci_detail_not_found",
+    "status": 404,
+    "title": null,
+    "requested": "https://artsci.calendar.utoronto.ca/course/jmc201y1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course/jmc201y1"
+  },
+  "LAS200Y1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/las200y1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "LIN100Y1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/lin100y1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "MCS224Y1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/mcs224y1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "MGY312H1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/mgy312h1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "MUN105Y1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/mun105y1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "NEW160Y1": {
+    "classification": "artsci_detail_not_found",
+    "status": 404,
+    "title": null,
+    "requested": "https://artsci.calendar.utoronto.ca/course/new160y1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course/new160y1"
+  },
+  "NEW224Y1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/new224y1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "NEW261Y1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/new261y1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "NEW369Y1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/new369y1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "NMC464H1": {
+    "classification": "artsci_detail_not_found",
+    "status": 404,
+    "title": null,
+    "requested": "https://artsci.calendar.utoronto.ca/course/nmc464h1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course/nmc464h1"
+  },
+  "PHL250H1": {
+    "classification": "artsci_detail_not_found",
+    "status": 404,
+    "title": null,
+    "requested": "https://artsci.calendar.utoronto.ca/course/phl250h1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course/phl250h1"
+  },
+  "PHS350Y1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/phs350y1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "PHY395H1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/phy395h1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "PHY404H1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/phy404h1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "POL330Y1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/pol330y1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "PSL302Y1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/psl302y1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "PSL303Y1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/psl303y1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "REN240Y1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/ren240y1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "RLG301H1": {
+    "classification": "artsci_detail_not_found",
+    "status": 404,
+    "title": null,
+    "requested": "https://artsci.calendar.utoronto.ca/course/rlg301h1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course/rlg301h1"
+  },
+  "RLG302H1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/rlg302h1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "SLA106Y1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/sla106y1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "SLA206Y1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/sla206y1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "SLA216Y1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/sla216y1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "SLA257Y1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/sla257y1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "SLA305H1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/sla305h1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "SMC176Y1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/smc176y1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "SOC203H1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/soc203h1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "SPA120Y1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/spa120y1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "STA250H1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/sta250h1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "STA286H1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/sta286h1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "UNI255H1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/uni255h1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "UNI256H1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/uni256h1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "VIC173H1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/vic173h1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "VIS120H1": {
+    "classification": "artsci_explicitly_not_current",
+    "status": 200,
+    "title": "Sorry, this course is not in the current Calendar.  This may be because the course has been retired or the course is offered in another division.",
+    "requested": "https://artsci.calendar.utoronto.ca/course/vis120h1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course-not-in-calendar"
+  },
+  "WRR203H1": {
+    "classification": "artsci_detail_not_found",
+    "status": 404,
+    "title": null,
+    "requested": "https://artsci.calendar.utoronto.ca/course/wrr203h1",
+    "resolved": "https://artsci.calendar.utoronto.ca/course/wrr203h1"
+  }
+}

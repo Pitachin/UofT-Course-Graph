@@ -6,6 +6,21 @@ This is an independent research project exploring the structure of the Universit
 
 Inspired by Pavlos Stavrinides and Konstantin Zuev's work on Course-Prerequisite Networks (hereafter referred to as CPNs), this project aims to reproduce and extend the original research using course data scraped from UofT's academic calendars across all three campuses and various academic divisions.
 
+### Research and repository layout
+
+The [Arts & Science study](artsci/POSSIBLE_RESEARCH.md) analyzes the verified possible prerequisite network. The [Science study](artsci/science/README.md) classifies courses by their published content and independently measures the induced network.
+
+| Path | Contents |
+|---|---|
+| [scraper/](scraper/) · [cleaner/](cleaner/) · [extractor/](extractor/) | Original catalogue collection, cleaning, and course-code extraction |
+| [data/](data/) | Raw catalogue snapshots and processed university-wide inputs |
+| [artsci/evidence/](artsci/evidence/) · [artsci/output/](artsci/output/) | Saved catalogue evidence and the Arts & Science data-quality audit |
+| [artsci/networks/](artsci/networks/) | Initial Possible and Mandatory graph validation and exports |
+| [artsci/possible_research/](artsci/possible_research/) | Updated Possible graph, course rankings, figures, and analysis |
+| [artsci/science/](artsci/science/) | Science scope decisions, graph files, independent results, and figures |
+
+Open the [Science GraphML](artsci/science/full.graphml) in Gephi. The [Gephi project](artsci/science/visualizations/lifesci.gephi) is a separate saved visualization with [PDF](artsci/science/visualizations/lifesci.pdf) and [PNG](artsci/science/visualizations/lifesci.png) exports. For the statistical analysis, use the commands in the relevant study report.
+
 ### Process
 
 1. Scrape all course information, including `code`, `name`, `prereq`, `exclusion`, `department_name`, `campus`, `source`, and `source_url`.

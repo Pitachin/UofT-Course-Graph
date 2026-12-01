@@ -1,0 +1,64 @@
+code,block,block_size,stratum,block_order,title,subject_code,url,in_lcc,domain,scope_method,area,campus,level
+MAT130H1,411,1,1,208,Calculus I for Life Sciences,MAT,https://artsci.calendar.utoronto.ca/course/mat130h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,100
+MAT135H1,413,1,1,210,Calculus I,MAT,https://artsci.calendar.utoronto.ca/course/mat135h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,100
+MAT148H1,416,1,1,215,Calculus I with Proofs,MAT,https://artsci.calendar.utoronto.ca/course/mat148h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,100
+MAT158H1,418,1,1,216,Analysis 1A,MAT,https://artsci.calendar.utoronto.ca/course/mat158h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,100
+MAT133Y1,412,1,2,209,Calculus and Linear Algebra for Commerce,MAT,https://artsci.calendar.utoronto.ca/course/mat133y1,True,formal,science_area_and_course_series,MAT,A&S catalogue,100
+MAT136H1,414,1,2,213,Calculus II,MAT,https://artsci.calendar.utoronto.ca/course/mat136h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,100
+MAT149H1,417,1,2,218,Calculus II with Proofs,MAT,https://artsci.calendar.utoronto.ca/course/mat149h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,100
+MAT159H1,419,1,2,222,Analysis 1B,MAT,https://artsci.calendar.utoronto.ca/course/mat159h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,100
+MAT223H1,423,1,2,250,Linear Algebra I,MAT,https://artsci.calendar.utoronto.ca/course/mat223h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,200
+MAT240H1,428,1,2,253,Algebra I,MAT,https://artsci.calendar.utoronto.ca/course/mat240h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,200
+MAT138H1,415,1,3,214,Introduction to Proofs,MAT,https://artsci.calendar.utoronto.ca/course/mat138h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,100
+MAT235H1,425,1,3,251,Vector Calculus I,MAT,https://artsci.calendar.utoronto.ca/course/mat235h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,200
+MAT246H1,431,1,3,260,Concepts in Abstract Mathematics,MAT,https://artsci.calendar.utoronto.ca/course/mat246h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,200
+MAT247H1,432,1,3,262,Algebra II,MAT,https://artsci.calendar.utoronto.ca/course/mat247h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,200
+MAT236H1,426,1,4,252,Vector Calculus II,MAT,https://artsci.calendar.utoronto.ca/course/mat236h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,200
+MAT237Y1,427,1,4,261,Multivariable Calculus with Proofs,MAT,https://artsci.calendar.utoronto.ca/course/mat237y1,True,formal,science_area_and_course_series,MAT,A&S catalogue,200
+MAT244H1,429,1,4,259,Introduction to Ordinary Differential Equations,MAT,https://artsci.calendar.utoronto.ca/course/mat244h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,200
+MAT257Y1,433,1,4,264,Analysis II,MAT,https://artsci.calendar.utoronto.ca/course/mat257y1,True,formal,science_area_and_course_series,MAT,A&S catalogue,200
+MAT267H1,434,1,4,270,Advanced Ordinary Differential Equations,MAT,https://artsci.calendar.utoronto.ca/course/mat267h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,200
+MAT221H1,422,1,5,249,Applied Linear Algebra,MAT,https://artsci.calendar.utoronto.ca/course/mat221h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,200
+MAT194H1,420,1,6,246,Mathematical Personalities,MAT,https://artsci.calendar.utoronto.ca/course/mat194h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,100
+MAT195H1,421,1,6,247,Mathematics as an Interdisciplinary Pursuit,MAT,https://artsci.calendar.utoronto.ca/course/mat195h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,100
+MAT224H1,424,1,6,258,Linear Algebra II,MAT,https://artsci.calendar.utoronto.ca/course/mat224h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,200
+MAT327H1,438,1,6,276,Introduction to Topology,MAT,https://artsci.calendar.utoronto.ca/course/mat327h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,300
+MAT357H1,449,1,7,290,Foundations of Real Analysis,MAT,https://artsci.calendar.utoronto.ca/course/mat357h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,300
+MAT301H1,435,1,8,272,Groups and Symmetries,MAT,https://artsci.calendar.utoronto.ca/course/mat301h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,300
+MAT309H1,436,1,8,273,Introduction to Mathematical Logic,MAT,https://artsci.calendar.utoronto.ca/course/mat309h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,300
+MAT334H1,441,1,8,279,Complex Variables,MAT,https://artsci.calendar.utoronto.ca/course/mat334h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,300
+MAT337H1,444,1,8,282,Introduction to Real Analysis,MAT,https://artsci.calendar.utoronto.ca/course/mat337h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,300
+MAT347Y1,446,1,8,284,"Groups, Rings and Fields",MAT,https://artsci.calendar.utoronto.ca/course/mat347y1,True,formal,science_area_and_course_series,MAT,A&S catalogue,300
+MAT351Y1,447,1,8,286,Partial Differential Equations,MAT,https://artsci.calendar.utoronto.ca/course/mat351y1,True,formal,science_area_and_course_series,MAT,A&S catalogue,300
+MAT354H1,448,1,8,288,Complex Analysis I,MAT,https://artsci.calendar.utoronto.ca/course/mat354h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,300
+MAT363H1,450,1,8,292,Geometry of Curves and Surfaces,MAT,https://artsci.calendar.utoronto.ca/course/mat363h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,300
+MAT367H1,451,1,8,293,Differential Geometry,MAT,https://artsci.calendar.utoronto.ca/course/mat367h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,300
+MAT370H1,452,1,8,295,Introduction to Mathematical Probability,MAT,https://artsci.calendar.utoronto.ca/course/mat370h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,300
+MAT377H1,453,1,8,296,Mathematical Probability Theory,MAT,https://artsci.calendar.utoronto.ca/course/mat377h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,300
+MAT457H1,467,1,8,310,Advanced Real Analysis I,MAT,https://artsci.calendar.utoronto.ca/course/mat457h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,400
+MAT245H1,430,1,9,263,Mathematical Methods in Data Science,MAT,https://artsci.calendar.utoronto.ca/course/mat245h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,200
+MAT315H1,437,1,9,275,Introduction to Number Theory,MAT,https://artsci.calendar.utoronto.ca/course/mat315h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,300
+MAT329Y1,439,1,9,277,Concepts in Elementary Mathematics,MAT,https://artsci.calendar.utoronto.ca/course/mat329y1,True,formal,science_area_and_course_series,MAT,A&S catalogue,300
+MAT332H1,440,1,9,278,Introduction to Graph Theory,MAT,https://artsci.calendar.utoronto.ca/course/mat332h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,300
+MAT335H1,442,1,9,280,"Chaos, Fractals and Dynamics",MAT,https://artsci.calendar.utoronto.ca/course/mat335h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,300
+MAT336H1,443,1,9,281,Elements of Analysis,MAT,https://artsci.calendar.utoronto.ca/course/mat336h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,300
+MAT344H1,445,1,9,283,Introduction to Combinatorics,MAT,https://artsci.calendar.utoronto.ca/course/mat344h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,300
+MAT401H1,454,1,9,297,Polynomial Equations and Fields,MAT,https://artsci.calendar.utoronto.ca/course/mat401h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,400
+MAT402H1,455,1,9,298,Classical Geometries,MAT,https://artsci.calendar.utoronto.ca/course/mat402h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,400
+MAT403H1,456,1,9,299,Classical Geometries II,MAT,https://artsci.calendar.utoronto.ca/course/mat403h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,400
+MAT409H1,457,1,9,300,Set Theory,MAT,https://artsci.calendar.utoronto.ca/course/mat409h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,400
+MAT415H1,458,1,9,301,Algebraic Number Theory,MAT,https://artsci.calendar.utoronto.ca/course/mat415h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,400
+MAT417H1,459,1,9,302,Analytic Number Theory,MAT,https://artsci.calendar.utoronto.ca/course/mat417h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,400
+MAT425H1,460,1,9,303,Differential Topology,MAT,https://artsci.calendar.utoronto.ca/course/mat425h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,400
+MAT436H1,461,1,9,304,Introduction to Linear Operators,MAT,https://artsci.calendar.utoronto.ca/course/mat436h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,400
+MAT437H1,462,1,9,305,K-Theory and C* Algebras,MAT,https://artsci.calendar.utoronto.ca/course/mat437h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,400
+MAT445H1,463,1,9,306,Representation Theory,MAT,https://artsci.calendar.utoronto.ca/course/mat445h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,400
+MAT448H1,464,1,9,307,Introduction to Commutative Algebra and Algebraic Geometry,MAT,https://artsci.calendar.utoronto.ca/course/mat448h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,400
+MAT449H1,465,1,9,308,Algebraic Curves,MAT,https://artsci.calendar.utoronto.ca/course/mat449h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,400
+MAT454H1,466,1,9,309,Complex Analysis II,MAT,https://artsci.calendar.utoronto.ca/course/mat454h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,400
+MAT458H1,468,1,9,311,Advanced Real Analysis II,MAT,https://artsci.calendar.utoronto.ca/course/mat458h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,400
+MAT461H1,469,1,9,312,Hamiltonian Mechanics,MAT,https://artsci.calendar.utoronto.ca/course/mat461h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,400
+MAT464H1,470,1,9,313,Riemannian Geometry,MAT,https://artsci.calendar.utoronto.ca/course/mat464h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,400
+MAT475H1,471,1,9,314,Problem Solving Seminar,MAT,https://artsci.calendar.utoronto.ca/course/mat475h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,400
+MAT477H1,472,1,9,315,Seminar in Mathematics,MAT,https://artsci.calendar.utoronto.ca/course/mat477h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,400
+MAT478H1,473,1,9,316,Seminar in Mathematics,MAT,https://artsci.calendar.utoronto.ca/course/mat478h1,True,formal,science_area_and_course_series,MAT,A&S catalogue,400

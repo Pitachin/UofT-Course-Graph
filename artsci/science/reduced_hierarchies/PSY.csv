@@ -1,0 +1,57 @@
+code,block,block_size,stratum,block_order,title,subject_code,url,in_lcc,domain,scope_method,area,campus,level
+PSY100H1,623,1,3,543,Introductory Psychology,PSY,https://artsci.calendar.utoronto.ca/course/psy100h1,True,behavioural,individual_content_review,PSY,A&S catalogue,100
+PSY201H1,624,1,4,544,Statistics I,PSY,https://artsci.calendar.utoronto.ca/course/psy201h1,True,formal,individual_content_review,PSY,A&S catalogue,200
+PSY202H1,625,1,7,606,Statistics II,PSY,https://artsci.calendar.utoronto.ca/course/psy202h1,True,formal,individual_content_review,PSY,A&S catalogue,200
+PSY210H1,627,1,7,546,Introduction to Developmental Psychology,PSY,https://artsci.calendar.utoronto.ca/course/psy210h1,True,behavioural,individual_content_review,PSY,A&S catalogue,200
+PSY240H1,628,1,7,547,Introduction to Psychopathology and Clinical Science,PSY,https://artsci.calendar.utoronto.ca/course/psy240h1,True,behavioural,individual_content_review,PSY,A&S catalogue,200
+PSY260H1,629,1,7,548,Introduction to Learning and Plasticity,PSY,https://artsci.calendar.utoronto.ca/course/psy260h1,True,behavioural,individual_content_review,PSY,A&S catalogue,200
+PSY270H1,630,1,7,549,Introduction to Cognitive Psychology,PSY,https://artsci.calendar.utoronto.ca/course/psy270h1,True,behavioural,individual_content_review,PSY,A&S catalogue,200
+PSY280H1,631,1,7,552,Introduction to Sensation and Perception,PSY,https://artsci.calendar.utoronto.ca/course/psy280h1,True,behavioural,individual_content_review,PSY,A&S catalogue,200
+PSY290H1,632,1,7,553,Behavioural Neuroscience,PSY,https://artsci.calendar.utoronto.ca/course/psy290h1,True,behavioural,individual_content_review,PSY,A&S catalogue,200
+PSY309H1,635,1,8,640,Research Specialization: Practicum,PSY,https://artsci.calendar.utoronto.ca/course/psy309h1,True,behavioural,individual_content_review,PSY,A&S catalogue,300
+PSY319H1,639,1,8,641,Developmental Laboratory,PSY,https://artsci.calendar.utoronto.ca/course/psy319h1,True,behavioural,individual_content_review,PSY,A&S catalogue,300
+PSY329H1,640,1,8,642,Social Psychology Laboratory,PSY,https://artsci.calendar.utoronto.ca/course/psy329h1,True,behavioural,individual_content_review,PSY,A&S catalogue,300
+PSY339H1,643,1,8,643,Individual Differences Laboratory,PSY,https://artsci.calendar.utoronto.ca/course/psy339h1,True,behavioural,individual_content_review,PSY,A&S catalogue,300
+PSY349H1,646,1,8,644,Laboratory in Social Psychological Field Methods,PSY,https://artsci.calendar.utoronto.ca/course/psy349h1,True,behavioural,individual_content_review,PSY,A&S catalogue,300
+PSY359H1,647,1,8,645,Human Neuroimaging Laboratory,PSY,https://artsci.calendar.utoronto.ca/course/psy359h1,True,behavioural,individual_content_review,PSY,A&S catalogue,300
+PSY362H1,649,1,8,616,Animal Cognition,PSY,https://artsci.calendar.utoronto.ca/course/psy362h1,True,behavioural,individual_content_review,PSY,A&S catalogue,300
+PSY369H1,650,1,8,646,Psychobiology Laboratory,PSY,https://artsci.calendar.utoronto.ca/course/psy369h1,True,behavioural,individual_content_review,PSY,A&S catalogue,300
+PSY370H1,651,1,8,618,Thinking and Reasoning,PSY,https://artsci.calendar.utoronto.ca/course/psy370h1,True,behavioural,individual_content_review,PSY,A&S catalogue,300
+PSY379H1,655,1,8,647,Human Memory and Learning Laboratory,PSY,https://artsci.calendar.utoronto.ca/course/psy379h1,True,behavioural,individual_content_review,PSY,A&S catalogue,300
+PSY389H1,657,1,8,648,Perception Laboratory,PSY,https://artsci.calendar.utoronto.ca/course/psy389h1,True,behavioural,individual_content_review,PSY,A&S catalogue,300
+PSY203H1,626,1,9,545,Psychological Research,PSY,https://artsci.calendar.utoronto.ca/course/psy203h1,True,behavioural,individual_content_review,PSY,A&S catalogue,200
+PSY304Y1,633,1,9,607,Group Research Project,PSY,https://artsci.calendar.utoronto.ca/course/psy304y1,True,behavioural,individual_content_review,PSY,A&S catalogue,300
+PSY305H1,634,1,9,639,The Treatment of Psychological Data,PSY,https://artsci.calendar.utoronto.ca/course/psy305h1,True,formal,individual_content_review,PSY,A&S catalogue,300
+PSY312H1,636,1,9,608,Cognitive Development,PSY,https://artsci.calendar.utoronto.ca/course/psy312h1,True,behavioural,individual_content_review,PSY,A&S catalogue,300
+PSY313H1,637,1,9,609,Psychology of Aging,PSY,https://artsci.calendar.utoronto.ca/course/psy313h1,True,behavioural,individual_content_review,PSY,A&S catalogue,300
+PSY316H1,638,1,9,610,Perceptual Development,PSY,https://artsci.calendar.utoronto.ca/course/psy316h1,True,behavioural,individual_content_review,PSY,A&S catalogue,300
+PSY330H1,641,1,9,611,Psychological Measurement,PSY,https://artsci.calendar.utoronto.ca/course/psy330h1,True,behavioural,individual_content_review,PSY,A&S catalogue,300
+PSY333H1,642,1,9,612,Health Psychology,PSY,https://artsci.calendar.utoronto.ca/course/psy333h1,True,behavioural,individual_content_review,PSY,A&S catalogue,300
+PSY341H1,644,1,9,613,Psychopathologies of Childhood,PSY,https://artsci.calendar.utoronto.ca/course/psy341h1,True,behavioural,individual_content_review,PSY,A&S catalogue,300
+PSY342H1,645,1,9,614,Cognition and Psychopathology,PSY,https://artsci.calendar.utoronto.ca/course/psy342h1,True,behavioural,individual_content_review,PSY,A&S catalogue,300
+PSY360H1,648,1,9,615,Associative Learning,PSY,https://artsci.calendar.utoronto.ca/course/psy360h1,True,behavioural,individual_content_review,PSY,A&S catalogue,300
+PSY371H1,652,1,9,619,Higher Cognitive Processes,PSY,https://artsci.calendar.utoronto.ca/course/psy371h1,True,behavioural,individual_content_review,PSY,A&S catalogue,300
+PSY372H1,653,1,9,620,Human Memory,PSY,https://artsci.calendar.utoronto.ca/course/psy372h1,True,behavioural,individual_content_review,PSY,A&S catalogue,300
+PSY378H1,654,1,9,621,Engineering Psychology,PSY,https://artsci.calendar.utoronto.ca/course/psy378h1,True,behavioural,individual_content_review,PSY,A&S catalogue,300
+PSY380H1,656,1,9,622,Vision Science,PSY,https://artsci.calendar.utoronto.ca/course/psy380h1,True,behavioural,individual_content_review,PSY,A&S catalogue,300
+PSY390H1,658,1,9,623,Behavioural Genetics,PSY,https://artsci.calendar.utoronto.ca/course/psy390h1,True,behavioural,individual_content_review,PSY,A&S catalogue,300
+PSY396H1,659,1,9,624,Neurochemical Basis of Behaviour,PSY,https://artsci.calendar.utoronto.ca/course/psy396h1,True,behavioural,individual_content_review,PSY,A&S catalogue,300
+PSY397H1,660,1,9,625,Biological Rhythms,PSY,https://artsci.calendar.utoronto.ca/course/psy397h1,True,behavioural,individual_content_review,PSY,A&S catalogue,300
+PSY400Y1,661,1,9,649,Research Specialization: Thesis,PSY,https://artsci.calendar.utoronto.ca/course/psy400y1,True,behavioural,individual_content_review,PSY,A&S catalogue,400
+PSY410H1,662,1,9,650,Developmental Psychology Seminar,PSY,https://artsci.calendar.utoronto.ca/course/psy410h1,True,behavioural,individual_content_review,PSY,A&S catalogue,400
+PSY417H1,663,1,9,626,Aging and Social Cognition,PSY,https://artsci.calendar.utoronto.ca/course/psy417h1,True,behavioural,individual_content_review,PSY,A&S catalogue,400
+PSY440H1,664,1,9,651,Seminar in Psychopathology and Clinical Science,PSY,https://artsci.calendar.utoronto.ca/course/psy440h1,True,behavioural,individual_content_review,PSY,A&S catalogue,400
+PSY460H1,665,1,9,652,Seminar in Learning,PSY,https://artsci.calendar.utoronto.ca/course/psy460h1,True,behavioural,individual_content_review,PSY,A&S catalogue,400
+PSY470H1,666,1,9,653,Seminar in Human Memory,PSY,https://artsci.calendar.utoronto.ca/course/psy470h1,True,behavioural,individual_content_review,PSY,A&S catalogue,400
+PSY471H1,667,1,9,654,Seminar in Cognition,PSY,https://artsci.calendar.utoronto.ca/course/psy471h1,True,behavioural,individual_content_review,PSY,A&S catalogue,400
+PSY473H1,668,1,9,627,Social Cognitive Neuroscience,PSY,https://artsci.calendar.utoronto.ca/course/psy473h1,True,behavioural,individual_content_review,PSY,A&S catalogue,400
+PSY474H1,669,1,9,655,Computation in Psychology,PSY,https://artsci.calendar.utoronto.ca/course/psy474h1,True,formal,individual_content_review,PSY,A&S catalogue,400
+PSY475H1,670,1,9,628,Attention and Performance,PSY,https://artsci.calendar.utoronto.ca/course/psy475h1,True,behavioural,individual_content_review,PSY,A&S catalogue,400
+PSY480H1,671,1,9,656,Seminar in Perception,PSY,https://artsci.calendar.utoronto.ca/course/psy480h1,True,behavioural,individual_content_review,PSY,A&S catalogue,400
+PSY490H1,672,1,9,657,Seminar in Behavioural Neuroscience,PSY,https://artsci.calendar.utoronto.ca/course/psy490h1,True,behavioural,individual_content_review,PSY,A&S catalogue,400
+PSY492H1,673,1,9,629,Neurobiology of Learning and Memory,PSY,https://artsci.calendar.utoronto.ca/course/psy492h1,True,behavioural,individual_content_review,PSY,A&S catalogue,400
+PSY493H1,674,1,9,630,Cognitive Neuroscience,PSY,https://artsci.calendar.utoronto.ca/course/psy493h1,True,behavioural,individual_content_review,PSY,A&S catalogue,400
+PSY494H1,675,1,9,631,Physiology and Psychology of Emotion,PSY,https://artsci.calendar.utoronto.ca/course/psy494h1,True,behavioural,individual_content_review,PSY,A&S catalogue,400
+PSY495H1,676,1,9,632,Sex and the Brain,PSY,https://artsci.calendar.utoronto.ca/course/psy495h1,True,behavioural,individual_content_review,PSY,A&S catalogue,400
+PSY496H1,677,1,9,633,Cognitive Dysfunction in Neurological Disorders,PSY,https://artsci.calendar.utoronto.ca/course/psy496h1,True,behavioural,individual_content_review,PSY,A&S catalogue,400
+PSY497H1,678,1,9,658,Seminar in Biological Timing,PSY,https://artsci.calendar.utoronto.ca/course/psy497h1,True,behavioural,individual_content_review,PSY,A&S catalogue,400

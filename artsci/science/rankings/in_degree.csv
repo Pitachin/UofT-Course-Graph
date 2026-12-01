@@ -1,0 +1,719 @@
+code,position,title,in_degree
+CSC311H1,1,Introduction to Machine Learning,19
+PSY380H1,2,Vision Science,18
+EEB440H1,3,Ecology and Evolution of Plant-Animal Interactions,17
+PSY390H1,4,Behavioural Genetics,17
+PSY493H1,5,Cognitive Neuroscience,17
+PSY494H1,6,Physiology and Psychology of Emotion,17
+PSY362H1,7,Animal Cognition,16
+PSY473H1,8,Social Cognitive Neuroscience,16
+PSY496H1,9,Cognitive Dysfunction in Neurological Disorders,16
+PSY396H1,10,Neurochemical Basis of Behaviour,15
+PSY397H1,11,Biological Rhythms,15
+PSY492H1,12,Neurobiology of Learning and Memory,15
+STA272H1,13,Statistical Models for Data Science,15
+CHM222H1,14,Introduction to Physical Chemistry,14
+ENV238H1,15,Physics of the Changing Environment B,14
+PSY342H1,16,Cognition and Psychopathology,14
+PSY371H1,17,Higher Cognitive Processes,14
+PSY372H1,18,Human Memory,14
+PSY378H1,19,Engineering Psychology,14
+PSY475H1,20,Attention and Performance,14
+PSY495H1,21,Sex and the Brain,14
+AST425Y1,22,Research Topic in Astronomy,13
+CSC304H1,23,Algorithmic Game Theory and Mechanism Design,13
+CSC343H1,24,Introduction to Databases,13
+CSC384H1,25,Introduction to Artificial Intelligence,13
+ENV346H1,26,Terrestrial Energy Systems,13
+MAT301H1,27,Groups and Symmetries,13
+PSY304Y1,28,Group Research Project,13
+PSY341H1,29,Psychopathologies of Childhood,13
+PSY370H1,30,Thinking and Reasoning,13
+STA414H1,31,Statistical Methods for Machine Learning II,13
+CSB434H1,32,Advanced Methods in Systems Neuroscience,12
+CSC336H1,33,Numerical Methods,12
+EEB463H1,34,Computing Stochastic Models in Evolutionary Biology,12
+HMB490Y1,35,Health in Community,12
+MAT237Y1,36,Multivariable Calculus with Proofs,12
+PSY312H1,37,Cognitive Development,12
+PSY313H1,38,Psychology of Aging,12
+PSY316H1,39,Perceptual Development,12
+PSY333H1,40,Health Psychology,12
+PSY360H1,41,Associative Learning,12
+PSY417H1,42,Aging and Social Cognition,12
+STA347H1,43,Probability,12
+STA355H1,44,Theory of Statistical Practice,12
+APM306Y1,45,Mathematics and Law,11
+CTA200H1,46,Computational Astrophysics,11
+CTA299H1,47,Research Opportunity Program,11
+ECO225H1,48,Big-Data Tools for Economists,11
+ECO482H1,49,Machine Learning Applications in Macroeconomic Finance,11
+ESS363H1,50,Global Biogeochemical Cycles,11
+HMB441H1,51,Genetics of Human Disease,11
+MAT315H1,52,Introduction to Number Theory,11
+MGY441H1,53,Bioinformatics,11
+PHY224H1,54,Practical Physics I,11
+PHY231H1,55,Physics of Living Systems,11
+PHY250H1,56,Electricity and Magnetism,11
+PHY252H1,57,Thermal Physics,11
+PHY254H1,58,Classical Mechanics,11
+PHY256H1,59,Introduction to Quantum Physics,11
+PSY330H1,60,Psychological Measurement,11
+STA255H1,61,Statistical Theory,11
+STA302H1,62,Methods of Data Analysis I,11
+STA314H1,63,Statistical Methods for Machine Learning I,11
+CHM217H1,64,Introduction to Analytical Chemistry,10
+CHM220H1,65,Physical Chemistry for Life Sciences,10
+CHM228H1,66,Mathematical Methods for Chemical Sciences,10
+CHM229H1,67,Data Analysis in Chemistry,10
+CHM295H1,68,Research Experience in Chemistry,10
+CHM310H1,69,Environmental Fate and Toxicity of Organic Contaminants,10
+CSB428H1,70,Cytoskeletal Networks of the Cell,10
+CSC320H1,71,Introduction to Visual Computing,10
+CTA299Y1,72,Research Opportunity Program,10
+EEB460H1,73,Molecular Evolution and Genomics,10
+EEB466H1,74,Approaches to the Study of Biodiversity,10
+ENV237H1,75,Physics of the Changing Environment A,10
+HMB402H1,76,Topics in Translational Medicine,10
+MAT244H1,77,Introduction to Ordinary Differential Equations,10
+MAT309H1,78,Introduction to Mathematical Logic,10
+PHC331H1,79,Establishing the Bioequivalence of Pharmaceutical Products,10
+PHY356H1,80,Quantum Mechanics I,10
+PHY408H1,81,Time Series Analysis,10
+PSL379H0,82,Comparative Marine Mammal Physiology in the Field,10
+PSY202H1,83,Statistics II,10
+RSM338H1,84,Applications of Machine Learning in Finance,10
+STA452H1,85,Mathematical Statistics I,10
+APM348H1,86,Mathematical Modelling,9
+CSB453H1,87,Topics in Cell and Developmental Biology: Biology of Adherens Junctions,9
+CSC303H1,88,Social and Information Networks,9
+CSC374H1,89,Introduction to Quantum Computing,9
+CTA495Y1,90,Independent Topics in Astrophysics,9
+EEB313H1,91,Quantitative Methods in R for Biology,9
+EEB462H1,92,Phylogenetic Inference: Methods and Applications,9
+HMB385H1,93,The Human Microbiome in Health & Disease,9
+HMB434H1,94,Complementary & Integrative Medicine,9
+IMM360H1,95,Scientific Methods and Research in Immunology,9
+MAT236H1,96,Vector Calculus II,9
+MAT335H1,97,"Chaos, Fractals and Dynamics",9
+MAT337H1,98,Introduction to Real Analysis,9
+NFS484H1,99,Advanced Nutrition,9
+PHC435H1,100,Pharmaceutical Data Acquisition and Analysis,9
+PHY350H1,101,Electromagnetic Theory,9
+PHY354H1,102,Advanced Classical Mechanics,9
+PHY407H1,103,Computational Physics,9
+PSY359H1,104,Human Neuroimaging Laboratory,9
+PSY400Y1,105,Research Specialization: Thesis,9
+STA247H1,106,Probability with Computer Applications,9
+ACT245H1,107,Financial Principles for Actuarial Science I,8
+ACT247H1,108,Introductory Life Contingencies,8
+COG403H1,109,Seminar in Cognitive Science,8
+ECO220Y1,110,Introduction to Data Analysis and Applied Econometrics,8
+ECO372H1,111,Data Analysis and Applied Econometrics in Practice,8
+ECO374H1,112,Forecasting and Time Series Econometrics,8
+ECO375H1,113,Applied Econometrics I,8
+EEB390H1,114,Vertebrate Paleontology: Major Transitions in Vertebrate History,8
+EEB458H1,115,Evolutionary Quantitative Genetics,8
+ENV316H1,116,Laboratory and Field Methods in Environmental Science,8
+ESS452H1,117,Electrical and Electromagnetic Imaging,8
+ESS453H1,118,Gravity and Magnetics,8
+HMB440H1,119,Dementia,8
+IMM428H1,120,Molecular Immunology,8
+JPE395H1,121,Physics of the Earth,8
+JSC370H1,122,Data Science II,8
+MAT235H1,123,Vector Calculus I,8
+MAT245H1,124,Mathematical Methods in Data Science,8
+MAT246H1,125,Concepts in Abstract Mathematics,8
+MAT329Y1,126,Concepts in Elementary Mathematics,8
+NFS485H1,127,"Diet, Microbiome & Health",8
+PHY492H1,128,Advanced Atmospheric Physics,8
+RSM384H1,129,Sports Analytics,8
+RSM470H1,130,Management Science Modeling with Spreadsheets,8
+ACT240H1,131,Mathematics of Investment & Credit,7
+ACT460H1,132,Stochastic Methods for Finance,7
+APM462H1,133,Nonlinear Optimization,7
+ARH312Y1,134,Archaeological Laboratory,7
+AST221H1,135,Stars and Planets,7
+BCH445H1,136,Organelles in Cell Function and Death,7
+CHM326H1,137,Introductory Quantum Mechanics and Spectroscopy,7
+CHM328H1,138,Modern Physical Chemistry,7
+CSC317H1,139,Computer Graphics,7
+CSC413H1,140,Neural Networks and Deep Learning,7
+CSC417H1,141,Physics-Based Animation,7
+CSC419H1,142,Geometry Processing,7
+ECO227Y1,143,Foundations of Econometrics,7
+EEB365H1,144,Topics in Applied Conservation Biology,7
+HMB301H1,145,Biotechnology,7
+HMB312H1,146,Laboratory in Health and Disease,7
+HMB325H1,147,Biostatistics and Data Science for Human Biology,7
+HMB401H1,148,Biomedical Advances & Technologies,7
+LMP440H1,149,Mechanisms in Host-Microbe Interactions,7
+MAT367H1,150,Differential Geometry,7
+MGY378H1,151,Microbiology II: Viruses,7
+MGY428H1,152,Functional Genomics,7
+MGY480Y1,153,Special Research Project,7
+NFS489H1,154,Nutritional Neurosciences,7
+PCL472Y1,155,Project in Pharmacology,7
+PCL474Y1,156,Project in Toxicology,7
+PHY359H1,157,Understanding Neural Networks using Physics,7
+PSY379H1,158,Human Memory and Learning Laboratory,7
+PSY490H1,159,Seminar in Behavioural Neuroscience,7
+PSY497H1,160,Seminar in Biological Timing,7
+STA237H1,161,"Probability, Statistics and Data Analysis I",7
+STA313H1,162,Data Visualization,7
+ANA420H1,163,Anatomy of the Stem Cell Niche,6
+APM346H1,164,Partial Differential Equations,6
+APM461H1,165,Combinatorial Methods,6
+BCH470H1,166,Independent Research Project,6
+BCH471H1,167,Independent Research Project,6
+CHM210H1,168,Chemistry of Environmental Change,6
+CHM355H1,169,Introduction to Inorganic and Polymer Materials Chemistry,6
+CSB427H1,170,Drosophila as a Model in Cancer Research,6
+CSB430H1,171,Neurogenesis,6
+CSB471H1,172,Foundational Discoveries in Genome Biology and Bioinformatics: AlphaFold2 and its implications,6
+CSC263H1,173,Data Structures and Analysis,6
+CSC401H1,174,Natural Language Computing,6
+CSC404H1,175,Introduction to Video Game Design,6
+CSC428H1,176,Human-Computer Interaction,6
+CSC466H1,177,Numerical Methods for Optimization Problems,6
+HMB300H1,178,Neurobiology of Behaviour,6
+HMB310H1,179,Laboratory in Neuroscience,6
+HMB322H1,180,Topics in Health & Disease,6
+HMB442H1,181,Brain Tumours: From Diagnosis to Treatment Effects,6
+JHA410H1,182,Clinical Neuroimaging,6
+MAT334H1,183,Complex Variables,6
+MAT336H1,184,Elements of Analysis,6
+MAT370H1,185,Introduction to Mathematical Probability,6
+MAT402H1,186,Classical Geometries,6
+MAT403H1,187,Classical Geometries II,6
+MAT461H1,188,Hamiltonian Mechanics,6
+MAT475H1,189,Problem Solving Seminar,6
+MGY315H1,190,Principles of Genetic Analysis II,6
+MGY340H1,191,Molecular Genetics,6
+MIJ485H1,192,Vaccines and Immunity,6
+PHC301H1,193,Molecular Pharmacology 2,6
+PHC340Y1,194,Pharmaceutical Chemistry Laboratory,6
+PHY265H1,195,Quantum Information,6
+PHY324H1,196,Practical Physics II,6
+PHY331H1,197,Introduction to Biological Physics,6
+PHY385H1,198,Introductory Optics,6
+PHY392H1,199,Physics of Climate,6
+PHY424H1,200,Advanced Physics Laboratory,6
+PHY454H1,201,Continuum Mechanics,6
+PSL378H1,202,Field Physiology: Marine Mammal Autopsy,6
+PSL424H1,203,Cellular and Molecular Basis of Endocrine Disorders,6
+PSL450H1,204,Mechanisms of Neural and Endocrinal Secretion,6
+PSL480H1,205,Diving Physiology of Marine Mammals,6
+PSY369H1,206,Psychobiology Laboratory,6
+PSY470H1,207,Seminar in Human Memory,6
+PSY471H1,208,Seminar in Cognition,6
+STA357H1,209,Theoretical Probability,6
+STA410H1,210,Statistical Computation,6
+ACT350H1,211,Applied Probability for Actuarial Science,5
+BCB410H1,212,Applied Bioinformatics,5
+BCH373H1,213,Independent Research Project,5
+BCH374Y1,214,Research Project in Biochemistry,5
+BCH375H1,215,Independent Research Project,5
+BCH422H1,216,"Membrane Proteins: Structure, and Function",5
+BCH426H1,217,Regulation of Signalling Pathways,5
+BCH428H1,218,Genomics of Microbial Communities in Human Health and Beyond,5
+BCH440H1,219,Protein Homeostasis,5
+BCH444H1,220,Protein Trafficking in the Secretory & Endocytic Pathways,5
+BCH446H1,221,Membrane Dynamics of the Cell Surface,5
+BCH448H1,222,Structure and Function of the Nucleus,5
+BCH473Y1,223,Advanced Research Project in Biochemistry,5
+CHM458H1,224,"Soft Materials for Life, Energy, and the Environment",5
+CSB334H1,225,Methods and Analysis in Behavioral Neuroscience,5
+CSB360H1,226,Genetic Foundation of Molecular Biology,5
+CSB458H1,227,Epigenetics,5
+CSB474H1,228,Methods in Genomics and Proteomics,5
+CSB490H1,229,Team-Based Learning: Current Topics in Cell and Molecular Biology,5
+CSC420H1,230,Introduction to Image Understanding,5
+CSC457H1,231,Principles of Computer Networks,5
+CSC485H1,232,Computational Linguistics,5
+HMB265H1,233,General & Human Genetics,5
+HMB311H1,234,Laboratory in Applied Genetics and Biotechnology,5
+HMB323H1,235,Global Health Research,5
+HMB420H1,236,Seminar in Neurobiology of Behaviour,5
+HMB430H1,237,Trends in Neuroscience,5
+HMB437H1,238,The Biology of the Human Metallome,5
+HMB460H1,239,Seminars in Neurobiology of Mental Health,5
+JEH455H1,240,Current Issues in Environment and Health,5
+JGA305H1,241,Environmental and Archaeological Geophysics,5
+JSC470H1,242,Data Science III,5
+LMP405Y1,243,Project in Pathobiology,5
+MGY350H1,244,Model Systems to Disease,5
+MGY377H1,245,Microbiology I: Bacteria,5
+MGY380H1,246,Microbiology Laboratory I: Bacteria,5
+MGY381H1,247,Microbiology Laboratory II: Viruses,5
+MGY460H1,248,Genetic Analysis of Development,5
+PHC230H1,249,Pharmaceutics 1,5
+PHC300H1,250,Molecular Pharmacology 1,5
+PHC330H1,251,Pharmaceutics 2,5
+PSL310H1,252,Clinical Reasoning,5
+PSL372H1,253,Mammalian Physiology Laboratory,5
+PSL374H1,254,Advanced Physiology Laboratory,5
+PSL432H1,255,Theoretical Physiology,5
+PSY319H1,256,Developmental Laboratory,5
+PSY389H1,257,Perception Laboratory,5
+PSY410H1,258,Developmental Psychology Seminar,5
+PSY440H1,259,Seminar in Psychopathology and Clinical Science,5
+PSY460H1,260,Seminar in Learning,5
+PSY480H1,261,Seminar in Perception,5
+STA221H1,262,The Practice of Statistics II,5
+STA248H1,263,Statistics for Computer Scientists,5
+STA304H1,264,"Surveys, Sampling and Observational Data",5
+STA457H1,265,Time Series Analysis,5
+ACT352H1,266,Statistical Methods for Actuarial Loss Models,4
+ACT455H1,267,Advanced Life Contingencies - Modeling and Applications,4
+ACT466H1,268,Advanced Statistical Modeling in Property & Casualty Insurance,4
+APM421H1,269,Mathematical Foundations of Quantum Mechanics and Quantum Information Theory,4
+APM441H1,270,Asymptotic and Perturbation Methods,4
+BCH449H1,271,Medical Biochemistry,4
+BIO230H1,272,From Genes to Organisms,4
+CHM379H1,273,Biomolecular Chemistry,4
+CHM456H1,274,Organic Materials Chemistry,4
+CHM457H1,275,Polymer Chemistry,4
+CSB328H1,276,Animal Developmental Biology,4
+CSB330H1,277,Techniques in Molecular and Cell Biology,4
+CSB340H1,278,Plant Development,4
+CSB343H1,279,Animal Energetics,4
+CSB345H1,280,Introductory Biology of Sleep,4
+CSB346H1,281,Neurobiology of Respiration,4
+CSB349H1,282,Eukaryotic Gene Expression,4
+CSB352H1,283,Bioinformatic Methods,4
+CSB429H1,284,Germ Cell Biology,4
+CSB445H1,285,Sleep Biology in Health and Disease,4
+CSB447H1,286,Living Without Oxygen: Microbes to Mammals,4
+CSB451H1,287,Seminar in Plant Cell Biology,4
+CSC310H1,288,Information Theory,4
+CSC448H1,289,Formal Languages and Automata,4
+CSC458H1,290,Computer Networking Systems,4
+CSC488H1,291,Compilers and Interpreters,4
+ECO489H1,292,Big-Data Tools for Economists,4
+EEB314H1,293,Modeling in Ecology and Evolution,4
+ENV432H1,294,Urban Ecology,4
+ESS234H1,295,Introduction to Geological Field Methods,4
+ESS311H1,296,Aqueous Geochemistry,4
+HMB304H1,297,Challenges of Antimicrobial Resistance in Human Biology,4
+HMB314H1,298,Laboratory in Human Biology,4
+HMB320H1,299,Neuroanatomy,4
+HMB360H1,300,Neurogenomics,4
+HMB422H1,301,Seminar in Health & Disease,4
+HMB435H1,302,Selected Topics in Molecular Cell Biology,4
+HMB450H1,303,Neurodevelopmental Diversity and Diseases,4
+HMB489H1,304,Advanced Laboratory in Human Biology,4
+IMM432H1,305,Mechanisms of Autoimmune Diseases,4
+IMM433H1,306,Neuroimmunology,4
+IMM435H1,307,Practical Immunology,4
+JPE493H1,308,Seismology,4
+MAT149H1,309,Calculus II with Proofs,4
+MAT327H1,310,Introduction to Topology,4
+MAT377H1,311,Mathematical Probability Theory,4
+MAT436H1,312,Introduction to Linear Operators,4
+MAT437H1,313,K-Theory and C* Algebras,4
+MGY311Y1,314,Molecular Biology,4
+MGY314H1,315,Principles of Genetic Analysis I,4
+MGY360H1,316,Whole-Genome Sequencing and Analysis Laboratory,4
+MGY440H1,317,Virus-Host Interactions,4
+NFS400H1,318,Functional Foods and Nutraceuticals in Human Nutrition,4
+NFS486H1,319,Obesity: Metabolic and Clinical Aspects,4
+NFS487H1,320,Nutrigenomics and Personalized Nutrition,4
+PCL345H1,321,Experimental Approaches in Drug Discovery,4
+PCL368H1,322,Drug Development Pipeline II,4
+PCL469H1,323,Systems Pharmacology I,4
+PCL470H1,324,Systems Pharmacology II,4
+PCL477H1,325,The DNA Damage Response in Pharmacology and Toxicology,4
+PCL482H1,326,Toxicants of Concern,4
+PCL490H1,327,Advanced Topics in Pharmacology and Toxicology,4
+PCL498Y1,328,Advanced Research in Pharmacology or Biomedical Toxicology,4
+PHY431H1,329,Topics in Biological Physics,4
+PSL280H1,330,Introduction to Physiologic Adaptations of Marine Mammals,4
+PSL350H1,331,Mammalian Molecular Biology,4
+PSL496Y1,332,Translational Physiology Research Project,4
+PSL497H1,333,Translational Physiology Research Project,4
+PSL498Y1,334,Project in Physiology,4
+PSL499H1,335,Project in Physiology,4
+PSY305H1,336,The Treatment of Psychological Data,4
+PSY309H1,337,Research Specialization: Practicum,4
+PSY329H1,338,Social Psychology Laboratory,4
+PSY339H1,339,Individual Differences Laboratory,4
+PSY349H1,340,Laboratory in Social Psychological Field Methods,4
+PSY474H1,341,Computation in Psychology,4
+STA257H1,342,Probability and Statistics I,4
+STA442H1,343,Methods of Applied Statistics,4
+STA465H1,344,Spatial Data Analysis,4
+ACT348H1,345,Life Contingencies II,3
+ACT349H1,346,Corporate Finance for Actuarial Science,3
+ACT351H1,347,Loss Models: From Data to Decisions,3
+ACT370H1,348,Financial Principles for Actuarial Science II,3
+ACT371H1,349,Reserving Methods For Property & Casualty Insurance,3
+ACT475H1,350,Insurance Products and Regulation with AXIS,3
+APM236H1,351,Applications of Linear Programming,3
+BCH210H1,352,"Biochemistry I: Proteins, Lipids and Metabolism",3
+BCH242Y1,353,Introduction to Biochemistry,3
+BCH450H1,354,Antibiotics and Antibiotic Targets,3
+BCH478H1,355,Advanced Biochemistry Laboratory,3
+CHM223H1,356,Physical Chemistry: The Molecular Viewpoint,3
+CHM236H1,357,Introductory Inorganic Chemistry I,3
+CHM247H1,358,Introductory Organic Chemistry II,3
+CHM249H1,359,Organic Chemistry,3
+CHM410H1,360,Analytical Environmental Chemistry,3
+CHM414H1,361,Biosensors and Chemical Sensors,3
+CHM415H1,362,Topics in Atmospheric Chemistry,3
+CHM441H1,363,Spectroscopic Analysis in Organic Chemistry,3
+CHM443H1,364,Physical Organic Chemistry,3
+CHM479H1,365,Biological Chemistry,3
+CSB435H1,366,Regulatory Networks and Systems in Molecular Biology,3
+CSB450H1,367,Proteomics in Systems Biology,3
+CSB452H1,368,Molecular Interactions Between Plants and Microorganisms,3
+CSB454H1,369,Pathogenic Effector Biology,3
+CSB457H1,370,Post-transcriptional Gene Regulation,3
+CSB459H1,371,Plant Molecular Biology and Biotechnology,3
+CSB460H1,372,Plant Signal Transduction,3
+CSB475H1,373,Plant Metabolomics,3
+CSC236H1,374,Introduction to the Theory of Computation,3
+CSC271H1,375,Computational Principles and Methods for Data Science,3
+CSC364H1,376,Foundations of Computer Security,3
+CSC410H1,377,Software Testing and Verification,3
+CSC438H1,378,Computability and Logic,3
+CSC443H1,379,Database System Technology,3
+CSC465H1,380,Formal Methods in Software Design,3
+CSC473H1,381,Advanced Algorithm Design,3
+EEB323H1,382,Evolutionary Genetics,3
+EEB455H1,383,"Genes, Environment and Behaviour",3
+EEB459H1,384,Population Genetics,3
+EHJ352H1,385,Human Evolutionary Genomics,3
+ESS223H1,386,Introduction to Geochemistry,3
+ESS313H1,387,Contaminants in the Environment and Geoethics,3
+ESS464H1,388,Biological Perspectives on Earth System Evolution,3
+HMB303H1,389,Global Health and Human Rights,3
+HMB421H1,390,Seminar in Applied Genetics and Biotechnology,3
+HMB423H1,391,Non-Communicable Diseases: A Global Health Challenge,3
+HMB431H1,392,Innovation in Genome Engineering and Translational Research,3
+HMB443H1,393,Global Hidden Hunger,3
+HMB452H1,394,Personalized Medicine,3
+LMP330H1,395,Genetic and Computational Modeling in Human Development and Disease,3
+LMP363H1,396,Principles of Pathobiology,3
+LMP410H1,397,Pathobiology of Neurodegenerative Disease,3
+MAT224H1,398,Linear Algebra II,3
+MAT257Y1,399,Analysis II,3
+MAT267H1,400,Advanced Ordinary Differential Equations,3
+MAT351Y1,401,Partial Differential Equations,3
+MAT354H1,402,Complex Analysis I,3
+MAT357H1,403,Foundations of Real Analysis,3
+MAT477H1,404,Seminar in Mathematics,3
+MAT478H1,405,Seminar in Mathematics,3
+MGY200H1,406,An Introduction to Molecular Genetics and Microbiology,3
+MGY420H1,407,Regulation of Gene Expression,3
+NFS386H1,408,Introduction to Food Science,3
+PCL382H1,409,Integrative Toxicology,3
+PHC320H1,410,Chemistry and Technologies in Drug Discovery,3
+PHC462H1,411,Clinical Drug Development,3
+PHY485H1,412,Laser Physics,3
+PHY487H1,413,Condensed Matter Physics,3
+PSL304H1,414,"Topics in Cellular, Molecular and Organismic Physiology I",3
+PSL305H1,415,"Topics in Cellular, Molecular and Organismic Physiology II",3
+PSL425H1,416,Integrative Metabolism and its Endocrine Regulation,3
+PSL442H1,417,Systems Neuroscience II: Sensory and Motor,3
+PSL445H1,418,Neuroscience: Cellular and Molecular,3
+PSL446H1,419,Neural Disorders,3
+STA238H1,420,"Probability, Statistics and Data Analysis II",3
+STA447H1,421,Stochastic Processes,3
+STA490Y1,422,"Statistical Consultation, Communication, and Collaboration",3
+ACT473H1,423,Issues In Actuarial Practice,2
+ANA300Y1,424,Human Anatomy and Histology,2
+APM426H1,425,General Relativity,2
+APM446H1,426,Applied Nonlinear Equations,2
+APM466H1,427,Mathematical Theory of Finance,2
+BCH340H1,428,Proteins: From Structure to Function,2
+BIO260H1,429,Concepts in Genetics,2
+CHM342H1,430,"Synthetic Organic Chemistry: Fundamental Principles, Methods and Applications in Pharmaceutical and Natural Product Synthesis",2
+CHM343H1,431,Organic Synthesis Techniques,2
+CHM347H1,432,Organic Chemistry of Biological Compounds,2
+CHM348H1,433,Organic Reaction Mechanisms,2
+CHM427H1,434,Statistical Mechanics,2
+CHM437H1,435,Bioinorganic Chemistry,2
+CHM440H1,436,Advanced Synthetic Organic Chemistry: Synthetic Methods and Applications from the Pharmaceutical and Biotech Sectors,2
+CHM447H1,437,Bio-organic Chemistry,2
+CHM455H1,438,Advanced Materials Chemistry,2
+CJH332H1,439,Cellular and Molecular Neurobiology of the Synapse,2
+COG260H1,440,"Data, Computation, and the Mind",2
+COG341H1,441,"Issues in Cognitive Science I: Attention, Perception, and Consciousness",2
+COG342H1,442,"Issues in Cognitive Science II: Concepts, Theories of Mind, and Cognitive Evolution",2
+CSB325H1,443,Endocrine Physiology,2
+CSB327H1,444,Extracellular Matrix Dynamics and Associated Pathologies,2
+CSB329H1,445,Stem Cell Biology: Developmental Models and Cell-based Therapeutics,2
+CSB331H1,446,Advanced Cell Biology,2
+CSB350H1,447,Laboratory in Molecular Plant Biology,2
+CSB353H1,448,Plant-Microorganism Interactions and Plant Immunity,2
+CSB472H1,449,Computational Genomics and Bioinformatics,2
+CSB483H1,450,Seminar in Development,2
+CSB491H1,451,Team-Based Research: Research in Cell and Molecular Biology,2
+CSB492H1,452,Advanced Topics in Cell and Systems Biology,2
+CSC207H1,453,Software Design,2
+CSC324H1,454,Principles of Programming Languages,2
+CSC367H1,455,Parallel Programming,2
+CSC368H1,456,Computer Architecture,2
+CSC369H1,457,Operating Systems,2
+CSC373H1,458,"Algorithm Design, Analysis & Complexity",2
+CSC385H1,459,Microprocessor Systems,2
+CSC412H1,460,Probabilistic Learning and Reasoning,2
+CSC463H1,461,Computational Complexity and Computability,2
+ECO475H1,462,Applied Econometrics II,2
+EEB325H1,463,Evolutionary Medicine,2
+EEB465H1,464,Advanced Topics in Biodiversity Science and Conservation Biology,2
+ESS224H1,465,Introduction to Mineralogy and Petrology,2
+ESS321H1,466,Advanced Mineralogy,2
+ESS322H1,467,Igneous Petrology,2
+ESS324H1,468,Advanced Geological Field Methods,2
+ESS424H1,469,Metamorphic Petrology,2
+ESS441H1,470,Advanced Structural Geology,2
+GGR390H1,471,Field Methods,2
+HMB200H1,472,Introduction to Neuroscience,2
+HMB201H1,473,Introduction to Applied Genetics and Biotechnology,2
+HMB202H1,474,Introduction to Health and Disease,2
+HMB203H1,475,Introduction to Global Health,2
+HMB204H1,476,Introduction to Human Biology,2
+HMB302H1,477,Vertebrate Histology and Histopathology,2
+HMB321H1,478,Topics in Genetics,2
+HMB342H1,479,Epidemiology of Health & Disease,2
+HMB432H1,480,Topics in Histology & Histopathology,2
+HMB433H1,481,Topics in Global Health,2
+HMB470H1,482,Exercise and Sports Medicine,2
+HMB472H1,483,Exercise Physiology,2
+HMB473H1,484,Exercise and Mental Health,2
+HMB474H1,485,Dental Sciences,2
+IMM350H1,486,The Immune System in Action,2
+IMM351H1,487,The Immune System in Action (Advanced),2
+IMM429H1,488,Developmental Immunology,2
+IMM430H1,489,Clinical Immunology,2
+IMM431H1,490,Immunotherapy,2
+JFL484H1,491,Computational Tools for Language Corpora,2
+JPM300H1,492,Research Readiness and Advancing Biomedical Discoveries,2
+JSC270H1,493,Data Science I,2
+LMP301H1,494,Introduction to the Biochemistry of Human Disease,2
+LMP310H1,495,Fundamentals of Pathobiology,2
+LMP415H1,496,Forensic Pathobiology,2
+LMP430H1,497,Metabolic Disorders,2
+LMP450H1,498,Organogenesis in Health and Disease,2
+LMP460H1,499,Pathobiology of the Cardiovascular System,2
+MAT136H1,500,Calculus II,2
+MAT159H1,501,Analysis 1B,2
+MAT332H1,502,Introduction to Graph Theory,2
+MAT344H1,503,Introduction to Combinatorics,2
+MAT347Y1,504,"Groups, Rings and Fields",2
+MAT417H1,505,Analytic Number Theory,2
+MAT425H1,506,Differential Topology,2
+MAT449H1,507,Algebraic Curves,2
+MGY250H1,508,Introduction to Medical Genetics,2
+MGY277H1,509,Introduction to Medical Microbiology,2
+MGY425H1,510,Signal Transduction and Cell Cycle Regulation,2
+MGY470H1,511,Human and Molecular Genetics,2
+NFS311H1,512,Advanced Clinical Nutrition,2
+NFS481H1,513,Advanced Food Science,2
+NFS488H1,514,Nutritional Toxicology,2
+NMC459H1,515,Advanced Data Science Applications in Archaeology,2
+PCL302H1,516,Pharmacodynamic Principles,2
+PCL367H1,517,Drug Development Pipeline I,2
+PCL381H1,518,Molecular Toxicology Foundations,2
+PCL386H1,519,Pharmacology of Cancer Signaling,2
+PCL402H1,520,Pharmacology and Toxicology in Drug Development,2
+PCL497H1,521,Advanced Research in Pharmacology or Biomedical Toxicology,2
+PHC420H1,522,Application of Medicinal Chemistry to Pharmacology,2
+PHC432H1,523,Nanomedicines in Oncology,2
+PHY132H1,524,Introduction to Physics II,2
+PHY152H1,525,Foundations of Physics II,2
+PHY450H1,526,Relativistic Electrodynamics,2
+PHY452H1,527,Statistical Mechanics,2
+PSL404H1,528,Regenerative Medicine,2
+PSL452H1,529,Membrane Physiology,2
+PSL462H1,530,Molecular Aspects of Cardiovascular Function,2
+PSL470H1,531,Cardiovascular Physiology,2
+PSL472H1,532,Sleep Physiology and Chronobiology,2
+PSY201H1,533,Statistics I,2
+PSY203H1,534,Psychological Research,2
+PSY210H1,535,Introduction to Developmental Psychology,2
+PSY240H1,536,Introduction to Psychopathology and Clinical Science,2
+PSY260H1,537,Introduction to Learning and Plasticity,2
+PSY270H1,538,Introduction to Cognitive Psychology,2
+PSY280H1,539,Introduction to Sensation and Perception,2
+PSY290H1,540,Behavioural Neuroscience,2
+STA288H1,541,Statistics and Scientific Inquiry in the Life Sciences,2
+ACT372H1,542,Ratemaking Methods For Property & Casualty Insurance,1
+ACT470H1,543,Advanced Pension Mathematics,1
+ANA301H1,544,Human Embryology,1
+ANA411H1,545,Anatomy in Application: Exercise & Biomechanics,1
+ANT415Y1,546,Laboratory in Faunal Archaeo-Osteology,1
+AST222H1,547,Galaxies and Cosmology,1
+BCH311H1,548,Biochemistry II: Nucleic Acids and Biological Information Flow,1
+BCH370H1,549,Laboratory Course in Biochemical Techniques,1
+BCH377H1,550,Biochemistry Laboratory I,1
+BCH378H1,551,Biochemistry Laboratory II,1
+BIO220H1,552,From Genomes to Ecosystems in a Changing World,1
+BIO251H1,553,"Form, Function and Development in Plants",1
+BIO270H1,554,Animal Physiology I,1
+BIO271H1,555,Animal Physiology II,1
+CHM136H1,556,Introductory Organic Chemistry I,1
+CHM237H1,557,Introductory Inorganic Chemistry II,1
+CHM423H1,558,Applications of Quantum Mechanics,1
+CHM432H1,559,Organometallic Chemistry and Catalysis,1
+CSB348H1,560,Laboratory in Comparative Animal Physiology,1
+CSB426H1,561,Physiology of Stress and Reproduction,1
+CSB431H1,562,Evolution and Development: Gastrulation,1
+CSB432H1,563,Advanced Topics in Cellular Neurophysiology,1
+CSC111H1,564,Foundations of Computer Science II,1
+CSC148H1,565,Introduction to Computer Science,1
+CSC209H1,566,Software Tools and Systems Programming,1
+CSC265H1,567,Enriched Data Structures and Analysis,1
+CSC301H1,568,Introduction to Software Engineering,1
+CSC302H1,569,Engineering Large Software Systems,1
+CSC308H1,570,Technology Leadership,1
+CSC309H1,571,Programming on the Web,1
+CSC316H1,572,Data Visualization: Foundations and Advanced Programming,1
+CSC436H1,573,Numerical Algorithms,1
+CSC469H1,574,Operating Systems Design and Implementation,1
+CSC486H1,575,Knowledge Representation and Reasoning,1
+ECO462H1,576,Financial Econometrics,1
+EEB225H1,577,Biostatistics for Biological Sciences,1
+EEB240H1,578,Environmental Biology: From Organisms to Ecosystems,1
+EEB255H1,579,Essentials of Biodiversity Science and Conservation Biology,1
+EEB263H1,580,Comparative Vertebrate Anatomy,1
+EEB266H1,581,Animal Diversity: Invertebrates,1
+EEB267H1,582,Animal Diversity: Vertebrates,1
+EEB268H1,583,Plant and Microbial Diversity,1
+EEB318H1,584,Principles of Evolution,1
+EEB320H1,585,Dynamics of Ecosystem Processes,1
+EEB324H1,586,Evolutionary Ecology,1
+EEB328H1,587,Physiological Ecology,1
+EEB340H1,588,Comparative Plant Morphology,1
+EEB362H1,589,Macroevolution,1
+EEB380H1,590,Diversity of Insects,1
+EEB382H1,591,Diversity of Fishes,1
+EEB384H1,592,Diversity of Amphibians and Reptiles,1
+EEB386H1,593,Diversity of Birds,1
+EEB388H1,594,Diversity of Mammals,1
+EEB401H1,595,Marine Field Ecology,1
+EEB403H1,596,Tropical Field Biology,1
+EEB428H1,597,Global Change Ecology,1
+EEB434H1,598,Marine Ecology,1
+ENV441H1,599,Planetary Health: Environmental Change and Human Health,1
+ESS331H1,600,Sedimentation and Stratigraphy,1
+ESS423H1,601,Mineral Deposits,1
+ESS431H1,602,Basin Analysis,1
+ESS461H1,603,Palaeoenvironmental Studies,1
+HMB462H1,604,Topics in Epidemiology,1
+HMB471H1,605,Performance Enhancement,1
+IMM340H1,606,Fundamental Immunology,1
+IMM341H1,607,Fundamental Immunology (Advanced),1
+IMM385Y1,608,Special Research Project in Immunology,1
+LMP320H1,609,Pathobiology of Stem Cells,1
+LMP420H1,610,Cancer Pathogenesis,1
+MAT247H1,611,Algebra II,1
+MAT401H1,612,Polynomial Equations and Fields,1
+MAT409H1,613,Set Theory,1
+MAT415H1,614,Algebraic Number Theory,1
+MAT445H1,615,Representation Theory,1
+MAT448H1,616,Introduction to Commutative Algebra and Algebraic Geometry,1
+MAT454H1,617,Complex Analysis II,1
+MAT457H1,618,Advanced Real Analysis I,1
+MAT458H1,619,Advanced Real Analysis II,1
+MAT464H1,620,Riemannian Geometry,1
+NFS301H1,621,Nutrition Literacy: Sorting Science from Snake Oil,1
+NFS302H1,622,"Nutrition, Athletics, Performance and Behaviour",1
+NFS310H1,623,Introduction to Clinical Nutrition,1
+NFS382H1,624,Vitamin and Mineral Metabolism Throughout the Life Cycle,1
+NFS490H1,625,International and Community Nutrition,1
+PCL201H1,626,Introduction to Pharmacology and Pharmacokinetic Principles,1
+PCL298H1,627,Research Experience in Pharmacology & Toxicology II,1
+PCL376H1,628,Experimental Design and Data Analysis for Pharmacology and Toxicology,1
+PCL483H1,629,Interdisciplinary and Applied Toxicology,1
+PCL484H1,630,Seminars in Pharmacokinetics and Toxicokinetics,1
+PHC401H1,631,Drug Transport across Biological Membranes,1
+PHS373H1,632,Epidemiology,1
+PHY198H1,633,Physics at the Cutting Edge,1
+PHY357H1,634,Nuclear and Particle Physics,1
+PHY358H1,635,Quantum Materials: from Atoms to Crystals,1
+PHY426H1,636,Advanced Practical Physics I,1
+PHY428H1,637,Advanced Practical Physics II,1
+PHY429H1,638,Advanced Practical Physics III,1
+PHY456H1,639,Quantum Mechanics II,1
+PHY460H1,640,Nonlinear Physics,1
+PHY483H1,641,Relativity Theory I,1
+PHY484H1,642,Relativity Theory II,1
+PHY489H1,643,Introduction to High Energy Physics,1
+PHY491H1,644,Current Interpretations of Quantum Mechanics,1
+POL232H1,645,Introduction to Quantitative Reasoning II,1
+PSL441H1,646,"Systems Neuroscience I: Neuroanatomy, Neurophysiology and Higher Cognition",1
+RSM371H1,647,Data and Information Management for Business Analytics,1
+SOC252H1,648,Intermediate Quantitative Methods in Sociology,1
+STA261H1,649,Probability and Statistics II,1
+STA303H1,650,Methods of Data Analysis II,1
+STA305H1,651,Design and Analysis of Experiments,1
+STA365H1,652,Applied Bayesian Statistics,1
+STA422H1,653,Theory of Statistical Inference,1
+STA437H1,654,Methods for Multivariate Data,1
+STA453H1,655,Mathematical Statistics II,1
+STA480H1,656,Fundamentals of Statistical Genetics,1
+ANA200H1,657,Human Visceral Anatomy,0
+AST320H1,658,Introduction to Astrophysics,0
+AST325H1,659,Introduction to Practical Astronomy,0
+AST326Y1,660,Practical Astronomy,0
+BCB330Y1,661,Special Project in Bioinformatics and Computational Biology,0
+BIO120H1,662,Adaptation and Biodiversity,0
+BIO130H1,663,Molecular and Cell Biology,0
+BIO255H1,664,From Genes to Organisms with Advanced Laboratory,0
+CHM135H1,665,Chemistry: Physical Principles,0
+CHM151Y1,666,Chemistry: The Molecular Science,0
+CHM338H1,667,Intermediate Inorganic Chemistry,0
+COG250Y1,668,Introduction to Cognitive Science,0
+CSB280H1,669,Data Science for Cell and Systems Biology,0
+CSB397Y0,670,Research Abroad in Cell & Systems Biology,0
+CSC108H1,671,Introduction to Computer Programming,0
+CSC110Y1,672,Foundations of Computer Science I,0
+CSC165H1,673,Mathematical Expression and Reasoning for Computer Science,0
+CSC240H1,674,Enriched Introduction to the Theory of Computation,0
+CSC258H1,675,Computer Organization,0
+CSC318H1,676,The Design of Interactive Computational Media,0
+EEB125H1,677,Introductory Computation and Data Science for the Life Sciences,0
+EEB319H1,678,Population Ecology,0
+EEB321H1,679,Community Ecology,0
+EEB405H1,680,Temperate Field Biology,0
+EEB406H1,681,Inter-University Field Course,0
+ENG286H1,682,Literature and Data,0
+ENV341H1,683,Environment and Health,0
+ESS241H1,684,Geologic Structures and Maps,0
+ESS245H1,685,Computational Geology,0
+ESS261H1,686,Earth System Evolution,0
+ESS262H1,687,Earth System Processes,0
+ESS362H1,688,Oceanography,0
+GGR203H1,689,Introduction to Climatology,0
+GGR270H1,690,Introductory Analytical Methods,0
+IMM250H1,691,The Immune System and Infectious Disease,0
+IRW220H1,692,Statistics for Work and Organizations,0
+JEG100H1,693,Introduction to Physical Geography and Earth Science,0
+LMP200H1,694,Pathobiology of the Cell,0
+MAT130H1,695,Calculus I for Life Sciences,0
+MAT133Y1,696,Calculus and Linear Algebra for Commerce,0
+MAT135H1,697,Calculus I,0
+MAT138H1,698,Introduction to Proofs,0
+MAT148H1,699,Calculus I with Proofs,0
+MAT158H1,700,Analysis 1A,0
+MAT194H1,701,Mathematical Personalities,0
+MAT195H1,702,Mathematics as an Interdisciplinary Pursuit,0
+MAT221H1,703,Applied Linear Algebra,0
+MAT223H1,704,Linear Algebra I,0
+MAT240H1,705,Algebra I,0
+MAT363H1,706,Geometry of Curves and Surfaces,0
+NFS284H1,707,Basic Human Nutrition,0
+NMC268H1,708,Data Science Applications in Archaeology,0
+PCL297H1,709,Research Experience in Pharmacology & Toxicology I,0
+PHY131H1,710,Introduction to Physics I,0
+PHY151H1,711,Foundations of Physics I,0
+POL222H1,712,Introduction to Quantitative Reasoning I,0
+PSL201Y1,713,Basic Human Physiology,0
+PSL300H1,714,Human Physiology I,0
+PSL301H1,715,Human Physiology II,0
+PSY100H1,716,Introductory Psychology,0
+SOC202H1,717,Introduction to Quantitative Methods in Sociology,0
+STA220H1,718,The Practice of Statistics I,0

@@ -1,0 +1,18 @@
+code,block,block_size,stratum,block_order,title,subject_code,url,in_lcc,area,campus,level
+ACT240H1,0,1,5,973,Mathematics of Investment & Credit,ACT,https://artsci.calendar.utoronto.ca/course/act240h1,True,ACT,A&S catalogue,200
+ACT245H1,1,1,6,974,Financial Principles for Actuarial Science I,ACT,https://artsci.calendar.utoronto.ca/course/act245h1,True,ACT,A&S catalogue,200
+ACT247H1,2,1,6,975,Introductory Life Contingencies,ACT,https://artsci.calendar.utoronto.ca/course/act247h1,True,ACT,A&S catalogue,200
+ACT349H1,4,1,7,977,Corporate Finance for Actuarial Science,ACT,https://artsci.calendar.utoronto.ca/course/act349h1,True,ACT,A&S catalogue,300
+ACT348H1,3,1,8,976,Life Contingencies II,ACT,https://artsci.calendar.utoronto.ca/course/act348h1,True,ACT,A&S catalogue,300
+ACT350H1,5,1,8,1747,Applied Probability for Actuarial Science,ACT,https://artsci.calendar.utoronto.ca/course/act350h1,True,ACT,A&S catalogue,300
+ACT351H1,6,1,8,978,Loss Models: From Data to Decisions,ACT,https://artsci.calendar.utoronto.ca/course/act351h1,True,ACT,A&S catalogue,300
+ACT371H1,9,1,8,1748,Reserving Methods For Property & Casualty Insurance,ACT,https://artsci.calendar.utoronto.ca/course/act371h1,True,ACT,A&S catalogue,300
+ACT352H1,7,1,9,979,Statistical Methods for Actuarial Loss Models,ACT,https://artsci.calendar.utoronto.ca/course/act352h1,True,ACT,A&S catalogue,300
+ACT370H1,8,1,9,980,Financial Principles for Actuarial Science II,ACT,https://artsci.calendar.utoronto.ca/course/act370h1,True,ACT,A&S catalogue,300
+ACT372H1,10,1,9,1749,Ratemaking Methods For Property & Casualty Insurance,ACT,https://artsci.calendar.utoronto.ca/course/act372h1,True,ACT,A&S catalogue,300
+ACT455H1,11,1,9,981,Advanced Life Contingencies - Modeling and Applications,ACT,https://artsci.calendar.utoronto.ca/course/act455h1,True,ACT,A&S catalogue,400
+ACT460H1,12,1,9,1992,Stochastic Methods for Finance,ACT,https://artsci.calendar.utoronto.ca/course/act460h1,True,ACT,A&S catalogue,400
+ACT466H1,13,1,9,982,Advanced Statistical Modeling in Property & Casualty Insurance,ACT,https://artsci.calendar.utoronto.ca/course/act466h1,True,ACT,A&S catalogue,400
+ACT470H1,14,1,9,983,Advanced Pension Mathematics,ACT,https://artsci.calendar.utoronto.ca/course/act470h1,True,ACT,A&S catalogue,400
+ACT473H1,15,1,9,984,Issues In Actuarial Practice,ACT,https://artsci.calendar.utoronto.ca/course/act473h1,True,ACT,A&S catalogue,400
+ACT475H1,16,1,9,985,Insurance Products and Regulation with AXIS,ACT,https://artsci.calendar.utoronto.ca/course/act475h1,True,ACT,A&S catalogue,400

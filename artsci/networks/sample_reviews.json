@@ -1,0 +1,3222 @@
+[
+  {
+    "code": "EST200H1",
+    "stratum": "nested_and_or",
+    "verdict": "agree",
+    "reason": "EST100H1 and EST101H1 form one joint route. Instructor permission is a separate route.",
+    "source": "https://artsci.calendar.utoronto.ca/search-courses?page=59",
+    "html_sha256": "c908e3a9b97c70958e4e09e3cd03c5715e4dc759c64513756b40ceb58040eef8",
+    "original": "( EST100H1 , EST101H1 ) / Permission of instructor",
+    "text_sha256": "87f4293d9f137ba045b5fffc54859ab3c34e80e8a5123388a46114ecc06ad4de",
+    "inherited": true,
+    "inherited_expression": {
+      "type": "any",
+      "span": [
+        0,
+        50
+      ],
+      "children": [
+        {
+          "type": "all",
+          "span": [
+            2,
+            21
+          ],
+          "children": [
+            {
+              "type": "course",
+              "span": [
+                2,
+                10
+              ],
+              "code": "EST100H1",
+              "code_span": [
+                2,
+                10
+              ]
+            },
+            {
+              "type": "course",
+              "span": [
+                13,
+                21
+              ],
+              "code": "EST101H1",
+              "code_span": [
+                13,
+                21
+              ]
+            }
+          ]
+        },
+        {
+          "type": "condition",
+          "span": [
+            26,
+            50
+          ],
+          "kind": "permission"
+        }
+      ]
+    },
+    "inherited_rules": [],
+    "manually_approved": null
+  },
+  {
+    "code": "MAT475H1",
+    "stratum": "nested_and_or",
+    "verdict": "agree",
+    "reason": "Choose one linear algebra route and one calculus route, plus the upper-level credit. MAT235H1 and MAT236H1 are paired.",
+    "source": "https://artsci.calendar.utoronto.ca/search-courses?page=106",
+    "html_sha256": "5072f2801c73391677616b213c94cec2833f176f1c364fd6c078c86c95d3ae9c",
+    "original": "MAT224H1 / MAT247H1 , ( MAT235H1 , MAT236H1 )/ MAT235Y1 / MAT237Y1 / MAT257Y1 , and at least 1.0 credit at the 300+ level in APM/MAT",
+    "text_sha256": "f87b6ed7450b14bc66661e497fbfa7863a6ce87c6398e30a54fc016efcccf8e4",
+    "inherited": true,
+    "inherited_expression": {
+      "type": "all",
+      "span": [
+        0,
+        132
+      ],
+      "children": [
+        {
+          "type": "any",
+          "span": [
+            0,
+            19
+          ],
+          "children": [
+            {
+              "type": "course",
+              "span": [
+                0,
+                8
+              ],
+              "code": "MAT224H1",
+              "code_span": [
+                0,
+                8
+              ]
+            },
+            {
+              "type": "course",
+              "span": [
+                11,
+                19
+              ],
+              "code": "MAT247H1",
+              "code_span": [
+                11,
+                19
+              ]
+            }
+          ]
+        },
+        {
+          "type": "any",
+          "span": [
+            22,
+            77
+          ],
+          "children": [
+            {
+              "type": "all",
+              "span": [
+                24,
+                43
+              ],
+              "children": [
+                {
+                  "type": "course",
+                  "span": [
+                    24,
+                    32
+                  ],
+                  "code": "MAT235H1",
+                  "code_span": [
+                    24,
+                    32
+                  ]
+                },
+                {
+                  "type": "course",
+                  "span": [
+                    35,
+                    43
+                  ],
+                  "code": "MAT236H1",
+                  "code_span": [
+                    35,
+                    43
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "course",
+              "span": [
+                47,
+                55
+              ],
+              "code": "MAT235Y1",
+              "code_span": [
+                47,
+                55
+              ]
+            },
+            {
+              "type": "course",
+              "span": [
+                58,
+                66
+              ],
+              "code": "MAT237Y1",
+              "code_span": [
+                58,
+                66
+              ]
+            },
+            {
+              "type": "course",
+              "span": [
+                69,
+                77
+              ],
+              "code": "MAT257Y1",
+              "code_span": [
+                69,
+                77
+              ]
+            }
+          ]
+        },
+        {
+          "type": "condition",
+          "span": [
+            84,
+            132
+          ],
+          "kind": "credits",
+          "credits": "1.0"
+        }
+      ]
+    },
+    "inherited_rules": [],
+    "manually_approved": null
+  },
+  {
+    "code": "PCL477H1",
+    "stratum": "nested_and_or",
+    "verdict": "agree",
+    "reason": "A chemistry route from the list and 9.0 credits are required. The paired UTM and paired UTSC courses remain conjunctions.",
+    "source": "https://artsci.calendar.utoronto.ca/search-courses?page=122",
+    "html_sha256": "5e2e08dd8bf895b7f9802c36b2b6e554a47b97e5b38a2863816931453bb95206",
+    "original": "CHM247H1 / CHM249H1 / BCH210H1 / BCH242Y1 / ( CHM361H5 , CHM362H5 )/ ( BIOC12H3 , BIOC13H3 )/ CHMB62H3 , and completion of 9.0 credits",
+    "text_sha256": "c5e29018d4603e8ab1a2d87a5ed01c9dec8aa1f0786041d74fbd23013c7b41b5",
+    "inherited": true,
+    "inherited_expression": {
+      "type": "all",
+      "span": [
+        0,
+        134
+      ],
+      "children": [
+        {
+          "type": "any",
+          "span": [
+            0,
+            102
+          ],
+          "children": [
+            {
+              "type": "course",
+              "span": [
+                0,
+                8
+              ],
+              "code": "CHM247H1",
+              "code_span": [
+                0,
+                8
+              ]
+            },
+            {
+              "type": "course",
+              "span": [
+                11,
+                19
+              ],
+              "code": "CHM249H1",
+              "code_span": [
+                11,
+                19
+              ]
+            },
+            {
+              "type": "course",
+              "span": [
+                22,
+                30
+              ],
+              "code": "BCH210H1",
+              "code_span": [
+                22,
+                30
+              ]
+            },
+            {
+              "type": "course",
+              "span": [
+                33,
+                41
+              ],
+              "code": "BCH242Y1",
+              "code_span": [
+                33,
+                41
+              ]
+            },
+            {
+              "type": "all",
+              "span": [
+                46,
+                65
+              ],
+              "children": [
+                {
+                  "type": "course",
+                  "span": [
+                    46,
+                    54
+                  ],
+                  "code": "CHM361H5",
+                  "code_span": [
+                    46,
+                    54
+                  ]
+                },
+                {
+                  "type": "course",
+                  "span": [
+                    57,
+                    65
+                  ],
+                  "code": "CHM362H5",
+                  "code_span": [
+                    57,
+                    65
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "all",
+              "span": [
+                71,
+                90
+              ],
+              "children": [
+                {
+                  "type": "course",
+                  "span": [
+                    71,
+                    79
+                  ],
+                  "code": "BIOC12H3",
+                  "code_span": [
+                    71,
+                    79
+                  ]
+                },
+                {
+                  "type": "course",
+                  "span": [
+                    82,
+                    90
+                  ],
+                  "code": "BIOC13H3",
+                  "code_span": [
+                    82,
+                    90
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "course",
+              "span": [
+                94,
+                102
+              ],
+              "code": "CHMB62H3",
+              "code_span": [
+                94,
+                102
+              ]
+            }
+          ]
+        },
+        {
+          "type": "condition",
+          "span": [
+            109,
+            134
+          ],
+          "kind": "credits",
+          "credits": "9.0"
+        }
+      ]
+    },
+    "inherited_rules": [],
+    "manually_approved": null
+  },
+  {
+    "code": "BCH311H1",
+    "stratum": "nested_and_or",
+    "verdict": "corrected",
+    "reason": "The bracketed UTSC label applies to the two-course alternative. BIOC13H3 is a real alternative member; the original AST left it unresolved.",
+    "source": "https://artsci.calendar.utoronto.ca/search-courses?page=9",
+    "html_sha256": "e78aaf81972f4c169433b4d7f45ef79cbf6b9a78a059225a8466d1ccbe3269a6",
+    "original": "BCH210H1 /( BIOC12H3 and BIOC13H3 [UTSC])",
+    "text_sha256": "178a483522a23522025b586ecd8e9d56039b383650703f819f91627282f7bd5d",
+    "inherited": true,
+    "inherited_expression": {
+      "type": "any",
+      "span": [
+        0,
+        41
+      ],
+      "children": [
+        {
+          "type": "course",
+          "span": [
+            0,
+            8
+          ],
+          "code": "BCH210H1",
+          "code_span": [
+            0,
+            8
+          ]
+        },
+        {
+          "type": "all",
+          "span": [
+            12,
+            40
+          ],
+          "children": [
+            {
+              "type": "course",
+              "span": [
+                12,
+                20
+              ],
+              "code": "BIOC12H3",
+              "code_span": [
+                12,
+                20
+              ]
+            },
+            {
+              "type": "unresolved",
+              "span": [
+                25,
+                40
+              ],
+              "reason": "unsupported_prose"
+            }
+          ]
+        }
+      ]
+    },
+    "inherited_rules": [],
+    "manually_approved": {
+      "alternative": "BCH210H1 BIOC12H3 BIOC13H3"
+    }
+  },
+  {
+    "code": "MAT347Y1",
+    "stratum": "grade",
+    "verdict": "partial",
+    "reason": "MAT257Y1 is a route. The 85% qualifier precedes the paired alternatives MAT247H1/MAT247H5. The AST assigned it only to the first; membership is clear, exact scope must not be silently narrowed.",
+    "source": "https://artsci.calendar.utoronto.ca/search-courses?page=105",
+    "html_sha256": "8c23c63117b57bf4cf4a799a5a830dc7567e59fd974b8be922ac9c74e98308a0",
+    "original": "MAT257Y1 /(85% in MAT247H1 / MAT247H5 )",
+    "text_sha256": "a4619914a02dcb1ce50ff8b0852835b737c31958c41e24dbb47c43b68c26f7be",
+    "inherited": true,
+    "inherited_expression": {
+      "type": "any",
+      "span": [
+        0,
+        39
+      ],
+      "children": [
+        {
+          "type": "course",
+          "span": [
+            0,
+            8
+          ],
+          "code": "MAT257Y1",
+          "code_span": [
+            0,
+            8
+          ]
+        },
+        {
+          "type": "course",
+          "span": [
+            11,
+            26
+          ],
+          "code": "MAT247H1",
+          "code_span": [
+            18,
+            26
+          ],
+          "minimum_grade": {
+            "value": "85",
+            "scale": "percent",
+            "comparison": "at_least",
+            "span": [
+              11,
+              14
+            ]
+          }
+        },
+        {
+          "type": "course",
+          "span": [
+            29,
+            37
+          ],
+          "code": "MAT247H5",
+          "code_span": [
+            29,
+            37
+          ]
+        }
+      ]
+    },
+    "inherited_rules": [],
+    "manually_approved": {
+      "alternative": "MAT257Y1 MAT247H1 MAT247H5"
+    }
+  },
+  {
+    "code": "CHM237H1",
+    "stratum": "grade",
+    "verdict": "corrected",
+    "reason": "CHM236H1 is required with minimum 63%. The old AST left the clause unparsed.",
+    "source": "https://artsci.calendar.utoronto.ca/search-courses?page=17",
+    "html_sha256": "82909920061654a50394580d2d54e7f05f7f5d0e0d768655da537c828afa79d6",
+    "original": "CHM236H1 with a minimum grade of 63%",
+    "text_sha256": "6776ff38966074af13d3118fe7dbd1599396f69c10d4067fafb957297746b8d4",
+    "inherited": true,
+    "inherited_expression": {
+      "type": "unresolved",
+      "span": [
+        0,
+        36
+      ],
+      "reason": "unsupported_prose"
+    },
+    "inherited_rules": [],
+    "manually_approved": null
+  },
+  {
+    "code": "CSC111H1",
+    "stratum": "grade",
+    "verdict": "agree",
+    "reason": "CSC110Y1 is required, minimum 70%.",
+    "source": "https://artsci.calendar.utoronto.ca/search-courses?page=32",
+    "html_sha256": "19b00e180ea056a2379aab38a18bdb667930fb356b3dbba6170aabd2e7aaaffa",
+    "original": "CSC110Y1 (70% or higher)",
+    "text_sha256": "c4832b2e51ac4a7c8b15766163492ad2b73a0e9a7a1fc706023202942fb890a2",
+    "inherited": true,
+    "inherited_expression": {
+      "type": "course",
+      "span": [
+        0,
+        24
+      ],
+      "code": "CSC110Y1",
+      "code_span": [
+        0,
+        8
+      ],
+      "minimum_grade": {
+        "value": "70",
+        "scale": "percent",
+        "comparison": "at_least",
+        "span": [
+          10,
+          13
+        ]
+      }
+    },
+    "inherited_rules": [],
+    "manually_approved": null
+  },
+  {
+    "code": "STA357H1",
+    "stratum": "grade",
+    "verdict": "corrected",
+    "reason": "A statistics and a mathematics route are required. The MAT235H1+MAT236H1 route uses the average of the two marks, 80%, rather than a separate threshold for each. The old AST left this route unresolved.",
+    "source": "https://artsci.calendar.utoronto.ca/search-courses?page=168",
+    "html_sha256": "120f455f8ac71a32fec53c0d2e274d331277928aa4c5f90896994c633dff3867",
+    "original": "STA257H1 / STA237H1 (80%), MAT257Y1 / MAT237Y1 / MAT235Y1 (80%)/ [( MAT235H1 , MAT236H1 ) (average of both must be 80%)]",
+    "text_sha256": "e9836b2bcfcdcd59069bd18c219596f6929f251cc6fc0f5e582d5446b9b794eb",
+    "inherited": true,
+    "inherited_expression": {
+      "type": "all",
+      "span": [
+        0,
+        120
+      ],
+      "children": [
+        {
+          "type": "any",
+          "span": [
+            0,
+            25
+          ],
+          "children": [
+            {
+              "type": "course",
+              "span": [
+                0,
+                8
+              ],
+              "code": "STA257H1",
+              "code_span": [
+                0,
+                8
+              ]
+            },
+            {
+              "type": "course",
+              "span": [
+                11,
+                25
+              ],
+              "code": "STA237H1",
+              "code_span": [
+                11,
+                19
+              ],
+              "minimum_grade": {
+                "value": "80",
+                "scale": "percent",
+                "comparison": "at_least",
+                "span": [
+                  21,
+                  24
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "type": "any",
+          "span": [
+            27,
+            120
+          ],
+          "children": [
+            {
+              "type": "course",
+              "span": [
+                27,
+                35
+              ],
+              "code": "MAT257Y1",
+              "code_span": [
+                27,
+                35
+              ]
+            },
+            {
+              "type": "course",
+              "span": [
+                38,
+                46
+              ],
+              "code": "MAT237Y1",
+              "code_span": [
+                38,
+                46
+              ]
+            },
+            {
+              "type": "course",
+              "span": [
+                49,
+                63
+              ],
+              "code": "MAT235Y1",
+              "code_span": [
+                49,
+                57
+              ],
+              "minimum_grade": {
+                "value": "80",
+                "scale": "percent",
+                "comparison": "at_least",
+                "span": [
+                  59,
+                  62
+                ]
+              }
+            },
+            {
+              "type": "unresolved",
+              "span": [
+                66,
+                119
+              ],
+              "reason": "unsupported_prose"
+            }
+          ]
+        }
+      ]
+    },
+    "inherited_rules": [],
+    "manually_approved": {
+      "alternative": "STA257H1 STA237H1 MAT257Y1 MAT237Y1 MAT235Y1 MAT235H1 MAT236H1"
+    }
+  },
+  {
+    "code": "CRI322H1",
+    "stratum": "credit_pool",
+    "verdict": "corrected",
+    "reason": "The required 1.0 credit can be met by any two of three half courses. The old inner ALL does not mean all three.",
+    "source": "https://artsci.calendar.utoronto.ca/search-courses?page=28",
+    "html_sha256": "9e322ed3c66a66d91e18d0a85f1fc66af488747408fe75c95de814166d0b01b0",
+    "original": "1.0 credit from: CRI205H1 , CRI210H1 , SOC212H1",
+    "text_sha256": "44092a93fdf382b3d8e44c422d13a6335578c6257df7e29448729566ebd430a0",
+    "inherited": true,
+    "inherited_expression": {
+      "type": "credit_from",
+      "span": [
+        0,
+        47
+      ],
+      "credits": "1.0",
+      "pool": {
+        "type": "all",
+        "span": [
+          17,
+          47
+        ],
+        "children": [
+          {
+            "type": "course",
+            "span": [
+              17,
+              25
+            ],
+            "code": "CRI205H1",
+            "code_span": [
+              17,
+              25
+            ]
+          },
+          {
+            "type": "course",
+            "span": [
+              28,
+              36
+            ],
+            "code": "CRI210H1",
+            "code_span": [
+              28,
+              36
+            ]
+          },
+          {
+            "type": "course",
+            "span": [
+              39,
+              47
+            ],
+            "code": "SOC212H1",
+            "code_span": [
+              39,
+              47
+            ]
+          }
+        ]
+      }
+    },
+    "inherited_rules": [],
+    "manually_approved": null
+  },
+  {
+    "code": "NMC473H1",
+    "stratum": "credit_pool",
+    "verdict": "corrected",
+    "reason": "Choose enough of the listed courses for 1.0 credit. Either full course alone works, so NMC278H1 contributes only as part of a broader study plan and can never be indispensable.",
+    "source": "https://artsci.calendar.utoronto.ca/search-courses?page=119",
+    "html_sha256": "32d6e89238f1b18aa900a34580d575b57d8fa61117c5d1b43868efda66ffd0b6",
+    "original": "1.0 credit from NMC278H1 , NMC377Y1 , NMC378H1",
+    "text_sha256": "15455bbfbfe8ca6b29427f6e1011c0a4f223791aea95f972ca1f3c73d87b51c6",
+    "inherited": true,
+    "inherited_expression": {
+      "type": "credit_from",
+      "span": [
+        0,
+        46
+      ],
+      "credits": "1.0",
+      "pool": {
+        "type": "all",
+        "span": [
+          16,
+          46
+        ],
+        "children": [
+          {
+            "type": "course",
+            "span": [
+              16,
+              24
+            ],
+            "code": "NMC278H1",
+            "code_span": [
+              16,
+              24
+            ]
+          },
+          {
+            "type": "course",
+            "span": [
+              27,
+              35
+            ],
+            "code": "NMC377Y1",
+            "code_span": [
+              27,
+              35
+            ]
+          },
+          {
+            "type": "course",
+            "span": [
+              38,
+              46
+            ],
+            "code": "NMC378H1",
+            "code_span": [
+              38,
+              46
+            ]
+          }
+        ]
+      }
+    },
+    "inherited_rules": [],
+    "manually_approved": null
+  },
+  {
+    "code": "HPS444H1",
+    "stratum": "credit_pool",
+    "verdict": "corrected",
+    "reason": "The list requires 1.0 credit including at least 0.5 at 300+ level. HIS313H1 is in the pool. Contacting the unit is not an automatic waiver.",
+    "source": "https://artsci.calendar.utoronto.ca/search-courses?page=88",
+    "html_sha256": "cff881cca1bccbdfc1c2ebe7b919f3045458f278e6c78b99e48babb7cd144090",
+    "original": "1.0 credit from the following: HPS205H1 , HPS240H1 , HPS245H1 , HPS260H1 , HPS301H1 , HPS304H1 , HPS316H1 , HPS318H1 , HPS319H1 , HPS331H1 , HPS351H1 , HPS354H1 , HPS402H1 , HPS412H1 , HPS430H1 , HPS431H1 , HPS442H1 , HIS218H1 , HIS313H1 . At least one 0.5 credit must be at the 300+ level. Students who do not meet the prerequisites are encouraged to contact the academic unit.",
+    "text_sha256": "c57ef3c59901aa54be18d9045da3c0927852aee92b5ef5c29e770ce489e06085",
+    "inherited": true,
+    "inherited_expression": {
+      "type": "credit_from",
+      "span": [
+        0,
+        289
+      ],
+      "credits": "1.0",
+      "pool": {
+        "type": "all",
+        "span": [
+          31,
+          289
+        ],
+        "children": [
+          {
+            "type": "course",
+            "span": [
+              31,
+              39
+            ],
+            "code": "HPS205H1",
+            "code_span": [
+              31,
+              39
+            ]
+          },
+          {
+            "type": "course",
+            "span": [
+              42,
+              50
+            ],
+            "code": "HPS240H1",
+            "code_span": [
+              42,
+              50
+            ]
+          },
+          {
+            "type": "course",
+            "span": [
+              53,
+              61
+            ],
+            "code": "HPS245H1",
+            "code_span": [
+              53,
+              61
+            ]
+          },
+          {
+            "type": "course",
+            "span": [
+              64,
+              72
+            ],
+            "code": "HPS260H1",
+            "code_span": [
+              64,
+              72
+            ]
+          },
+          {
+            "type": "course",
+            "span": [
+              75,
+              83
+            ],
+            "code": "HPS301H1",
+            "code_span": [
+              75,
+              83
+            ]
+          },
+          {
+            "type": "course",
+            "span": [
+              86,
+              94
+            ],
+            "code": "HPS304H1",
+            "code_span": [
+              86,
+              94
+            ]
+          },
+          {
+            "type": "course",
+            "span": [
+              97,
+              105
+            ],
+            "code": "HPS316H1",
+            "code_span": [
+              97,
+              105
+            ]
+          },
+          {
+            "type": "course",
+            "span": [
+              108,
+              116
+            ],
+            "code": "HPS318H1",
+            "code_span": [
+              108,
+              116
+            ]
+          },
+          {
+            "type": "course",
+            "span": [
+              119,
+              127
+            ],
+            "code": "HPS319H1",
+            "code_span": [
+              119,
+              127
+            ]
+          },
+          {
+            "type": "course",
+            "span": [
+              130,
+              138
+            ],
+            "code": "HPS331H1",
+            "code_span": [
+              130,
+              138
+            ]
+          },
+          {
+            "type": "course",
+            "span": [
+              141,
+              149
+            ],
+            "code": "HPS351H1",
+            "code_span": [
+              141,
+              149
+            ]
+          },
+          {
+            "type": "course",
+            "span": [
+              152,
+              160
+            ],
+            "code": "HPS354H1",
+            "code_span": [
+              152,
+              160
+            ]
+          },
+          {
+            "type": "course",
+            "span": [
+              163,
+              171
+            ],
+            "code": "HPS402H1",
+            "code_span": [
+              163,
+              171
+            ]
+          },
+          {
+            "type": "course",
+            "span": [
+              174,
+              182
+            ],
+            "code": "HPS412H1",
+            "code_span": [
+              174,
+              182
+            ]
+          },
+          {
+            "type": "course",
+            "span": [
+              185,
+              193
+            ],
+            "code": "HPS430H1",
+            "code_span": [
+              185,
+              193
+            ]
+          },
+          {
+            "type": "course",
+            "span": [
+              196,
+              204
+            ],
+            "code": "HPS431H1",
+            "code_span": [
+              196,
+              204
+            ]
+          },
+          {
+            "type": "course",
+            "span": [
+              207,
+              215
+            ],
+            "code": "HPS442H1",
+            "code_span": [
+              207,
+              215
+            ]
+          },
+          {
+            "type": "course",
+            "span": [
+              218,
+              226
+            ],
+            "code": "HIS218H1",
+            "code_span": [
+              218,
+              226
+            ]
+          },
+          {
+            "type": "unresolved",
+            "span": [
+              229,
+              289
+            ],
+            "reason": "unsupported_prose"
+          }
+        ]
+      }
+    },
+    "inherited_rules": [],
+    "manually_approved": {
+      "credit_pool_member": "HPS205H1 HPS240H1 HPS245H1 HPS260H1 HPS301H1 HPS304H1 HPS316H1 HPS318H1 HPS319H1 HPS331H1 HPS351H1 HPS354H1 HPS402H1 HPS430H1 HPS431H1 HPS442H1 HIS218H1 HIS313H1"
+    }
+  },
+  {
+    "code": "BCH473Y1",
+    "stratum": "cohort",
+    "verdict": "corrected",
+    "reason": "Specialist and Major have separate prior-work lists. The original AST mixed the student cohorts and missed some leaves.",
+    "source": "https://artsci.calendar.utoronto.ca/search-courses?page=10",
+    "html_sha256": "f414cfd098f122e8f78a453c3e425821d23176bab986da33fa79ccd4ec0f89ca",
+    "original": "For Specialist: BCH340H1 ; BCH377H1 ; 75% or higher in MGY311Y1 . For Major: BCH370H1 ; 80% or higher in BCH311H1 .",
+    "text_sha256": "d47a6c5f9580b663069bf8ac18620d841826403ff4c8d6f1bc1fadca9fc86a6a",
+    "inherited": true,
+    "inherited_expression": {
+      "type": "all",
+      "span": [
+        0,
+        113
+      ],
+      "children": [
+        {
+          "type": "unresolved",
+          "span": [
+            0,
+            24
+          ],
+          "reason": "unsupported_prose"
+        },
+        {
+          "type": "course",
+          "span": [
+            27,
+            35
+          ],
+          "code": "BCH377H1",
+          "code_span": [
+            27,
+            35
+          ]
+        },
+        {
+          "type": "unresolved",
+          "span": [
+            38,
+            85
+          ],
+          "reason": "unsupported_prose"
+        },
+        {
+          "type": "course",
+          "span": [
+            88,
+            113
+          ],
+          "code": "BCH311H1",
+          "code_span": [
+            105,
+            113
+          ],
+          "minimum_grade": {
+            "value": "80",
+            "scale": "percent",
+            "comparison": "at_least",
+            "span": [
+              88,
+              91
+            ]
+          }
+        }
+      ]
+    },
+    "inherited_rules": [],
+    "manually_approved": null
+  },
+  {
+    "code": "ANA411H1",
+    "stratum": "cohort",
+    "verdict": "agree",
+    "reason": "The KPE branch requires three courses. The A&S branch is ANA300Y1 at 78% or equivalent. The text identifies these cohorts without publishing a general route.",
+    "source": "https://artsci.calendar.utoronto.ca/search-courses?page=3",
+    "html_sha256": "8dfc86feac2a481b4996dfb532cc61918144f54647b1a124fc60825d82b4df08",
+    "original": "For KPE students: ANA124H1 , ANA125H1 , and ANA126Y1 For Arts & Science students: ANA300Y1 (78%) or equivalent",
+    "text_sha256": "8b133e8c389f9dd3e4aeb478453fba432c2361027768cf338c0f16e7c837c3f8",
+    "inherited": true,
+    "inherited_expression": {
+      "type": "cases",
+      "span": [
+        0,
+        110
+      ],
+      "default": null,
+      "branches": [
+        {
+          "type": "case",
+          "span": [
+            0,
+            53
+          ],
+          "condition": {
+            "type": "condition",
+            "span": [
+              4,
+              16
+            ],
+            "kind": "program"
+          },
+          "expression": {
+            "type": "all",
+            "span": [
+              18,
+              52
+            ],
+            "children": [
+              {
+                "type": "course",
+                "span": [
+                  18,
+                  26
+                ],
+                "code": "ANA124H1",
+                "code_span": [
+                  18,
+                  26
+                ]
+              },
+              {
+                "type": "course",
+                "span": [
+                  29,
+                  37
+                ],
+                "code": "ANA125H1",
+                "code_span": [
+                  29,
+                  37
+                ]
+              },
+              {
+                "type": "course",
+                "span": [
+                  44,
+                  52
+                ],
+                "code": "ANA126Y1",
+                "code_span": [
+                  44,
+                  52
+                ]
+              }
+            ]
+          },
+          "recommendations": [],
+          "rules": [],
+          "notes": []
+        },
+        {
+          "type": "case",
+          "span": [
+            53,
+            110
+          ],
+          "condition": {
+            "type": "condition",
+            "span": [
+              57,
+              80
+            ],
+            "kind": "program"
+          },
+          "expression": {
+            "type": "any",
+            "span": [
+              82,
+              110
+            ],
+            "children": [
+              {
+                "type": "course",
+                "span": [
+                  82,
+                  96
+                ],
+                "code": "ANA300Y1",
+                "code_span": [
+                  82,
+                  90
+                ],
+                "minimum_grade": {
+                  "value": "78",
+                  "scale": "percent",
+                  "comparison": "at_least",
+                  "span": [
+                    92,
+                    95
+                  ]
+                }
+              },
+              {
+                "type": "condition",
+                "span": [
+                  100,
+                  110
+                ],
+                "kind": "equivalent_preparation"
+              }
+            ]
+          },
+          "recommendations": [],
+          "rules": [],
+          "notes": []
+        }
+      ]
+    },
+    "inherited_rules": [],
+    "manually_approved": null
+  },
+  {
+    "code": "CSC486H1",
+    "stratum": "cohort",
+    "verdict": "agree",
+    "reason": "General and Faculty of Applied Science and Engineering students have separate routes. There is no common named course.",
+    "source": "https://artsci.calendar.utoronto.ca/search-courses?page=34",
+    "html_sha256": "3734bbb3e53acc55b792e73ed7d77f42237f6c08af40e9566e98c045230a4858",
+    "original": "CSC384H1 / CSC384H5 / CSCD84H3 Prerequisite for Faculty of Applied Science and Engineering students: ROB311H1",
+    "text_sha256": "5b93e3c4fdb9029a0851b7631a46eb52229ccfef08b927f74d53a7e902b6bcfc",
+    "inherited": true,
+    "inherited_expression": {
+      "type": "cases",
+      "span": [
+        0,
+        109
+      ],
+      "default": {
+        "type": "any",
+        "span": [
+          0,
+          30
+        ],
+        "children": [
+          {
+            "type": "course",
+            "span": [
+              0,
+              8
+            ],
+            "code": "CSC384H1",
+            "code_span": [
+              0,
+              8
+            ]
+          },
+          {
+            "type": "course",
+            "span": [
+              11,
+              19
+            ],
+            "code": "CSC384H5",
+            "code_span": [
+              11,
+              19
+            ]
+          },
+          {
+            "type": "course",
+            "span": [
+              22,
+              30
+            ],
+            "code": "CSCD84H3",
+            "code_span": [
+              22,
+              30
+            ]
+          }
+        ]
+      },
+      "branches": [
+        {
+          "type": "case",
+          "span": [
+            31,
+            109
+          ],
+          "condition": {
+            "type": "condition",
+            "span": [
+              48,
+              99
+            ],
+            "kind": "program"
+          },
+          "expression": {
+            "type": "course",
+            "span": [
+              101,
+              109
+            ],
+            "code": "ROB311H1",
+            "code_span": [
+              101,
+              109
+            ]
+          },
+          "recommendations": [],
+          "rules": [],
+          "notes": []
+        }
+      ]
+    },
+    "inherited_rules": [],
+    "manually_approved": null
+  },
+  {
+    "code": "PHL473H1",
+    "stratum": "cohort",
+    "verdict": "corrected",
+    "reason": "PHL210Y1 and approval from both the instructor and Department are jointly required.",
+    "source": "https://artsci.calendar.utoronto.ca/search-courses?page=128",
+    "html_sha256": "3b2c8ff50075fc407c4573edb59a66e7d8d917675dc655e1a56acc2daf2d976f",
+    "original": "PHL210Y1 and permission of the instructor and Department (by ballot)",
+    "text_sha256": "9a8d4d77f6f00d29030e62501d196f7575ec35100140dc17c5df25890e0c0a7d",
+    "inherited": true,
+    "inherited_expression": {
+      "type": "all",
+      "span": [
+        0,
+        68
+      ],
+      "children": [
+        {
+          "type": "course",
+          "span": [
+            0,
+            8
+          ],
+          "code": "PHL210Y1",
+          "code_span": [
+            0,
+            8
+          ]
+        },
+        {
+          "type": "condition",
+          "span": [
+            13,
+            41
+          ],
+          "kind": "permission"
+        },
+        {
+          "type": "unresolved",
+          "span": [
+            46,
+            68
+          ],
+          "reason": "unsupported_prose"
+        }
+      ]
+    },
+    "inherited_rules": [],
+    "manually_approved": null
+  },
+  {
+    "code": "CSC384H1",
+    "stratum": "substitution",
+    "verdict": "agree",
+    "reason": "The named program and 9.0 credits condition two substitutions. The nested alternatives replace CSC263H1 only under that condition, and STA220H1 or PSY201H1 replace STA237H1. Engineering has a separate study path.",
+    "source": "https://artsci.calendar.utoronto.ca/search-courses?page=33",
+    "html_sha256": "20e4346d262fe41ec2a4e56df00216654dc590876ff19628c889d00a00db32fc",
+    "original": "CSC263H1 / CSC265H1 / CSC263H5 / CSCB63H3 , STA237H1 / STA247H1 / STA255H1 / STA257H1 / STAB57H3 / STAB52H3 . Notes: students enrolled in ASMAJ1446A who have completed at least 9.0 credits may substitute CSC111H1 / ( CSC148H1 , CSC165H1 / ( MAT148H1 , MAT149H1 )/ MAT137Y1 ) for CSC263H1 and STA220H1 / PSY201H1 for STA237H1 . Prerequisite for Applied Science and Engineering students: ECE345H1 / ECE358H1 / MIE245H1 ; ECE302H1 / STA286H1 / CHE223H1 / CME263H1 / MIE231H1 / MIE236H1 / MSE238H1 / ECE286H1",
+    "text_sha256": "c5ccd0aeb7624a0a4b1ea708e7fd4303e7c8c13416d76f7f10ec4b78d25720a9",
+    "inherited": true,
+    "inherited_expression": {
+      "type": "cases",
+      "span": [
+        0,
+        504
+      ],
+      "default": {
+        "type": "all",
+        "span": [
+          0,
+          107
+        ],
+        "children": [
+          {
+            "type": "any",
+            "span": [
+              0,
+              41
+            ],
+            "children": [
+              {
+                "type": "course",
+                "span": [
+                  0,
+                  8
+                ],
+                "code": "CSC263H1",
+                "code_span": [
+                  0,
+                  8
+                ]
+              },
+              {
+                "type": "course",
+                "span": [
+                  11,
+                  19
+                ],
+                "code": "CSC265H1",
+                "code_span": [
+                  11,
+                  19
+                ]
+              },
+              {
+                "type": "course",
+                "span": [
+                  22,
+                  30
+                ],
+                "code": "CSC263H5",
+                "code_span": [
+                  22,
+                  30
+                ]
+              },
+              {
+                "type": "course",
+                "span": [
+                  33,
+                  41
+                ],
+                "code": "CSCB63H3",
+                "code_span": [
+                  33,
+                  41
+                ]
+              }
+            ]
+          },
+          {
+            "type": "any",
+            "span": [
+              44,
+              107
+            ],
+            "children": [
+              {
+                "type": "course",
+                "span": [
+                  44,
+                  52
+                ],
+                "code": "STA237H1",
+                "code_span": [
+                  44,
+                  52
+                ]
+              },
+              {
+                "type": "course",
+                "span": [
+                  55,
+                  63
+                ],
+                "code": "STA247H1",
+                "code_span": [
+                  55,
+                  63
+                ]
+              },
+              {
+                "type": "course",
+                "span": [
+                  66,
+                  74
+                ],
+                "code": "STA255H1",
+                "code_span": [
+                  66,
+                  74
+                ]
+              },
+              {
+                "type": "course",
+                "span": [
+                  77,
+                  85
+                ],
+                "code": "STA257H1",
+                "code_span": [
+                  77,
+                  85
+                ]
+              },
+              {
+                "type": "course",
+                "span": [
+                  88,
+                  96
+                ],
+                "code": "STAB57H3",
+                "code_span": [
+                  88,
+                  96
+                ]
+              },
+              {
+                "type": "course",
+                "span": [
+                  99,
+                  107
+                ],
+                "code": "STAB52H3",
+                "code_span": [
+                  99,
+                  107
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "branches": [
+        {
+          "type": "case",
+          "span": [
+            327,
+            504
+          ],
+          "condition": {
+            "type": "condition",
+            "span": [
+              344,
+              384
+            ],
+            "kind": "program"
+          },
+          "expression": {
+            "type": "all",
+            "span": [
+              386,
+              504
+            ],
+            "children": [
+              {
+                "type": "any",
+                "span": [
+                  386,
+                  416
+                ],
+                "children": [
+                  {
+                    "type": "course",
+                    "span": [
+                      386,
+                      394
+                    ],
+                    "code": "ECE345H1",
+                    "code_span": [
+                      386,
+                      394
+                    ]
+                  },
+                  {
+                    "type": "course",
+                    "span": [
+                      397,
+                      405
+                    ],
+                    "code": "ECE358H1",
+                    "code_span": [
+                      397,
+                      405
+                    ]
+                  },
+                  {
+                    "type": "course",
+                    "span": [
+                      408,
+                      416
+                    ],
+                    "code": "MIE245H1",
+                    "code_span": [
+                      408,
+                      416
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "any",
+                "span": [
+                  419,
+                  504
+                ],
+                "children": [
+                  {
+                    "type": "course",
+                    "span": [
+                      419,
+                      427
+                    ],
+                    "code": "ECE302H1",
+                    "code_span": [
+                      419,
+                      427
+                    ]
+                  },
+                  {
+                    "type": "course",
+                    "span": [
+                      430,
+                      438
+                    ],
+                    "code": "STA286H1",
+                    "code_span": [
+                      430,
+                      438
+                    ]
+                  },
+                  {
+                    "type": "course",
+                    "span": [
+                      441,
+                      449
+                    ],
+                    "code": "CHE223H1",
+                    "code_span": [
+                      441,
+                      449
+                    ]
+                  },
+                  {
+                    "type": "course",
+                    "span": [
+                      452,
+                      460
+                    ],
+                    "code": "CME263H1",
+                    "code_span": [
+                      452,
+                      460
+                    ]
+                  },
+                  {
+                    "type": "course",
+                    "span": [
+                      463,
+                      471
+                    ],
+                    "code": "MIE231H1",
+                    "code_span": [
+                      463,
+                      471
+                    ]
+                  },
+                  {
+                    "type": "course",
+                    "span": [
+                      474,
+                      482
+                    ],
+                    "code": "MIE236H1",
+                    "code_span": [
+                      474,
+                      482
+                    ]
+                  },
+                  {
+                    "type": "course",
+                    "span": [
+                      485,
+                      493
+                    ],
+                    "code": "MSE238H1",
+                    "code_span": [
+                      485,
+                      493
+                    ]
+                  },
+                  {
+                    "type": "course",
+                    "span": [
+                      496,
+                      504
+                    ],
+                    "code": "ECE286H1",
+                    "code_span": [
+                      496,
+                      504
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "recommendations": [],
+          "rules": [],
+          "notes": []
+        }
+      ]
+    },
+    "inherited_rules": [
+      {
+        "type": "conditional",
+        "span": [
+          117,
+          324
+        ],
+        "effect": "substitution",
+        "condition": {
+          "type": "all",
+          "span": [
+            117,
+            188
+          ],
+          "children": [
+            {
+              "type": "condition",
+              "span": [
+                117,
+                148
+              ],
+              "kind": "program"
+            },
+            {
+              "type": "condition",
+              "span": [
+                168,
+                188
+              ],
+              "kind": "credits",
+              "credits": "9.0"
+            }
+          ]
+        },
+        "changes": [
+          {
+            "type": "replacement",
+            "span": [
+              204,
+              287
+            ],
+            "requirement": {
+              "type": "any",
+              "span": [
+                204,
+                274
+              ],
+              "children": [
+                {
+                  "type": "course",
+                  "span": [
+                    204,
+                    212
+                  ],
+                  "code": "CSC111H1",
+                  "code_span": [
+                    204,
+                    212
+                  ]
+                },
+                {
+                  "type": "all",
+                  "span": [
+                    217,
+                    272
+                  ],
+                  "children": [
+                    {
+                      "type": "course",
+                      "span": [
+                        217,
+                        225
+                      ],
+                      "code": "CSC148H1",
+                      "code_span": [
+                        217,
+                        225
+                      ]
+                    },
+                    {
+                      "type": "any",
+                      "span": [
+                        228,
+                        272
+                      ],
+                      "children": [
+                        {
+                          "type": "course",
+                          "span": [
+                            228,
+                            236
+                          ],
+                          "code": "CSC165H1",
+                          "code_span": [
+                            228,
+                            236
+                          ]
+                        },
+                        {
+                          "type": "all",
+                          "span": [
+                            241,
+                            260
+                          ],
+                          "children": [
+                            {
+                              "type": "course",
+                              "span": [
+                                241,
+                                249
+                              ],
+                              "code": "MAT148H1",
+                              "code_span": [
+                                241,
+                                249
+                              ]
+                            },
+                            {
+                              "type": "course",
+                              "span": [
+                                252,
+                                260
+                              ],
+                              "code": "MAT149H1",
+                              "code_span": [
+                                252,
+                                260
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "course",
+                          "span": [
+                            264,
+                            272
+                          ],
+                          "code": "MAT137Y1",
+                          "code_span": [
+                            264,
+                            272
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            "target": {
+              "type": "course",
+              "span": [
+                279,
+                287
+              ],
+              "code": "CSC263H1",
+              "code_span": [
+                279,
+                287
+              ]
+            }
+          },
+          {
+            "type": "replacement",
+            "span": [
+              292,
+              324
+            ],
+            "requirement": {
+              "type": "any",
+              "span": [
+                292,
+                311
+              ],
+              "children": [
+                {
+                  "type": "course",
+                  "span": [
+                    292,
+                    300
+                  ],
+                  "code": "STA220H1",
+                  "code_span": [
+                    292,
+                    300
+                  ]
+                },
+                {
+                  "type": "course",
+                  "span": [
+                    303,
+                    311
+                  ],
+                  "code": "PSY201H1",
+                  "code_span": [
+                    303,
+                    311
+                  ]
+                }
+              ]
+            },
+            "target": {
+              "type": "course",
+              "span": [
+                316,
+                324
+              ],
+              "code": "STA237H1",
+              "code_span": [
+                316,
+                324
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "manually_approved": {
+      "conditional": "CSC263H1 CSC265H1 CSC263H5 CSCB63H3 STA237H1 STA247H1 STA255H1 STA257H1 STAB57H3 STAB52H3 ECE345H1 ECE358H1 MIE245H1 ECE302H1 STA286H1 CHE223H1 CME263H1 MIE231H1 MIE236H1 MSE238H1 ECE286H1",
+      "conditional_substitution": "CSC111H1 CSC148H1 CSC165H1 MAT148H1 MAT149H1 MAT137Y1 STA220H1 PSY201H1"
+    }
+  },
+  {
+    "code": "BCH210H1",
+    "stratum": "substitution",
+    "verdict": "corrected",
+    "reason": "The first route pairs CHM135H1 with CHM136H1, or accepts CHM151Y1. Text describing exclusions supplies a separate equivalency rule, plus explicit UTM and UTSC paired routes and a passing-grade requirement for deferred marks.",
+    "source": "https://artsci.calendar.utoronto.ca/search-courses?page=9",
+    "html_sha256": "e78aaf81972f4c169433b4d7f45ef79cbf6b9a78a059225a8466d1ccbe3269a6",
+    "original": "Successful completion of ( CHM135H1 , CHM136H1 )/ CHM151Y1 NOTE: CHM1** with COURSE EXCLUSION TO CHM135H1 AND CHM136H1 meet the Prerequisite requirement for BCH210H1 . Students with a SDF in CHM135H1 / CHM136H1 are not permitted to enrol in BCH210H1 until a final passing grade (50%) appears on the transcript. UTM students who have completed CHM110H5 (exclusion to CHM135H1 ) & CHM242H5 (exclusion to CHM136H1 ) will be permitted to enrol in BCH210H1 . UTSC students who have completed CHMA11H3 (exclusion to CHM135H1 ) & CHMB41H3 (exclusion to CHM136H1 ) will be permitted to enrol in BCH210H1 .",
+    "text_sha256": "7a0bf7ea4aed20c7135cf037354c6f41462140b7d8c89605465be87cc5441f6b",
+    "inherited": true,
+    "inherited_expression": {
+      "type": "any",
+      "span": [
+        0,
+        58
+      ],
+      "children": [
+        {
+          "type": "unresolved",
+          "span": [
+            0,
+            48
+          ],
+          "reason": "unsupported_prose"
+        },
+        {
+          "type": "course",
+          "span": [
+            50,
+            58
+          ],
+          "code": "CHM151Y1",
+          "code_span": [
+            50,
+            58
+          ]
+        }
+      ]
+    },
+    "inherited_rules": [
+      {
+        "type": "unresolved",
+        "span": [
+          65,
+          595
+        ],
+        "reason": "unrecognized_note_scope"
+      }
+    ],
+    "manually_approved": {
+      "alternative": "CHM135H1 CHM136H1 CHM151Y1",
+      "conditional": "CHM110H5 CHM242H5 CHMA11H3 CHMB41H3"
+    }
+  },
+  {
+    "code": "ECO475H1",
+    "stratum": "negation",
+    "verdict": "corrected",
+    "reason": "Choose ECO375H1 (70%) or ECO374H1 (80%). The note explicitly rejects STA302H1.",
+    "source": "https://artsci.calendar.utoronto.ca/search-courses?page=48",
+    "html_sha256": "34639e911ecd43ae332d2ca8330f76bbf94d3d91857bc70bdf07b83274028656",
+    "original": "ECO375H1 (70%)/ ECO374H1 (80%), NOTE: STA302H1 is not accepted preparation.",
+    "text_sha256": "035bcf2448ab0ba81fc849fbdce6ee5aa8d3566ede0947b217256dfbc4273807",
+    "inherited": true,
+    "inherited_expression": {
+      "type": "all",
+      "span": [
+        0,
+        31
+      ],
+      "children": [
+        {
+          "type": "any",
+          "span": [
+            0,
+            30
+          ],
+          "children": [
+            {
+              "type": "course",
+              "span": [
+                0,
+                14
+              ],
+              "code": "ECO375H1",
+              "code_span": [
+                0,
+                8
+              ],
+              "minimum_grade": {
+                "value": "70",
+                "scale": "percent",
+                "comparison": "at_least",
+                "span": [
+                  10,
+                  13
+                ]
+              }
+            },
+            {
+              "type": "course",
+              "span": [
+                16,
+                30
+              ],
+              "code": "ECO374H1",
+              "code_span": [
+                16,
+                24
+              ],
+              "minimum_grade": {
+                "value": "80",
+                "scale": "percent",
+                "comparison": "at_least",
+                "span": [
+                  26,
+                  29
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "type": "unresolved",
+          "span": [
+            31,
+            31
+          ],
+          "reason": "empty_clause"
+        }
+      ]
+    },
+    "inherited_rules": [
+      {
+        "type": "unresolved",
+        "span": [
+          38,
+          74
+        ],
+        "reason": "unrecognized_note_scope"
+      }
+    ],
+    "manually_approved": {
+      "alternative": "ECO375H1 ECO374H1"
+    }
+  },
+  {
+    "code": "CSC311H1",
+    "stratum": "cohort",
+    "verdict": "partial",
+    "reason": "The two cohorts and course alternatives are identifiable. Some mark qualifiers before slash or paired courses have ambiguous scope. Keep named options by cohort and withhold any universal or precisely scoped grade claim.",
+    "source": "https://artsci.calendar.utoronto.ca/course/csc311h1",
+    "html_sha256": "7d5d12747584881401749c75a4000107b772dba7a21322a90da8f5571d93ab1e",
+    "original": "CSC207H1 / CSC207H5 / CSCB07H3 ; MAT235H1 / MAT235Y1 /​ MAT237Y1 /​ MAT257Y1 / (minimum of 77% in MAT130H1 / MAT135H1 and MAT136H1 )/ (minimum of 73% in MAT148H1 / minimum of 67% in MAT158H1 and minimum of 73% in MAT149H1 / minimum of 67% in MAT159H1 )/ minimum of 73% in MAT137Y1 / minimum of 67% in MAT157Y1 ; MAT223H1 / MAT240H1 ; STA237H1 / STA247H1 / STA255H1 / STA257H1 Prerequisite for Faculty of Applied Science and Engineering students: APS105H1 / APS106H1 / ESC180H1 / CSC180H1 ; MAT291H1 / MAT294H1 / MIE230H1 / (minimum of 77% in MAT186H1 , MAT187H1 )/ (minimum of 73% in MAT194H1 , MAT195H1 )/ (minimum of 73% in ESC194H1 , ESC195H1 ); MAT185H1 / MAT188H1 ; STA286H1 / CHE223H1 / CME263H1 / MIE231H1 / MIE236H1 / MSE238H1 / ECE286H1",
+    "text_sha256": "ac9ba2ef7b9e07312fcae47fe05445df55aaa810615efe51ae2bfa1c59e8d567",
+    "inherited": true,
+    "inherited_expression": {
+      "type": "cases",
+      "span": [
+        0,
+        745
+      ],
+      "default": {
+        "type": "all",
+        "span": [
+          0,
+          375
+        ],
+        "children": [
+          {
+            "type": "any",
+            "span": [
+              0,
+              30
+            ],
+            "children": [
+              {
+                "type": "course",
+                "span": [
+                  0,
+                  8
+                ],
+                "code": "CSC207H1",
+                "code_span": [
+                  0,
+                  8
+                ]
+              },
+              {
+                "type": "course",
+                "span": [
+                  11,
+                  19
+                ],
+                "code": "CSC207H5",
+                "code_span": [
+                  11,
+                  19
+                ]
+              },
+              {
+                "type": "course",
+                "span": [
+                  22,
+                  30
+                ],
+                "code": "CSCB07H3",
+                "code_span": [
+                  22,
+                  30
+                ]
+              }
+            ]
+          },
+          {
+            "type": "any",
+            "span": [
+              33,
+              309
+            ],
+            "children": [
+              {
+                "type": "course",
+                "span": [
+                  33,
+                  41
+                ],
+                "code": "MAT235H1",
+                "code_span": [
+                  33,
+                  41
+                ]
+              },
+              {
+                "type": "course",
+                "span": [
+                  44,
+                  52
+                ],
+                "code": "MAT235Y1",
+                "code_span": [
+                  44,
+                  52
+                ]
+              },
+              {
+                "type": "course",
+                "code": "MAT237Y1",
+                "code_span": [
+                  56,
+                  64
+                ]
+              },
+              {
+                "type": "course",
+                "code": "MAT257Y1",
+                "code_span": [
+                  68,
+                  76
+                ]
+              },
+              {
+                "type": "all",
+                "span": [
+                  80,
+                  130
+                ],
+                "children": [
+                  {
+                    "type": "any",
+                    "span": [
+                      80,
+                      117
+                    ],
+                    "children": [
+                      {
+                        "type": "course",
+                        "span": [
+                          80,
+                          106
+                        ],
+                        "code": "MAT130H1",
+                        "code_span": [
+                          98,
+                          106
+                        ],
+                        "minimum_grade": {
+                          "value": "77",
+                          "scale": "percent",
+                          "comparison": "at_least",
+                          "span": [
+                            91,
+                            94
+                          ]
+                        }
+                      },
+                      {
+                        "type": "course",
+                        "span": [
+                          109,
+                          117
+                        ],
+                        "code": "MAT135H1",
+                        "code_span": [
+                          109,
+                          117
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "course",
+                    "span": [
+                      122,
+                      130
+                    ],
+                    "code": "MAT136H1",
+                    "code_span": [
+                      122,
+                      130
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "all",
+                "span": [
+                  135,
+                  250
+                ],
+                "children": [
+                  {
+                    "type": "any",
+                    "span": [
+                      135,
+                      190
+                    ],
+                    "children": [
+                      {
+                        "type": "course",
+                        "span": [
+                          135,
+                          161
+                        ],
+                        "code": "MAT148H1",
+                        "code_span": [
+                          153,
+                          161
+                        ],
+                        "minimum_grade": {
+                          "value": "73",
+                          "scale": "percent",
+                          "comparison": "at_least",
+                          "span": [
+                            146,
+                            149
+                          ]
+                        }
+                      },
+                      {
+                        "type": "course",
+                        "span": [
+                          164,
+                          190
+                        ],
+                        "code": "MAT158H1",
+                        "code_span": [
+                          182,
+                          190
+                        ],
+                        "minimum_grade": {
+                          "value": "67",
+                          "scale": "percent",
+                          "comparison": "at_least",
+                          "span": [
+                            175,
+                            178
+                          ]
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "type": "any",
+                    "span": [
+                      195,
+                      250
+                    ],
+                    "children": [
+                      {
+                        "type": "course",
+                        "span": [
+                          195,
+                          221
+                        ],
+                        "code": "MAT149H1",
+                        "code_span": [
+                          213,
+                          221
+                        ],
+                        "minimum_grade": {
+                          "value": "73",
+                          "scale": "percent",
+                          "comparison": "at_least",
+                          "span": [
+                            206,
+                            209
+                          ]
+                        }
+                      },
+                      {
+                        "type": "course",
+                        "span": [
+                          224,
+                          250
+                        ],
+                        "code": "MAT159H1",
+                        "code_span": [
+                          242,
+                          250
+                        ],
+                        "minimum_grade": {
+                          "value": "67",
+                          "scale": "percent",
+                          "comparison": "at_least",
+                          "span": [
+                            235,
+                            238
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "course",
+                "span": [
+                  254,
+                  280
+                ],
+                "code": "MAT137Y1",
+                "code_span": [
+                  272,
+                  280
+                ],
+                "minimum_grade": {
+                  "value": "73",
+                  "scale": "percent",
+                  "comparison": "at_least",
+                  "span": [
+                    265,
+                    268
+                  ]
+                }
+              },
+              {
+                "type": "course",
+                "span": [
+                  283,
+                  309
+                ],
+                "code": "MAT157Y1",
+                "code_span": [
+                  301,
+                  309
+                ],
+                "minimum_grade": {
+                  "value": "67",
+                  "scale": "percent",
+                  "comparison": "at_least",
+                  "span": [
+                    294,
+                    297
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "type": "any",
+            "span": [
+              312,
+              331
+            ],
+            "children": [
+              {
+                "type": "course",
+                "span": [
+                  312,
+                  320
+                ],
+                "code": "MAT223H1",
+                "code_span": [
+                  312,
+                  320
+                ]
+              },
+              {
+                "type": "course",
+                "span": [
+                  323,
+                  331
+                ],
+                "code": "MAT240H1",
+                "code_span": [
+                  323,
+                  331
+                ]
+              }
+            ]
+          },
+          {
+            "type": "any",
+            "span": [
+              334,
+              375
+            ],
+            "children": [
+              {
+                "type": "course",
+                "span": [
+                  334,
+                  342
+                ],
+                "code": "STA237H1",
+                "code_span": [
+                  334,
+                  342
+                ]
+              },
+              {
+                "type": "course",
+                "span": [
+                  345,
+                  353
+                ],
+                "code": "STA247H1",
+                "code_span": [
+                  345,
+                  353
+                ]
+              },
+              {
+                "type": "course",
+                "span": [
+                  356,
+                  364
+                ],
+                "code": "STA255H1",
+                "code_span": [
+                  356,
+                  364
+                ]
+              },
+              {
+                "type": "course",
+                "span": [
+                  367,
+                  375
+                ],
+                "code": "STA257H1",
+                "code_span": [
+                  367,
+                  375
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "branches": [
+        {
+          "type": "case",
+          "span": [
+            376,
+            745
+          ],
+          "condition": {
+            "type": "condition",
+            "span": [
+              393,
+              444
+            ],
+            "kind": "program"
+          },
+          "expression": {
+            "type": "all",
+            "span": [
+              446,
+              745
+            ],
+            "children": [
+              {
+                "type": "any",
+                "span": [
+                  446,
+                  487
+                ],
+                "children": [
+                  {
+                    "type": "course",
+                    "span": [
+                      446,
+                      454
+                    ],
+                    "code": "APS105H1",
+                    "code_span": [
+                      446,
+                      454
+                    ]
+                  },
+                  {
+                    "type": "course",
+                    "span": [
+                      457,
+                      465
+                    ],
+                    "code": "APS106H1",
+                    "code_span": [
+                      457,
+                      465
+                    ]
+                  },
+                  {
+                    "type": "course",
+                    "span": [
+                      468,
+                      476
+                    ],
+                    "code": "ESC180H1",
+                    "code_span": [
+                      468,
+                      476
+                    ]
+                  },
+                  {
+                    "type": "course",
+                    "span": [
+                      479,
+                      487
+                    ],
+                    "code": "CSC180H1",
+                    "code_span": [
+                      479,
+                      487
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "any",
+                "span": [
+                  490,
+                  647
+                ],
+                "children": [
+                  {
+                    "type": "course",
+                    "span": [
+                      490,
+                      498
+                    ],
+                    "code": "MAT291H1",
+                    "code_span": [
+                      490,
+                      498
+                    ]
+                  },
+                  {
+                    "type": "course",
+                    "span": [
+                      501,
+                      509
+                    ],
+                    "code": "MAT294H1",
+                    "code_span": [
+                      501,
+                      509
+                    ]
+                  },
+                  {
+                    "type": "course",
+                    "span": [
+                      512,
+                      520
+                    ],
+                    "code": "MIE230H1",
+                    "code_span": [
+                      512,
+                      520
+                    ]
+                  },
+                  {
+                    "type": "all",
+                    "span": [
+                      524,
+                      561
+                    ],
+                    "children": [
+                      {
+                        "type": "course",
+                        "span": [
+                          524,
+                          550
+                        ],
+                        "code": "MAT186H1",
+                        "code_span": [
+                          542,
+                          550
+                        ],
+                        "minimum_grade": {
+                          "value": "77",
+                          "scale": "percent",
+                          "comparison": "at_least",
+                          "span": [
+                            535,
+                            538
+                          ]
+                        }
+                      },
+                      {
+                        "type": "course",
+                        "span": [
+                          553,
+                          561
+                        ],
+                        "code": "MAT187H1",
+                        "code_span": [
+                          553,
+                          561
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "all",
+                    "span": [
+                      566,
+                      603
+                    ],
+                    "children": [
+                      {
+                        "type": "course",
+                        "span": [
+                          566,
+                          592
+                        ],
+                        "code": "MAT194H1",
+                        "code_span": [
+                          584,
+                          592
+                        ],
+                        "minimum_grade": {
+                          "value": "73",
+                          "scale": "percent",
+                          "comparison": "at_least",
+                          "span": [
+                            577,
+                            580
+                          ]
+                        }
+                      },
+                      {
+                        "type": "course",
+                        "span": [
+                          595,
+                          603
+                        ],
+                        "code": "MAT195H1",
+                        "code_span": [
+                          595,
+                          603
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "all",
+                    "span": [
+                      608,
+                      645
+                    ],
+                    "children": [
+                      {
+                        "type": "course",
+                        "span": [
+                          608,
+                          634
+                        ],
+                        "code": "ESC194H1",
+                        "code_span": [
+                          626,
+                          634
+                        ],
+                        "minimum_grade": {
+                          "value": "73",
+                          "scale": "percent",
+                          "comparison": "at_least",
+                          "span": [
+                            619,
+                            622
+                          ]
+                        }
+                      },
+                      {
+                        "type": "course",
+                        "span": [
+                          637,
+                          645
+                        ],
+                        "code": "ESC195H1",
+                        "code_span": [
+                          637,
+                          645
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "any",
+                "span": [
+                  649,
+                  668
+                ],
+                "children": [
+                  {
+                    "type": "course",
+                    "span": [
+                      649,
+                      657
+                    ],
+                    "code": "MAT185H1",
+                    "code_span": [
+                      649,
+                      657
+                    ]
+                  },
+                  {
+                    "type": "course",
+                    "span": [
+                      660,
+                      668
+                    ],
+                    "code": "MAT188H1",
+                    "code_span": [
+                      660,
+                      668
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "any",
+                "span": [
+                  671,
+                  745
+                ],
+                "children": [
+                  {
+                    "type": "course",
+                    "span": [
+                      671,
+                      679
+                    ],
+                    "code": "STA286H1",
+                    "code_span": [
+                      671,
+                      679
+                    ]
+                  },
+                  {
+                    "type": "course",
+                    "span": [
+                      682,
+                      690
+                    ],
+                    "code": "CHE223H1",
+                    "code_span": [
+                      682,
+                      690
+                    ]
+                  },
+                  {
+                    "type": "course",
+                    "span": [
+                      693,
+                      701
+                    ],
+                    "code": "CME263H1",
+                    "code_span": [
+                      693,
+                      701
+                    ]
+                  },
+                  {
+                    "type": "course",
+                    "span": [
+                      704,
+                      712
+                    ],
+                    "code": "MIE231H1",
+                    "code_span": [
+                      704,
+                      712
+                    ]
+                  },
+                  {
+                    "type": "course",
+                    "span": [
+                      715,
+                      723
+                    ],
+                    "code": "MIE236H1",
+                    "code_span": [
+                      715,
+                      723
+                    ]
+                  },
+                  {
+                    "type": "course",
+                    "span": [
+                      726,
+                      734
+                    ],
+                    "code": "MSE238H1",
+                    "code_span": [
+                      726,
+                      734
+                    ]
+                  },
+                  {
+                    "type": "course",
+                    "span": [
+                      737,
+                      745
+                    ],
+                    "code": "ECE286H1",
+                    "code_span": [
+                      737,
+                      745
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "recommendations": [],
+          "rules": [],
+          "notes": []
+        }
+      ]
+    },
+    "inherited_rules": [],
+    "manually_approved": {
+      "conditional": "CSC207H1 CSC207H5 CSCB07H3 MAT235H1 MAT235Y1 MAT237Y1 MAT257Y1 MAT130H1 MAT135H1 MAT136H1 MAT148H1 MAT158H1 MAT149H1 MAT159H1 MAT137Y1 MAT157Y1 MAT223H1 MAT240H1 STA237H1 STA247H1 STA255H1 STA257H1 APS105H1 APS106H1 ESC180H1 CSC180H1 MAT291H1 MAT294H1 MIE230H1 MAT186H1 MAT187H1 MAT194H1 MAT195H1 ESC194H1 ESC195H1 MAT185H1 MAT188H1 STA286H1 CHE223H1 CME263H1 MIE231H1 MIE236H1 MSE238H1 ECE286H1"
+    }
+  },
+  {
+    "code": "HIS394H1",
+    "stratum": "permission",
+    "verdict": "agree",
+    "reason": "Any one listed course, or instructor permission. HIS481H1 appears in the first set of alternatives.",
+    "source": "https://artsci.calendar.utoronto.ca/course/his394h1",
+    "html_sha256": "5693a7824be6b366cbabd5d7f4f82185119b6922ed029b9408723e0854edbc00",
+    "original": "HIS295Y1 / HIS297Y1 / HIS383H1 / HIS383Y1 / HIS386H1 / HIS481H1 / NEW160Y1 / NEW261Y1 / AFR351Y1 / POL301Y1 / POL361H1 or by permission from the Instructor.",
+    "text_sha256": "4ef79d9d502e4578fc22ed005f82c71073e5078f019bf4972acff6feeb1b0cb8",
+    "inherited": true,
+    "inherited_expression": {
+      "type": "any",
+      "span": [
+        0,
+        155
+      ],
+      "children": [
+        {
+          "type": "course",
+          "span": [
+            0,
+            8
+          ],
+          "code": "HIS295Y1",
+          "code_span": [
+            0,
+            8
+          ]
+        },
+        {
+          "type": "course",
+          "span": [
+            11,
+            19
+          ],
+          "code": "HIS297Y1",
+          "code_span": [
+            11,
+            19
+          ]
+        },
+        {
+          "type": "course",
+          "span": [
+            22,
+            30
+          ],
+          "code": "HIS383H1",
+          "code_span": [
+            22,
+            30
+          ]
+        },
+        {
+          "type": "course",
+          "span": [
+            33,
+            41
+          ],
+          "code": "HIS383Y1",
+          "code_span": [
+            33,
+            41
+          ]
+        },
+        {
+          "type": "course",
+          "span": [
+            44,
+            52
+          ],
+          "code": "HIS386H1",
+          "code_span": [
+            44,
+            52
+          ]
+        },
+        {
+          "type": "course",
+          "span": [
+            55,
+            63
+          ],
+          "code": "HIS481H1",
+          "code_span": [
+            55,
+            63
+          ]
+        },
+        {
+          "type": "course",
+          "span": [
+            66,
+            74
+          ],
+          "code": "NEW160Y1",
+          "code_span": [
+            66,
+            74
+          ]
+        },
+        {
+          "type": "course",
+          "span": [
+            77,
+            85
+          ],
+          "code": "NEW261Y1",
+          "code_span": [
+            77,
+            85
+          ]
+        },
+        {
+          "type": "course",
+          "span": [
+            88,
+            96
+          ],
+          "code": "AFR351Y1",
+          "code_span": [
+            88,
+            96
+          ]
+        },
+        {
+          "type": "course",
+          "span": [
+            99,
+            107
+          ],
+          "code": "POL301Y1",
+          "code_span": [
+            99,
+            107
+          ]
+        },
+        {
+          "type": "course",
+          "span": [
+            110,
+            118
+          ],
+          "code": "POL361H1",
+          "code_span": [
+            110,
+            118
+          ]
+        },
+        {
+          "type": "condition",
+          "span": [
+            122,
+            155
+          ],
+          "kind": "permission"
+        }
+      ]
+    },
+    "inherited_rules": [],
+    "manually_approved": null
+  },
+  {
+    "code": "HIS481H1",
+    "stratum": "credit_pool",
+    "verdict": "corrected",
+    "reason": "14.0 credits and 1.0 from the closed History list. Digits following HIS322H1, HIS342H1 and HIS352H1 are separate from the official linked course codes. HIS394H1 is a pool member.",
+    "source": "https://artsci.calendar.utoronto.ca/course/his481h1",
+    "html_sha256": "7d9316062addd12ffa58d0333f9718b3f232f6643eccb7e2f9b924751e53c55b",
+    "original": "14.0 credits and 1.0 credit from the following: HIS319H1 , AFR370H1 , HIS322H1 1, HIS342H1 1, HIS352H1 1, HIS383Y1 , HIS394H1",
+    "text_sha256": "854b729b8037ef4d049547eba6d6f55c1af7b2ab17aec2a4e2542035dc8369b1",
+    "inherited": false,
+    "inherited_expression": {
+      "type": "all",
+      "children": [
+        {
+          "type": "condition",
+          "kind": "completed_credits",
+          "credits": "14.0"
+        },
+        {
+          "type": "credit_from",
+          "credits": "1.0",
+          "pool": {
+            "type": "any",
+            "children": [
+              {
+                "type": "course",
+                "code": "HIS319H1",
+                "code_span": [
+                  48,
+                  56
+                ],
+                "printed_marker": null
+              },
+              {
+                "type": "course",
+                "code": "AFR370H1",
+                "code_span": [
+                  59,
+                  67
+                ],
+                "printed_marker": null
+              },
+              {
+                "type": "course",
+                "code": "HIS322H1",
+                "code_span": [
+                  70,
+                  78
+                ],
+                "printed_marker": "1"
+              },
+              {
+                "type": "course",
+                "code": "HIS342H1",
+                "code_span": [
+                  82,
+                  90
+                ],
+                "printed_marker": "1"
+              },
+              {
+                "type": "course",
+                "code": "HIS352H1",
+                "code_span": [
+                  94,
+                  102
+                ],
+                "printed_marker": "1"
+              },
+              {
+                "type": "course",
+                "code": "HIS383Y1",
+                "code_span": [
+                  106,
+                  114
+                ],
+                "printed_marker": null
+              },
+              {
+                "type": "course",
+                "code": "HIS394H1",
+                "code_span": [
+                  117,
+                  125
+                ],
+                "printed_marker": null
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "inherited_rules": [],
+    "manually_approved": {
+      "credit_pool_member": "HIS319H1 AFR370H1 HIS322H1 HIS342H1 HIS352H1 HIS383Y1 HIS394H1"
+    }
+  }
+]

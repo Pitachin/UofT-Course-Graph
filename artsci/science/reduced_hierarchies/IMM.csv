@@ -1,0 +1,15 @@
+code,block,block_size,stratum,block_order,title,subject_code,url,in_lcc,domain,scope_method,area,campus,level
+IMM340H1,372,1,7,171,Fundamental Immunology,IMM,https://artsci.calendar.utoronto.ca/course/imm340h1,True,life,science_area_and_course_series,IMM,A&S catalogue,300
+IMM341H1,373,1,7,172,Fundamental Immunology (Advanced),IMM,https://artsci.calendar.utoronto.ca/course/imm341h1,True,life,science_area_and_course_series,IMM,A&S catalogue,300
+IMM250H1,371,1,8,170,The Immune System and Infectious Disease,IMM,https://artsci.calendar.utoronto.ca/course/imm250h1,True,life,science_area_and_course_series,IMM,A&S catalogue,200
+IMM350H1,374,1,8,173,The Immune System in Action,IMM,https://artsci.calendar.utoronto.ca/course/imm350h1,True,life,science_area_and_course_series,IMM,A&S catalogue,300
+IMM351H1,375,1,8,174,The Immune System in Action (Advanced),IMM,https://artsci.calendar.utoronto.ca/course/imm351h1,True,life,science_area_and_course_series,IMM,A&S catalogue,300
+IMM360H1,376,1,9,600,Scientific Methods and Research in Immunology,IMM,https://artsci.calendar.utoronto.ca/course/imm360h1,True,life,science_area_and_course_series,IMM,A&S catalogue,300
+IMM385Y1,377,1,9,175,Special Research Project in Immunology,IMM,https://artsci.calendar.utoronto.ca/course/imm385y1,True,life,science_area_and_course_series,IMM,A&S catalogue,300
+IMM428H1,378,1,9,517,Molecular Immunology,IMM,https://artsci.calendar.utoronto.ca/course/imm428h1,True,life,science_area_and_course_series,IMM,A&S catalogue,400
+IMM429H1,379,1,9,176,Developmental Immunology,IMM,https://artsci.calendar.utoronto.ca/course/imm429h1,True,life,science_area_and_course_series,IMM,A&S catalogue,400
+IMM430H1,380,1,9,177,Clinical Immunology,IMM,https://artsci.calendar.utoronto.ca/course/imm430h1,True,life,science_area_and_course_series,IMM,A&S catalogue,400
+IMM431H1,381,1,9,178,Immunotherapy,IMM,https://artsci.calendar.utoronto.ca/course/imm431h1,True,life,science_area_and_course_series,IMM,A&S catalogue,400
+IMM432H1,382,1,9,179,Mechanisms of Autoimmune Diseases,IMM,https://artsci.calendar.utoronto.ca/course/imm432h1,True,life,science_area_and_course_series,IMM,A&S catalogue,400
+IMM433H1,383,1,9,180,Neuroimmunology,IMM,https://artsci.calendar.utoronto.ca/course/imm433h1,True,life,science_area_and_course_series,IMM,A&S catalogue,400
+IMM435H1,384,1,9,181,Practical Immunology,IMM,https://artsci.calendar.utoronto.ca/course/imm435h1,True,life,science_area_and_course_series,IMM,A&S catalogue,400

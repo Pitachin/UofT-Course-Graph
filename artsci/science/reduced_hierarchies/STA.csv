@@ -1,0 +1,34 @@
+code,block,block_size,stratum,block_order,title,subject_code,url,in_lcc,domain,scope_method,area,campus,level
+STA220H1,685,1,4,567,The Practice of Statistics I,STA,https://artsci.calendar.utoronto.ca/course/sta220h1,True,formal,science_area_and_course_series,STA,A&S catalogue,200
+STA288H1,695,1,4,587,Statistics and Scientific Inquiry in the Life Sciences,STA,https://artsci.calendar.utoronto.ca/course/sta288h1,True,formal,science_area_and_course_series,STA,A&S catalogue,200
+STA221H1,686,1,5,634,The Practice of Statistics II,STA,https://artsci.calendar.utoronto.ca/course/sta221h1,True,formal,science_area_and_course_series,STA,A&S catalogue,200
+STA237H1,687,1,5,569,"Probability, Statistics and Data Analysis I",STA,https://artsci.calendar.utoronto.ca/course/sta237h1,True,formal,science_area_and_course_series,STA,A&S catalogue,200
+STA247H1,689,1,5,570,Probability with Computer Applications,STA,https://artsci.calendar.utoronto.ca/course/sta247h1,True,formal,science_area_and_course_series,STA,A&S catalogue,200
+STA257H1,692,1,5,571,Probability and Statistics I,STA,https://artsci.calendar.utoronto.ca/course/sta257h1,True,formal,science_area_and_course_series,STA,A&S catalogue,200
+STA238H1,688,1,6,577,"Probability, Statistics and Data Analysis II",STA,https://artsci.calendar.utoronto.ca/course/sta238h1,True,formal,science_area_and_course_series,STA,A&S catalogue,200
+STA248H1,690,1,6,578,Statistics for Computer Scientists,STA,https://artsci.calendar.utoronto.ca/course/sta248h1,True,formal,science_area_and_course_series,STA,A&S catalogue,200
+STA255H1,691,1,6,659,Statistical Theory,STA,https://artsci.calendar.utoronto.ca/course/sta255h1,True,formal,science_area_and_course_series,STA,A&S catalogue,200
+STA261H1,693,1,6,579,Probability and Statistics II,STA,https://artsci.calendar.utoronto.ca/course/sta261h1,True,formal,science_area_and_course_series,STA,A&S catalogue,200
+STA302H1,696,1,7,690,Methods of Data Analysis I,STA,https://artsci.calendar.utoronto.ca/course/sta302h1,True,formal,science_area_and_course_series,STA,A&S catalogue,300
+STA347H1,702,1,7,701,Probability,STA,https://artsci.calendar.utoronto.ca/course/sta347h1,True,formal,science_area_and_course_series,STA,A&S catalogue,300
+STA355H1,703,1,7,704,Theory of Statistical Practice,STA,https://artsci.calendar.utoronto.ca/course/sta355h1,True,formal,science_area_and_course_series,STA,A&S catalogue,300
+STA303H1,697,1,8,692,Methods of Data Analysis II,STA,https://artsci.calendar.utoronto.ca/course/sta303h1,True,formal,science_area_and_course_series,STA,A&S catalogue,300
+STA304H1,698,1,8,693,"Surveys, Sampling and Observational Data",STA,https://artsci.calendar.utoronto.ca/course/sta304h1,True,formal,science_area_and_course_series,STA,A&S catalogue,300
+STA305H1,699,1,8,694,Design and Analysis of Experiments,STA,https://artsci.calendar.utoronto.ca/course/sta305h1,True,formal,science_area_and_course_series,STA,A&S catalogue,300
+STA314H1,701,1,8,696,Statistical Methods for Machine Learning I,STA,https://artsci.calendar.utoronto.ca/course/sta314h1,True,formal,science_area_and_course_series,STA,A&S catalogue,300
+STA357H1,704,1,8,705,Theoretical Probability,STA,https://artsci.calendar.utoronto.ca/course/sta357h1,True,formal,science_area_and_course_series,STA,A&S catalogue,300
+STA452H1,712,1,8,713,Mathematical Statistics I,STA,https://artsci.calendar.utoronto.ca/course/sta452h1,True,formal,science_area_and_course_series,STA,A&S catalogue,400
+STA272H1,694,1,9,689,Statistical Models for Data Science,STA,https://artsci.calendar.utoronto.ca/course/sta272h1,True,formal,science_area_and_course_series,STA,A&S catalogue,200
+STA313H1,700,1,9,695,Data Visualization,STA,https://artsci.calendar.utoronto.ca/course/sta313h1,True,formal,science_area_and_course_series,STA,A&S catalogue,300
+STA365H1,705,1,9,706,Applied Bayesian Statistics,STA,https://artsci.calendar.utoronto.ca/course/sta365h1,True,formal,science_area_and_course_series,STA,A&S catalogue,300
+STA410H1,706,1,9,707,Statistical Computation,STA,https://artsci.calendar.utoronto.ca/course/sta410h1,True,formal,science_area_and_course_series,STA,A&S catalogue,400
+STA414H1,707,1,9,708,Statistical Methods for Machine Learning II,STA,https://artsci.calendar.utoronto.ca/course/sta414h1,True,formal,science_area_and_course_series,STA,A&S catalogue,400
+STA422H1,708,1,9,709,Theory of Statistical Inference,STA,https://artsci.calendar.utoronto.ca/course/sta422h1,True,formal,science_area_and_course_series,STA,A&S catalogue,400
+STA437H1,709,1,9,710,Methods for Multivariate Data,STA,https://artsci.calendar.utoronto.ca/course/sta437h1,True,formal,science_area_and_course_series,STA,A&S catalogue,400
+STA442H1,710,1,9,711,Methods of Applied Statistics,STA,https://artsci.calendar.utoronto.ca/course/sta442h1,True,formal,science_area_and_course_series,STA,A&S catalogue,400
+STA447H1,711,1,9,712,Stochastic Processes,STA,https://artsci.calendar.utoronto.ca/course/sta447h1,True,formal,science_area_and_course_series,STA,A&S catalogue,400
+STA453H1,713,1,9,714,Mathematical Statistics II,STA,https://artsci.calendar.utoronto.ca/course/sta453h1,True,formal,science_area_and_course_series,STA,A&S catalogue,400
+STA457H1,714,1,9,715,Time Series Analysis,STA,https://artsci.calendar.utoronto.ca/course/sta457h1,True,formal,science_area_and_course_series,STA,A&S catalogue,400
+STA465H1,715,1,9,716,Spatial Data Analysis,STA,https://artsci.calendar.utoronto.ca/course/sta465h1,True,formal,science_area_and_course_series,STA,A&S catalogue,400
+STA480H1,716,1,9,717,Fundamentals of Statistical Genetics,STA,https://artsci.calendar.utoronto.ca/course/sta480h1,True,formal,science_area_and_course_series,STA,A&S catalogue,400
+STA490Y1,717,1,9,718,"Statistical Consultation, Communication, and Collaboration",STA,https://artsci.calendar.utoronto.ca/course/sta490y1,True,formal,science_area_and_course_series,STA,A&S catalogue,400

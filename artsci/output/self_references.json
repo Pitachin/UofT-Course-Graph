@@ -1,0 +1,439 @@
+[
+  {
+    "source": "BCH210H1",
+    "target": "BCH210H1",
+    "field": "prereq",
+    "literal": "BCH210H1",
+    "start": 157,
+    "end": 165,
+    "role": "unresolved",
+    "scope": "inside_artsci",
+    "source_catalogues": [
+      "artsci"
+    ],
+    "urls": [
+      "https://artsci.calendar.utoronto.ca/course/BCH210H1"
+    ],
+    "detail_evidence": null,
+    "possible_current_codes": [],
+    "relation_confirmed": false,
+    "included": false,
+    "page": "https://artsci.calendar.utoronto.ca/search-courses?page=9",
+    "prior_status": "in_catalogue",
+    "clause": null
+  },
+  {
+    "source": "BCH210H1",
+    "target": "BCH210H1",
+    "field": "prereq",
+    "literal": "BCH210H1",
+    "start": 241,
+    "end": 249,
+    "role": "unresolved",
+    "scope": "inside_artsci",
+    "source_catalogues": [
+      "artsci"
+    ],
+    "urls": [
+      "https://artsci.calendar.utoronto.ca/course/BCH210H1"
+    ],
+    "detail_evidence": null,
+    "possible_current_codes": [],
+    "relation_confirmed": false,
+    "included": false,
+    "page": "https://artsci.calendar.utoronto.ca/search-courses?page=9",
+    "prior_status": "in_catalogue",
+    "clause": null
+  },
+  {
+    "source": "BCH210H1",
+    "target": "BCH210H1",
+    "field": "prereq",
+    "literal": "BCH210H1",
+    "start": 443,
+    "end": 451,
+    "role": "unresolved",
+    "scope": "inside_artsci",
+    "source_catalogues": [
+      "artsci"
+    ],
+    "urls": [
+      "https://artsci.calendar.utoronto.ca/course/BCH210H1"
+    ],
+    "detail_evidence": null,
+    "possible_current_codes": [],
+    "relation_confirmed": false,
+    "included": false,
+    "page": "https://artsci.calendar.utoronto.ca/search-courses?page=9",
+    "prior_status": "in_catalogue",
+    "clause": null
+  },
+  {
+    "source": "BCH210H1",
+    "target": "BCH210H1",
+    "field": "prereq",
+    "literal": "BCH210H1",
+    "start": 587,
+    "end": 595,
+    "role": "unresolved",
+    "scope": "inside_artsci",
+    "source_catalogues": [
+      "artsci"
+    ],
+    "urls": [
+      "https://artsci.calendar.utoronto.ca/course/BCH210H1"
+    ],
+    "detail_evidence": null,
+    "possible_current_codes": [],
+    "relation_confirmed": false,
+    "included": false,
+    "page": "https://artsci.calendar.utoronto.ca/search-courses?page=9",
+    "prior_status": "in_catalogue",
+    "clause": null
+  },
+  {
+    "source": "CSB397Y0",
+    "target": "CSB397Y0",
+    "field": "prereq",
+    "literal": "CSB397Y0",
+    "start": 77,
+    "end": 85,
+    "role": "unresolved",
+    "scope": "inside_artsci",
+    "source_catalogues": [
+      "artsci"
+    ],
+    "urls": [
+      "https://artsci.calendar.utoronto.ca/course/CSB397Y0"
+    ],
+    "detail_evidence": null,
+    "possible_current_codes": [],
+    "relation_confirmed": false,
+    "included": false,
+    "page": "https://artsci.calendar.utoronto.ca/search-courses?page=30",
+    "prior_status": "in_catalogue",
+    "clause": null
+  },
+  {
+    "source": "CSC240H1",
+    "target": "CSC240H1",
+    "field": "prereq",
+    "literal": "CSC240H1",
+    "start": 231,
+    "end": 239,
+    "role": "unresolved",
+    "scope": "inside_artsci",
+    "source_catalogues": [
+      "artsci"
+    ],
+    "urls": [
+      "https://artsci.calendar.utoronto.ca/course/CSC240H1"
+    ],
+    "detail_evidence": null,
+    "possible_current_codes": [],
+    "relation_confirmed": false,
+    "included": false,
+    "page": "https://artsci.calendar.utoronto.ca/search-courses?page=32",
+    "prior_status": "in_catalogue",
+    "clause": null
+  },
+  {
+    "source": "CSC265H1",
+    "target": "CSC265H1",
+    "field": "prereq",
+    "literal": "CSC265H1",
+    "start": 302,
+    "end": 310,
+    "role": "unresolved",
+    "scope": "inside_artsci",
+    "source_catalogues": [
+      "artsci"
+    ],
+    "urls": [
+      "https://artsci.calendar.utoronto.ca/course/CSC265H1"
+    ],
+    "detail_evidence": null,
+    "possible_current_codes": [],
+    "relation_confirmed": false,
+    "included": false,
+    "page": "https://artsci.calendar.utoronto.ca/search-courses?page=32",
+    "prior_status": "in_catalogue",
+    "clause": null
+  },
+  {
+    "source": "CSC265H1",
+    "target": "CSC265H1",
+    "field": "prereq",
+    "literal": "CSC265H1",
+    "start": 620,
+    "end": 628,
+    "role": "unresolved",
+    "scope": "inside_artsci",
+    "source_catalogues": [
+      "artsci"
+    ],
+    "urls": [
+      "https://artsci.calendar.utoronto.ca/course/CSC265H1"
+    ],
+    "detail_evidence": null,
+    "possible_current_codes": [],
+    "relation_confirmed": false,
+    "included": false,
+    "page": "https://artsci.calendar.utoronto.ca/search-courses?page=32",
+    "prior_status": "in_catalogue",
+    "clause": null
+  },
+  {
+    "source": "ENV440H1",
+    "target": "ENV440H1",
+    "field": "prereq",
+    "literal": "ENV440H1",
+    "start": 96,
+    "end": 104,
+    "role": "unresolved",
+    "scope": "inside_artsci",
+    "source_catalogues": [
+      "artsci"
+    ],
+    "urls": [
+      "https://artsci.calendar.utoronto.ca/course/ENV440H1"
+    ],
+    "detail_evidence": null,
+    "possible_current_codes": [],
+    "relation_confirmed": false,
+    "included": false,
+    "page": "https://artsci.calendar.utoronto.ca/search-courses?page=57",
+    "prior_status": "in_catalogue",
+    "clause": null
+  },
+  {
+    "source": "FSL102H1",
+    "target": "FSL102H1",
+    "field": "prereq",
+    "literal": "FSL102H1",
+    "start": 25,
+    "end": 33,
+    "role": "unresolved",
+    "scope": "inside_artsci",
+    "source_catalogues": [
+      "artsci"
+    ],
+    "urls": [
+      "https://artsci.calendar.utoronto.ca/course/FSL102H1"
+    ],
+    "detail_evidence": null,
+    "possible_current_codes": [],
+    "relation_confirmed": false,
+    "included": false,
+    "page": "https://artsci.calendar.utoronto.ca/search-courses?page=69",
+    "prior_status": "in_catalogue",
+    "clause": null
+  },
+  {
+    "source": "FSL120H1",
+    "target": "FSL120H1",
+    "field": "prereq",
+    "literal": "FSL120H1",
+    "start": 25,
+    "end": 33,
+    "role": "unresolved",
+    "scope": "inside_artsci",
+    "source_catalogues": [
+      "artsci"
+    ],
+    "urls": [
+      "https://artsci.calendar.utoronto.ca/course/FSL120H1"
+    ],
+    "detail_evidence": null,
+    "possible_current_codes": [],
+    "relation_confirmed": false,
+    "included": false,
+    "page": "https://artsci.calendar.utoronto.ca/search-courses?page=69",
+    "prior_status": "in_catalogue",
+    "clause": null
+  },
+  {
+    "source": "FSL122H1",
+    "target": "FSL122H1",
+    "field": "prereq",
+    "literal": "FSL122H1",
+    "start": 25,
+    "end": 33,
+    "role": "unresolved",
+    "scope": "inside_artsci",
+    "source_catalogues": [
+      "artsci"
+    ],
+    "urls": [
+      "https://artsci.calendar.utoronto.ca/course/FSL122H1"
+    ],
+    "detail_evidence": null,
+    "possible_current_codes": [],
+    "relation_confirmed": false,
+    "included": false,
+    "page": "https://artsci.calendar.utoronto.ca/search-courses?page=69",
+    "prior_status": "in_catalogue",
+    "clause": null
+  },
+  {
+    "source": "FSL220H1",
+    "target": "FSL220H1",
+    "field": "prereq",
+    "literal": "FSL220H1",
+    "start": 36,
+    "end": 44,
+    "role": "unresolved",
+    "scope": "inside_artsci",
+    "source_catalogues": [
+      "artsci"
+    ],
+    "urls": [
+      "https://artsci.calendar.utoronto.ca/course/FSL220H1"
+    ],
+    "detail_evidence": null,
+    "possible_current_codes": [],
+    "relation_confirmed": false,
+    "included": false,
+    "page": "https://artsci.calendar.utoronto.ca/search-courses?page=69",
+    "prior_status": "in_catalogue",
+    "clause": null
+  },
+  {
+    "source": "FSL222H1",
+    "target": "FSL222H1",
+    "field": "prereq",
+    "literal": "FSL222H1",
+    "start": 25,
+    "end": 33,
+    "role": "unresolved",
+    "scope": "inside_artsci",
+    "source_catalogues": [
+      "artsci"
+    ],
+    "urls": [
+      "https://artsci.calendar.utoronto.ca/course/FSL222H1"
+    ],
+    "detail_evidence": null,
+    "possible_current_codes": [],
+    "relation_confirmed": false,
+    "included": false,
+    "page": "https://artsci.calendar.utoronto.ca/search-courses?page=69",
+    "prior_status": "in_catalogue",
+    "clause": null
+  },
+  {
+    "source": "FSL320H1",
+    "target": "FSL320H1",
+    "field": "prereq",
+    "literal": "FSL320H1",
+    "start": 36,
+    "end": 44,
+    "role": "unresolved",
+    "scope": "inside_artsci",
+    "source_catalogues": [
+      "artsci"
+    ],
+    "urls": [
+      "https://artsci.calendar.utoronto.ca/course/FSL320H1"
+    ],
+    "detail_evidence": null,
+    "possible_current_codes": [],
+    "relation_confirmed": false,
+    "included": false,
+    "page": "https://artsci.calendar.utoronto.ca/search-courses?page=69",
+    "prior_status": "in_catalogue",
+    "clause": null
+  },
+  {
+    "source": "FSL322H1",
+    "target": "FSL322H1",
+    "field": "prereq",
+    "literal": "FSL322H1",
+    "start": 25,
+    "end": 33,
+    "role": "unresolved",
+    "scope": "inside_artsci",
+    "source_catalogues": [
+      "artsci"
+    ],
+    "urls": [
+      "https://artsci.calendar.utoronto.ca/course/FSL322H1"
+    ],
+    "detail_evidence": null,
+    "possible_current_codes": [],
+    "relation_confirmed": false,
+    "included": false,
+    "page": "https://artsci.calendar.utoronto.ca/search-courses?page=69",
+    "prior_status": "in_catalogue",
+    "clause": null
+  },
+  {
+    "source": "FSL420H1",
+    "target": "FSL420H1",
+    "field": "prereq",
+    "literal": "FSL420H1",
+    "start": 36,
+    "end": 44,
+    "role": "unresolved",
+    "scope": "inside_artsci",
+    "source_catalogues": [
+      "artsci"
+    ],
+    "urls": [
+      "https://artsci.calendar.utoronto.ca/course/FSL420H1"
+    ],
+    "detail_evidence": null,
+    "possible_current_codes": [],
+    "relation_confirmed": false,
+    "included": false,
+    "page": "https://artsci.calendar.utoronto.ca/search-courses?page=69",
+    "prior_status": "in_catalogue",
+    "clause": null
+  },
+  {
+    "source": "MUN368H1",
+    "target": "MUN368H1",
+    "field": "prereq",
+    "literal": "MUN368H1",
+    "start": 110,
+    "end": 118,
+    "role": "unresolved",
+    "scope": "inside_artsci",
+    "source_catalogues": [
+      "artsci"
+    ],
+    "urls": [
+      "https://artsci.calendar.utoronto.ca/course/MUN368H1"
+    ],
+    "detail_evidence": null,
+    "possible_current_codes": [],
+    "relation_confirmed": false,
+    "included": false,
+    "page": "https://artsci.calendar.utoronto.ca/search-courses?page=111",
+    "prior_status": "in_catalogue",
+    "clause": null
+  },
+  {
+    "source": "PHY405H1",
+    "target": "PHY405H1",
+    "field": "prereq",
+    "literal": "PHY405H1",
+    "start": 32,
+    "end": 40,
+    "role": "unresolved",
+    "scope": "inside_artsci",
+    "source_catalogues": [
+      "artsci"
+    ],
+    "urls": [
+      "https://artsci.calendar.utoronto.ca/course/PHY405H1"
+    ],
+    "detail_evidence": null,
+    "possible_current_codes": [],
+    "relation_confirmed": false,
+    "included": false,
+    "page": "https://artsci.calendar.utoronto.ca/search-courses?page=131",
+    "prior_status": "in_catalogue",
+    "clause": null
+  }
+]

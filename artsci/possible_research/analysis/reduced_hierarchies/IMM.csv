@@ -1,0 +1,15 @@
+code,block,block_size,stratum,block_order,title,subject_code,url,in_lcc,area,campus,level
+IMM340H1,1105,1,7,789,Fundamental Immunology,IMM,https://artsci.calendar.utoronto.ca/course/imm340h1,True,IMM,A&S catalogue,300
+IMM341H1,1106,1,7,790,Fundamental Immunology (Advanced),IMM,https://artsci.calendar.utoronto.ca/course/imm341h1,True,IMM,A&S catalogue,300
+IMM250H1,1104,1,8,788,The Immune System and Infectious Disease,IMM,https://artsci.calendar.utoronto.ca/course/imm250h1,True,IMM,A&S catalogue,200
+IMM350H1,1107,1,8,791,The Immune System in Action,IMM,https://artsci.calendar.utoronto.ca/course/imm350h1,True,IMM,A&S catalogue,300
+IMM351H1,1108,1,8,792,The Immune System in Action (Advanced),IMM,https://artsci.calendar.utoronto.ca/course/imm351h1,True,IMM,A&S catalogue,300
+IMM360H1,1109,1,9,1841,Scientific Methods and Research in Immunology,IMM,https://artsci.calendar.utoronto.ca/course/imm360h1,True,IMM,A&S catalogue,300
+IMM385Y1,1110,1,9,793,Special Research Project in Immunology,IMM,https://artsci.calendar.utoronto.ca/course/imm385y1,True,IMM,A&S catalogue,300
+IMM428H1,1111,1,9,1501,Molecular Immunology,IMM,https://artsci.calendar.utoronto.ca/course/imm428h1,True,IMM,A&S catalogue,400
+IMM429H1,1112,1,9,794,Developmental Immunology,IMM,https://artsci.calendar.utoronto.ca/course/imm429h1,True,IMM,A&S catalogue,400
+IMM430H1,1113,1,9,795,Clinical Immunology,IMM,https://artsci.calendar.utoronto.ca/course/imm430h1,True,IMM,A&S catalogue,400
+IMM431H1,1114,1,9,796,Immunotherapy,IMM,https://artsci.calendar.utoronto.ca/course/imm431h1,True,IMM,A&S catalogue,400
+IMM432H1,1115,1,9,797,Mechanisms of Autoimmune Diseases,IMM,https://artsci.calendar.utoronto.ca/course/imm432h1,True,IMM,A&S catalogue,400
+IMM433H1,1116,1,9,798,Neuroimmunology,IMM,https://artsci.calendar.utoronto.ca/course/imm433h1,True,IMM,A&S catalogue,400
+IMM435H1,1117,1,9,799,Practical Immunology,IMM,https://artsci.calendar.utoronto.ca/course/imm435h1,True,IMM,A&S catalogue,400

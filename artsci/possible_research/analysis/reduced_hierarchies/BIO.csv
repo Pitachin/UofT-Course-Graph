@@ -1,0 +1,10 @@
+code,block,block_size,stratum,block_order,title,subject_code,url,in_lcc,area,campus,level
+BIO120H1,157,1,3,90,Adaptation and Biodiversity,BIO,https://artsci.calendar.utoronto.ca/course/bio120h1,True,BIO,A&S catalogue,100
+BIO130H1,158,1,3,91,Molecular and Cell Biology,BIO,https://artsci.calendar.utoronto.ca/course/bio130h1,True,BIO,A&S catalogue,100
+BIO230H1,160,1,5,133,From Genes to Organisms,BIO,https://artsci.calendar.utoronto.ca/course/bio230h1,True,BIO,A&S catalogue,200
+BIO255H1,162,1,5,97,From Genes to Organisms with Advanced Laboratory,BIO,https://artsci.calendar.utoronto.ca/course/bio255h1,True,BIO,A&S catalogue,200
+BIO270H1,164,1,5,98,Animal Physiology I,BIO,https://artsci.calendar.utoronto.ca/course/bio270h1,True,BIO,A&S catalogue,200
+BIO260H1,163,1,6,135,Concepts in Genetics,BIO,https://artsci.calendar.utoronto.ca/course/bio260h1,True,BIO,A&S catalogue,200
+BIO271H1,165,1,6,99,Animal Physiology II,BIO,https://artsci.calendar.utoronto.ca/course/bio271h1,True,BIO,A&S catalogue,200
+BIO220H1,159,1,7,95,From Genomes to Ecosystems in a Changing World,BIO,https://artsci.calendar.utoronto.ca/course/bio220h1,True,BIO,A&S catalogue,200
+BIO251H1,161,1,9,96,"Form, Function and Development in Plants",BIO,https://artsci.calendar.utoronto.ca/course/bio251h1,True,BIO,A&S catalogue,200

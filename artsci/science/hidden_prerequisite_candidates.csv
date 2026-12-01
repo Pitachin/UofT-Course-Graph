@@ -1,0 +1,631 @@
+source,target,area,lower_stratum,upper_stratum,shared_title_terms,source_title,target_title
+ACT349H1,ACT352H1,ACT,8,9,actuarial,Corporate Finance for Actuarial Science,Statistical Methods for Actuarial Loss Models
+ACT350H1,ACT352H1,ACT,8,9,actuarial,Applied Probability for Actuarial Science,Statistical Methods for Actuarial Loss Models
+ACT349H1,ACT370H1,ACT,8,9,actuarial | science,Corporate Finance for Actuarial Science,Financial Principles for Actuarial Science II
+ACT350H1,ACT370H1,ACT,8,9,actuarial | science,Applied Probability for Actuarial Science,Financial Principles for Actuarial Science II
+ACT349H1,ACT460H1,ACT,8,9,finance,Corporate Finance for Actuarial Science,Stochastic Methods for Finance
+ACT371H1,ACT466H1,ACT,8,9,casualty | insurance | property,Reserving Methods For Property & Casualty Insurance,Advanced Statistical Modeling in Property & Casualty Insurance
+ACT350H1,ACT473H1,ACT,8,9,actuarial,Applied Probability for Actuarial Science,Issues In Actuarial Practice
+ACT371H1,ACT475H1,ACT,8,9,insurance,Reserving Methods For Property & Casualty Insurance,Insurance Products and Regulation with AXIS
+ANA300Y1,ANA301H1,ANA,7,8,human,Human Anatomy and Histology,Human Embryology
+BCB330Y1,BCB410H1,BCB,8,9,bioinformatics,Special Project in Bioinformatics and Computational Biology,Applied Bioinformatics
+BCH242Y1,BCH311H1,BCH,6,7,biochemistry,Introduction to Biochemistry,Biochemistry II: Nucleic Acids and Biological Information Flow
+BCH377H1,BCH370H1,BCH,7,8,laboratory,Biochemistry Laboratory I,Laboratory Course in Biochemical Techniques
+BCH378H1,BCH374Y1,BCH,8,9,biochemistry,Biochemistry Laboratory II,Research Project in Biochemistry
+BCH210H1,BCH377H1,BCH,6,7,biochemistry,"Biochemistry I: Proteins, Lipids and Metabolism",Biochemistry Laboratory I
+BCH311H1,BCH378H1,BCH,7,8,biochemistry,Biochemistry II: Nucleic Acids and Biological Information Flow,Biochemistry Laboratory II
+BCH340H1,BCH422H1,BCH,8,9,function | proteins | structure,Proteins: From Structure to Function,"Membrane Proteins: Structure, and Function"
+BCH340H1,BCH445H1,BCH,8,9,function,Proteins: From Structure to Function,Organelles in Cell Function and Death
+BCH340H1,BCH448H1,BCH,8,9,function | structure,Proteins: From Structure to Function,Structure and Function of the Nucleus
+BCH378H1,BCH449H1,BCH,8,9,biochemistry,Biochemistry Laboratory II,Medical Biochemistry
+BCH378H1,BCH473Y1,BCH,8,9,biochemistry,Biochemistry Laboratory II,Advanced Research Project in Biochemistry
+BCH370H1,BCH478H1,BCH,8,9,laboratory,Laboratory Course in Biochemical Techniques,Advanced Biochemistry Laboratory
+BCH378H1,BCH478H1,BCH,8,9,biochemistry | laboratory,Biochemistry Laboratory II,Advanced Biochemistry Laboratory
+CHM135H1,CHM151Y1,CHM,1,2,chemistry,Chemistry: Physical Principles,Chemistry: The Molecular Science
+CHM237H1,CHM210H1,CHM,7,8,chemistry,Introductory Inorganic Chemistry II,Chemistry of Environmental Change
+CHM247H1,CHM210H1,CHM,7,8,chemistry,Introductory Organic Chemistry II,Chemistry of Environmental Change
+CHM249H1,CHM210H1,CHM,7,8,chemistry,Organic Chemistry,Chemistry of Environmental Change
+CHM237H1,CHM217H1,CHM,7,8,chemistry,Introductory Inorganic Chemistry II,Introduction to Analytical Chemistry
+CHM247H1,CHM217H1,CHM,7,8,chemistry,Introductory Organic Chemistry II,Introduction to Analytical Chemistry
+CHM249H1,CHM217H1,CHM,7,8,chemistry,Organic Chemistry,Introduction to Analytical Chemistry
+CHM210H1,CHM229H1,CHM,8,9,chemistry,Chemistry of Environmental Change,Data Analysis in Chemistry
+CHM217H1,CHM229H1,CHM,8,9,chemistry,Introduction to Analytical Chemistry,Data Analysis in Chemistry
+CHM328H1,CHM229H1,CHM,8,9,chemistry,Modern Physical Chemistry,Data Analysis in Chemistry
+CHM338H1,CHM229H1,CHM,8,9,chemistry,Intermediate Inorganic Chemistry,Data Analysis in Chemistry
+CHM342H1,CHM229H1,CHM,8,9,chemistry,"Synthetic Organic Chemistry: Fundamental Principles, Methods and Applications in Pharmaceutical and Natural Product Synthesis",Data Analysis in Chemistry
+CHM347H1,CHM229H1,CHM,8,9,chemistry,Organic Chemistry of Biological Compounds,Data Analysis in Chemistry
+CHM355H1,CHM229H1,CHM,8,9,chemistry,Introduction to Inorganic and Polymer Materials Chemistry,Data Analysis in Chemistry
+CHM236H1,CHM247H1,CHM,6,7,chemistry | introductory,Introductory Inorganic Chemistry I,Introductory Organic Chemistry II
+CHM236H1,CHM249H1,CHM,6,7,chemistry,Introductory Inorganic Chemistry I,Organic Chemistry
+CHM210H1,CHM295H1,CHM,8,9,chemistry,Chemistry of Environmental Change,Research Experience in Chemistry
+CHM217H1,CHM295H1,CHM,8,9,chemistry,Introduction to Analytical Chemistry,Research Experience in Chemistry
+CHM328H1,CHM295H1,CHM,8,9,chemistry,Modern Physical Chemistry,Research Experience in Chemistry
+CHM338H1,CHM295H1,CHM,8,9,chemistry,Intermediate Inorganic Chemistry,Research Experience in Chemistry
+CHM342H1,CHM295H1,CHM,8,9,chemistry,"Synthetic Organic Chemistry: Fundamental Principles, Methods and Applications in Pharmaceutical and Natural Product Synthesis",Research Experience in Chemistry
+CHM347H1,CHM295H1,CHM,8,9,chemistry,Organic Chemistry of Biological Compounds,Research Experience in Chemistry
+CHM355H1,CHM295H1,CHM,8,9,chemistry,Introduction to Inorganic and Polymer Materials Chemistry,Research Experience in Chemistry
+CHM247H1,CHM310H1,CHM,7,8,organic,Introductory Organic Chemistry II,Environmental Fate and Toxicity of Organic Contaminants
+CHM249H1,CHM310H1,CHM,7,8,organic,Organic Chemistry,Environmental Fate and Toxicity of Organic Contaminants
+CHM237H1,CHM326H1,CHM,7,8,introductory,Introductory Inorganic Chemistry II,Introductory Quantum Mechanics and Spectroscopy
+CHM247H1,CHM326H1,CHM,7,8,introductory,Introductory Organic Chemistry II,Introductory Quantum Mechanics and Spectroscopy
+CHM237H1,CHM328H1,CHM,7,8,chemistry,Introductory Inorganic Chemistry II,Modern Physical Chemistry
+CHM247H1,CHM328H1,CHM,7,8,chemistry,Introductory Organic Chemistry II,Modern Physical Chemistry
+CHM249H1,CHM328H1,CHM,7,8,chemistry,Organic Chemistry,Modern Physical Chemistry
+CHM247H1,CHM338H1,CHM,7,8,chemistry,Introductory Organic Chemistry II,Intermediate Inorganic Chemistry
+CHM249H1,CHM338H1,CHM,7,8,chemistry,Organic Chemistry,Intermediate Inorganic Chemistry
+CHM237H1,CHM342H1,CHM,7,8,chemistry,Introductory Inorganic Chemistry II,"Synthetic Organic Chemistry: Fundamental Principles, Methods and Applications in Pharmaceutical and Natural Product Synthesis"
+CHM237H1,CHM347H1,CHM,7,8,chemistry,Introductory Inorganic Chemistry II,Organic Chemistry of Biological Compounds
+CHM210H1,CHM379H1,CHM,8,9,chemistry,Chemistry of Environmental Change,Biomolecular Chemistry
+CHM217H1,CHM379H1,CHM,8,9,chemistry,Introduction to Analytical Chemistry,Biomolecular Chemistry
+CHM328H1,CHM379H1,CHM,8,9,chemistry,Modern Physical Chemistry,Biomolecular Chemistry
+CHM338H1,CHM379H1,CHM,8,9,chemistry,Intermediate Inorganic Chemistry,Biomolecular Chemistry
+CHM342H1,CHM379H1,CHM,8,9,chemistry,"Synthetic Organic Chemistry: Fundamental Principles, Methods and Applications in Pharmaceutical and Natural Product Synthesis",Biomolecular Chemistry
+CHM355H1,CHM379H1,CHM,8,9,chemistry,Introduction to Inorganic and Polymer Materials Chemistry,Biomolecular Chemistry
+CHM328H1,CHM410H1,CHM,8,9,chemistry,Modern Physical Chemistry,Analytical Environmental Chemistry
+CHM338H1,CHM410H1,CHM,8,9,chemistry,Intermediate Inorganic Chemistry,Analytical Environmental Chemistry
+CHM342H1,CHM410H1,CHM,8,9,chemistry,"Synthetic Organic Chemistry: Fundamental Principles, Methods and Applications in Pharmaceutical and Natural Product Synthesis",Analytical Environmental Chemistry
+CHM347H1,CHM410H1,CHM,8,9,chemistry,Organic Chemistry of Biological Compounds,Analytical Environmental Chemistry
+CHM355H1,CHM410H1,CHM,8,9,chemistry,Introduction to Inorganic and Polymer Materials Chemistry,Analytical Environmental Chemistry
+CHM217H1,CHM415H1,CHM,8,9,chemistry,Introduction to Analytical Chemistry,Topics in Atmospheric Chemistry
+CHM328H1,CHM415H1,CHM,8,9,chemistry,Modern Physical Chemistry,Topics in Atmospheric Chemistry
+CHM338H1,CHM415H1,CHM,8,9,chemistry,Intermediate Inorganic Chemistry,Topics in Atmospheric Chemistry
+CHM342H1,CHM415H1,CHM,8,9,chemistry,"Synthetic Organic Chemistry: Fundamental Principles, Methods and Applications in Pharmaceutical and Natural Product Synthesis",Topics in Atmospheric Chemistry
+CHM347H1,CHM415H1,CHM,8,9,chemistry,Organic Chemistry of Biological Compounds,Topics in Atmospheric Chemistry
+CHM355H1,CHM415H1,CHM,8,9,chemistry,Introduction to Inorganic and Polymer Materials Chemistry,Topics in Atmospheric Chemistry
+CHM210H1,CHM432H1,CHM,8,9,chemistry,Chemistry of Environmental Change,Organometallic Chemistry and Catalysis
+CHM217H1,CHM432H1,CHM,8,9,chemistry,Introduction to Analytical Chemistry,Organometallic Chemistry and Catalysis
+CHM328H1,CHM432H1,CHM,8,9,chemistry,Modern Physical Chemistry,Organometallic Chemistry and Catalysis
+CHM342H1,CHM432H1,CHM,8,9,chemistry,"Synthetic Organic Chemistry: Fundamental Principles, Methods and Applications in Pharmaceutical and Natural Product Synthesis",Organometallic Chemistry and Catalysis
+CHM347H1,CHM432H1,CHM,8,9,chemistry,Organic Chemistry of Biological Compounds,Organometallic Chemistry and Catalysis
+CHM355H1,CHM432H1,CHM,8,9,chemistry,Introduction to Inorganic and Polymer Materials Chemistry,Organometallic Chemistry and Catalysis
+CHM210H1,CHM437H1,CHM,8,9,chemistry,Chemistry of Environmental Change,Bioinorganic Chemistry
+CHM217H1,CHM437H1,CHM,8,9,chemistry,Introduction to Analytical Chemistry,Bioinorganic Chemistry
+CHM328H1,CHM437H1,CHM,8,9,chemistry,Modern Physical Chemistry,Bioinorganic Chemistry
+CHM338H1,CHM437H1,CHM,8,9,chemistry,Intermediate Inorganic Chemistry,Bioinorganic Chemistry
+CHM342H1,CHM437H1,CHM,8,9,chemistry,"Synthetic Organic Chemistry: Fundamental Principles, Methods and Applications in Pharmaceutical and Natural Product Synthesis",Bioinorganic Chemistry
+CHM347H1,CHM437H1,CHM,8,9,chemistry,Organic Chemistry of Biological Compounds,Bioinorganic Chemistry
+CHM355H1,CHM437H1,CHM,8,9,chemistry,Introduction to Inorganic and Polymer Materials Chemistry,Bioinorganic Chemistry
+CHM210H1,CHM440H1,CHM,8,9,chemistry,Chemistry of Environmental Change,Advanced Synthetic Organic Chemistry: Synthetic Methods and Applications from the Pharmaceutical and Biotech Sectors
+CHM217H1,CHM440H1,CHM,8,9,chemistry,Introduction to Analytical Chemistry,Advanced Synthetic Organic Chemistry: Synthetic Methods and Applications from the Pharmaceutical and Biotech Sectors
+CHM310H1,CHM440H1,CHM,8,9,organic,Environmental Fate and Toxicity of Organic Contaminants,Advanced Synthetic Organic Chemistry: Synthetic Methods and Applications from the Pharmaceutical and Biotech Sectors
+CHM328H1,CHM440H1,CHM,8,9,chemistry,Modern Physical Chemistry,Advanced Synthetic Organic Chemistry: Synthetic Methods and Applications from the Pharmaceutical and Biotech Sectors
+CHM338H1,CHM440H1,CHM,8,9,chemistry,Intermediate Inorganic Chemistry,Advanced Synthetic Organic Chemistry: Synthetic Methods and Applications from the Pharmaceutical and Biotech Sectors
+CHM347H1,CHM440H1,CHM,8,9,chemistry | organic,Organic Chemistry of Biological Compounds,Advanced Synthetic Organic Chemistry: Synthetic Methods and Applications from the Pharmaceutical and Biotech Sectors
+CHM348H1,CHM440H1,CHM,8,9,organic,Organic Reaction Mechanisms,Advanced Synthetic Organic Chemistry: Synthetic Methods and Applications from the Pharmaceutical and Biotech Sectors
+CHM355H1,CHM440H1,CHM,8,9,chemistry,Introduction to Inorganic and Polymer Materials Chemistry,Advanced Synthetic Organic Chemistry: Synthetic Methods and Applications from the Pharmaceutical and Biotech Sectors
+CHM210H1,CHM441H1,CHM,8,9,chemistry,Chemistry of Environmental Change,Spectroscopic Analysis in Organic Chemistry
+CHM217H1,CHM441H1,CHM,8,9,chemistry,Introduction to Analytical Chemistry,Spectroscopic Analysis in Organic Chemistry
+CHM310H1,CHM441H1,CHM,8,9,organic,Environmental Fate and Toxicity of Organic Contaminants,Spectroscopic Analysis in Organic Chemistry
+CHM328H1,CHM441H1,CHM,8,9,chemistry,Modern Physical Chemistry,Spectroscopic Analysis in Organic Chemistry
+CHM338H1,CHM441H1,CHM,8,9,chemistry,Intermediate Inorganic Chemistry,Spectroscopic Analysis in Organic Chemistry
+CHM342H1,CHM441H1,CHM,8,9,chemistry | organic,"Synthetic Organic Chemistry: Fundamental Principles, Methods and Applications in Pharmaceutical and Natural Product Synthesis",Spectroscopic Analysis in Organic Chemistry
+CHM347H1,CHM441H1,CHM,8,9,chemistry | organic,Organic Chemistry of Biological Compounds,Spectroscopic Analysis in Organic Chemistry
+CHM348H1,CHM441H1,CHM,8,9,organic,Organic Reaction Mechanisms,Spectroscopic Analysis in Organic Chemistry
+CHM355H1,CHM441H1,CHM,8,9,chemistry,Introduction to Inorganic and Polymer Materials Chemistry,Spectroscopic Analysis in Organic Chemistry
+CHM210H1,CHM443H1,CHM,8,9,chemistry,Chemistry of Environmental Change,Physical Organic Chemistry
+CHM217H1,CHM443H1,CHM,8,9,chemistry,Introduction to Analytical Chemistry,Physical Organic Chemistry
+CHM310H1,CHM443H1,CHM,8,9,organic,Environmental Fate and Toxicity of Organic Contaminants,Physical Organic Chemistry
+CHM328H1,CHM443H1,CHM,8,9,chemistry | physical,Modern Physical Chemistry,Physical Organic Chemistry
+CHM338H1,CHM443H1,CHM,8,9,chemistry,Intermediate Inorganic Chemistry,Physical Organic Chemistry
+CHM342H1,CHM443H1,CHM,8,9,chemistry | organic,"Synthetic Organic Chemistry: Fundamental Principles, Methods and Applications in Pharmaceutical and Natural Product Synthesis",Physical Organic Chemistry
+CHM343H1,CHM443H1,CHM,8,9,organic,Organic Synthesis Techniques,Physical Organic Chemistry
+CHM347H1,CHM443H1,CHM,8,9,chemistry | organic,Organic Chemistry of Biological Compounds,Physical Organic Chemistry
+CHM355H1,CHM443H1,CHM,8,9,chemistry,Introduction to Inorganic and Polymer Materials Chemistry,Physical Organic Chemistry
+CHM210H1,CHM447H1,CHM,8,9,chemistry,Chemistry of Environmental Change,Bio-organic Chemistry
+CHM217H1,CHM447H1,CHM,8,9,chemistry,Introduction to Analytical Chemistry,Bio-organic Chemistry
+CHM310H1,CHM447H1,CHM,8,9,organic,Environmental Fate and Toxicity of Organic Contaminants,Bio-organic Chemistry
+CHM328H1,CHM447H1,CHM,8,9,chemistry,Modern Physical Chemistry,Bio-organic Chemistry
+CHM338H1,CHM447H1,CHM,8,9,chemistry,Intermediate Inorganic Chemistry,Bio-organic Chemistry
+CHM342H1,CHM447H1,CHM,8,9,chemistry | organic,"Synthetic Organic Chemistry: Fundamental Principles, Methods and Applications in Pharmaceutical and Natural Product Synthesis",Bio-organic Chemistry
+CHM343H1,CHM447H1,CHM,8,9,organic,Organic Synthesis Techniques,Bio-organic Chemistry
+CHM355H1,CHM447H1,CHM,8,9,chemistry,Introduction to Inorganic and Polymer Materials Chemistry,Bio-organic Chemistry
+CHM210H1,CHM455H1,CHM,8,9,chemistry,Chemistry of Environmental Change,Advanced Materials Chemistry
+CHM217H1,CHM455H1,CHM,8,9,chemistry,Introduction to Analytical Chemistry,Advanced Materials Chemistry
+CHM328H1,CHM455H1,CHM,8,9,chemistry,Modern Physical Chemistry,Advanced Materials Chemistry
+CHM342H1,CHM455H1,CHM,8,9,chemistry,"Synthetic Organic Chemistry: Fundamental Principles, Methods and Applications in Pharmaceutical and Natural Product Synthesis",Advanced Materials Chemistry
+CHM347H1,CHM455H1,CHM,8,9,chemistry,Organic Chemistry of Biological Compounds,Advanced Materials Chemistry
+CHM210H1,CHM456H1,CHM,8,9,chemistry,Chemistry of Environmental Change,Organic Materials Chemistry
+CHM217H1,CHM456H1,CHM,8,9,chemistry,Introduction to Analytical Chemistry,Organic Materials Chemistry
+CHM310H1,CHM456H1,CHM,8,9,organic,Environmental Fate and Toxicity of Organic Contaminants,Organic Materials Chemistry
+CHM328H1,CHM456H1,CHM,8,9,chemistry,Modern Physical Chemistry,Organic Materials Chemistry
+CHM338H1,CHM456H1,CHM,8,9,chemistry,Intermediate Inorganic Chemistry,Organic Materials Chemistry
+CHM342H1,CHM456H1,CHM,8,9,chemistry | organic,"Synthetic Organic Chemistry: Fundamental Principles, Methods and Applications in Pharmaceutical and Natural Product Synthesis",Organic Materials Chemistry
+CHM343H1,CHM456H1,CHM,8,9,organic,Organic Synthesis Techniques,Organic Materials Chemistry
+CHM347H1,CHM456H1,CHM,8,9,chemistry | organic,Organic Chemistry of Biological Compounds,Organic Materials Chemistry
+CHM348H1,CHM456H1,CHM,8,9,organic,Organic Reaction Mechanisms,Organic Materials Chemistry
+CHM355H1,CHM456H1,CHM,8,9,chemistry | materials,Introduction to Inorganic and Polymer Materials Chemistry,Organic Materials Chemistry
+CHM210H1,CHM457H1,CHM,8,9,chemistry,Chemistry of Environmental Change,Polymer Chemistry
+CHM217H1,CHM457H1,CHM,8,9,chemistry,Introduction to Analytical Chemistry,Polymer Chemistry
+CHM328H1,CHM457H1,CHM,8,9,chemistry,Modern Physical Chemistry,Polymer Chemistry
+CHM338H1,CHM457H1,CHM,8,9,chemistry,Intermediate Inorganic Chemistry,Polymer Chemistry
+CHM342H1,CHM457H1,CHM,8,9,chemistry,"Synthetic Organic Chemistry: Fundamental Principles, Methods and Applications in Pharmaceutical and Natural Product Synthesis",Polymer Chemistry
+CHM347H1,CHM457H1,CHM,8,9,chemistry,Organic Chemistry of Biological Compounds,Polymer Chemistry
+CHM355H1,CHM457H1,CHM,8,9,chemistry | polymer,Introduction to Inorganic and Polymer Materials Chemistry,Polymer Chemistry
+CHM355H1,CHM458H1,CHM,8,9,materials,Introduction to Inorganic and Polymer Materials Chemistry,"Soft Materials for Life, Energy, and the Environment"
+CHM210H1,CHM479H1,CHM,8,9,chemistry,Chemistry of Environmental Change,Biological Chemistry
+CHM217H1,CHM479H1,CHM,8,9,chemistry,Introduction to Analytical Chemistry,Biological Chemistry
+CHM328H1,CHM479H1,CHM,8,9,chemistry,Modern Physical Chemistry,Biological Chemistry
+CHM338H1,CHM479H1,CHM,8,9,chemistry,Intermediate Inorganic Chemistry,Biological Chemistry
+CHM342H1,CHM479H1,CHM,8,9,chemistry,"Synthetic Organic Chemistry: Fundamental Principles, Methods and Applications in Pharmaceutical and Natural Product Synthesis",Biological Chemistry
+CHM355H1,CHM479H1,CHM,8,9,chemistry,Introduction to Inorganic and Polymer Materials Chemistry,Biological Chemistry
+COG260H1,COG342H1,COG,8,9,mind,"Data, Computation, and the Mind","Issues in Cognitive Science II: Concepts, Theories of Mind, and Cognitive Evolution"
+COG341H1,COG342H1,COG,8,9,cognitive | issues | science,"Issues in Cognitive Science I: Attention, Perception, and Consciousness","Issues in Cognitive Science II: Concepts, Theories of Mind, and Cognitive Evolution"
+COG341H1,COG403H1,COG,8,9,cognitive | science,"Issues in Cognitive Science I: Attention, Perception, and Consciousness",Seminar in Cognitive Science
+CSB280H1,CSB345H1,CSB,8,9,biology,Data Science for Cell and Systems Biology,Introductory Biology of Sleep
+CSB328H1,CSB345H1,CSB,8,9,biology,Animal Developmental Biology,Introductory Biology of Sleep
+CSB329H1,CSB345H1,CSB,8,9,biology,Stem Cell Biology: Developmental Models and Cell-based Therapeutics,Introductory Biology of Sleep
+CSB330H1,CSB345H1,CSB,8,9,biology,Techniques in Molecular and Cell Biology,Introductory Biology of Sleep
+CSB331H1,CSB345H1,CSB,8,9,biology,Advanced Cell Biology,Introductory Biology of Sleep
+CSB350H1,CSB345H1,CSB,8,9,biology,Laboratory in Molecular Plant Biology,Introductory Biology of Sleep
+CSB397Y0,CSB345H1,CSB,8,9,biology,Research Abroad in Cell & Systems Biology,Introductory Biology of Sleep
+CSB325H1,CSB348H1,CSB,8,9,physiology,Endocrine Physiology,Laboratory in Comparative Animal Physiology
+CSB328H1,CSB348H1,CSB,8,9,animal,Animal Developmental Biology,Laboratory in Comparative Animal Physiology
+CSB343H1,CSB348H1,CSB,8,9,animal,Animal Energetics,Laboratory in Comparative Animal Physiology
+CSB350H1,CSB348H1,CSB,8,9,laboratory,Laboratory in Molecular Plant Biology,Laboratory in Comparative Animal Physiology
+CSB340H1,CSB353H1,CSB,8,9,plant,Plant Development,Plant-Microorganism Interactions and Plant Immunity
+CSB350H1,CSB353H1,CSB,8,9,plant,Laboratory in Molecular Plant Biology,Plant-Microorganism Interactions and Plant Immunity
+CSB280H1,CSB360H1,CSB,8,9,biology,Data Science for Cell and Systems Biology,Genetic Foundation of Molecular Biology
+CSB328H1,CSB360H1,CSB,8,9,biology,Animal Developmental Biology,Genetic Foundation of Molecular Biology
+CSB329H1,CSB360H1,CSB,8,9,biology,Stem Cell Biology: Developmental Models and Cell-based Therapeutics,Genetic Foundation of Molecular Biology
+CSB330H1,CSB360H1,CSB,8,9,biology | molecular,Techniques in Molecular and Cell Biology,Genetic Foundation of Molecular Biology
+CSB331H1,CSB360H1,CSB,8,9,biology,Advanced Cell Biology,Genetic Foundation of Molecular Biology
+CSB350H1,CSB360H1,CSB,8,9,biology | molecular,Laboratory in Molecular Plant Biology,Genetic Foundation of Molecular Biology
+CSB397Y0,CSB360H1,CSB,8,9,biology,Research Abroad in Cell & Systems Biology,Genetic Foundation of Molecular Biology
+CSB280H1,CSB428H1,CSB,8,9,cell,Data Science for Cell and Systems Biology,Cytoskeletal Networks of the Cell
+CSB330H1,CSB428H1,CSB,8,9,cell,Techniques in Molecular and Cell Biology,Cytoskeletal Networks of the Cell
+CSB280H1,CSB429H1,CSB,8,9,biology | cell,Data Science for Cell and Systems Biology,Germ Cell Biology
+CSB329H1,CSB429H1,CSB,8,9,biology | cell,Stem Cell Biology: Developmental Models and Cell-based Therapeutics,Germ Cell Biology
+CSB330H1,CSB429H1,CSB,8,9,biology | cell,Techniques in Molecular and Cell Biology,Germ Cell Biology
+CSB331H1,CSB429H1,CSB,8,9,biology | cell,Advanced Cell Biology,Germ Cell Biology
+CSB350H1,CSB429H1,CSB,8,9,biology,Laboratory in Molecular Plant Biology,Germ Cell Biology
+CSB397Y0,CSB429H1,CSB,8,9,biology | cell,Research Abroad in Cell & Systems Biology,Germ Cell Biology
+CSB340H1,CSB431H1,CSB,8,9,development,Plant Development,Evolution and Development: Gastrulation
+CSB280H1,CSB434H1,CSB,8,9,systems,Data Science for Cell and Systems Biology,Advanced Methods in Systems Neuroscience
+CSB397Y0,CSB434H1,CSB,8,9,systems,Research Abroad in Cell & Systems Biology,Advanced Methods in Systems Neuroscience
+CSB280H1,CSB435H1,CSB,8,9,biology | systems,Data Science for Cell and Systems Biology,Regulatory Networks and Systems in Molecular Biology
+CSB328H1,CSB435H1,CSB,8,9,biology,Animal Developmental Biology,Regulatory Networks and Systems in Molecular Biology
+CSB329H1,CSB435H1,CSB,8,9,biology,Stem Cell Biology: Developmental Models and Cell-based Therapeutics,Regulatory Networks and Systems in Molecular Biology
+CSB330H1,CSB435H1,CSB,8,9,biology | molecular,Techniques in Molecular and Cell Biology,Regulatory Networks and Systems in Molecular Biology
+CSB331H1,CSB435H1,CSB,8,9,biology,Advanced Cell Biology,Regulatory Networks and Systems in Molecular Biology
+CSB350H1,CSB435H1,CSB,8,9,biology | molecular,Laboratory in Molecular Plant Biology,Regulatory Networks and Systems in Molecular Biology
+CSB397Y0,CSB435H1,CSB,8,9,biology | systems,Research Abroad in Cell & Systems Biology,Regulatory Networks and Systems in Molecular Biology
+CSB280H1,CSB445H1,CSB,8,9,biology,Data Science for Cell and Systems Biology,Sleep Biology in Health and Disease
+CSB328H1,CSB445H1,CSB,8,9,biology,Animal Developmental Biology,Sleep Biology in Health and Disease
+CSB329H1,CSB445H1,CSB,8,9,biology,Stem Cell Biology: Developmental Models and Cell-based Therapeutics,Sleep Biology in Health and Disease
+CSB330H1,CSB445H1,CSB,8,9,biology,Techniques in Molecular and Cell Biology,Sleep Biology in Health and Disease
+CSB331H1,CSB445H1,CSB,8,9,biology,Advanced Cell Biology,Sleep Biology in Health and Disease
+CSB350H1,CSB445H1,CSB,8,9,biology,Laboratory in Molecular Plant Biology,Sleep Biology in Health and Disease
+CSB397Y0,CSB445H1,CSB,8,9,biology,Research Abroad in Cell & Systems Biology,Sleep Biology in Health and Disease
+CSB280H1,CSB450H1,CSB,8,9,biology | systems,Data Science for Cell and Systems Biology,Proteomics in Systems Biology
+CSB328H1,CSB450H1,CSB,8,9,biology,Animal Developmental Biology,Proteomics in Systems Biology
+CSB329H1,CSB450H1,CSB,8,9,biology,Stem Cell Biology: Developmental Models and Cell-based Therapeutics,Proteomics in Systems Biology
+CSB330H1,CSB450H1,CSB,8,9,biology,Techniques in Molecular and Cell Biology,Proteomics in Systems Biology
+CSB331H1,CSB450H1,CSB,8,9,biology,Advanced Cell Biology,Proteomics in Systems Biology
+CSB350H1,CSB450H1,CSB,8,9,biology,Laboratory in Molecular Plant Biology,Proteomics in Systems Biology
+CSB397Y0,CSB450H1,CSB,8,9,biology | systems,Research Abroad in Cell & Systems Biology,Proteomics in Systems Biology
+CSB280H1,CSB451H1,CSB,8,9,biology | cell,Data Science for Cell and Systems Biology,Seminar in Plant Cell Biology
+CSB328H1,CSB451H1,CSB,8,9,biology,Animal Developmental Biology,Seminar in Plant Cell Biology
+CSB329H1,CSB451H1,CSB,8,9,biology | cell,Stem Cell Biology: Developmental Models and Cell-based Therapeutics,Seminar in Plant Cell Biology
+CSB330H1,CSB451H1,CSB,8,9,biology | cell,Techniques in Molecular and Cell Biology,Seminar in Plant Cell Biology
+CSB331H1,CSB451H1,CSB,8,9,biology | cell,Advanced Cell Biology,Seminar in Plant Cell Biology
+CSB340H1,CSB451H1,CSB,8,9,plant,Plant Development,Seminar in Plant Cell Biology
+CSB350H1,CSB451H1,CSB,8,9,biology | plant,Laboratory in Molecular Plant Biology,Seminar in Plant Cell Biology
+CSB397Y0,CSB451H1,CSB,8,9,biology | cell,Research Abroad in Cell & Systems Biology,Seminar in Plant Cell Biology
+CSB330H1,CSB452H1,CSB,8,9,molecular,Techniques in Molecular and Cell Biology,Molecular Interactions Between Plants and Microorganisms
+CSB350H1,CSB452H1,CSB,8,9,molecular,Laboratory in Molecular Plant Biology,Molecular Interactions Between Plants and Microorganisms
+CSB280H1,CSB453H1,CSB,8,9,biology | cell,Data Science for Cell and Systems Biology,Topics in Cell and Developmental Biology: Biology of Adherens Junctions
+CSB329H1,CSB453H1,CSB,8,9,biology | cell | developmental,Stem Cell Biology: Developmental Models and Cell-based Therapeutics,Topics in Cell and Developmental Biology: Biology of Adherens Junctions
+CSB330H1,CSB453H1,CSB,8,9,biology | cell,Techniques in Molecular and Cell Biology,Topics in Cell and Developmental Biology: Biology of Adherens Junctions
+CSB350H1,CSB453H1,CSB,8,9,biology,Laboratory in Molecular Plant Biology,Topics in Cell and Developmental Biology: Biology of Adherens Junctions
+CSB397Y0,CSB453H1,CSB,8,9,biology | cell,Research Abroad in Cell & Systems Biology,Topics in Cell and Developmental Biology: Biology of Adherens Junctions
+CSB280H1,CSB454H1,CSB,8,9,biology,Data Science for Cell and Systems Biology,Pathogenic Effector Biology
+CSB328H1,CSB454H1,CSB,8,9,biology,Animal Developmental Biology,Pathogenic Effector Biology
+CSB329H1,CSB454H1,CSB,8,9,biology,Stem Cell Biology: Developmental Models and Cell-based Therapeutics,Pathogenic Effector Biology
+CSB330H1,CSB454H1,CSB,8,9,biology,Techniques in Molecular and Cell Biology,Pathogenic Effector Biology
+CSB331H1,CSB454H1,CSB,8,9,biology,Advanced Cell Biology,Pathogenic Effector Biology
+CSB350H1,CSB454H1,CSB,8,9,biology,Laboratory in Molecular Plant Biology,Pathogenic Effector Biology
+CSB397Y0,CSB454H1,CSB,8,9,biology,Research Abroad in Cell & Systems Biology,Pathogenic Effector Biology
+CSB280H1,CSB459H1,CSB,8,9,biology,Data Science for Cell and Systems Biology,Plant Molecular Biology and Biotechnology
+CSB328H1,CSB459H1,CSB,8,9,biology,Animal Developmental Biology,Plant Molecular Biology and Biotechnology
+CSB329H1,CSB459H1,CSB,8,9,biology,Stem Cell Biology: Developmental Models and Cell-based Therapeutics,Plant Molecular Biology and Biotechnology
+CSB330H1,CSB459H1,CSB,8,9,biology | molecular,Techniques in Molecular and Cell Biology,Plant Molecular Biology and Biotechnology
+CSB331H1,CSB459H1,CSB,8,9,biology,Advanced Cell Biology,Plant Molecular Biology and Biotechnology
+CSB340H1,CSB459H1,CSB,8,9,plant,Plant Development,Plant Molecular Biology and Biotechnology
+CSB350H1,CSB459H1,CSB,8,9,biology | molecular | plant,Laboratory in Molecular Plant Biology,Plant Molecular Biology and Biotechnology
+CSB397Y0,CSB459H1,CSB,8,9,biology,Research Abroad in Cell & Systems Biology,Plant Molecular Biology and Biotechnology
+CSB340H1,CSB460H1,CSB,8,9,plant,Plant Development,Plant Signal Transduction
+CSB350H1,CSB460H1,CSB,8,9,plant,Laboratory in Molecular Plant Biology,Plant Signal Transduction
+CSB280H1,CSB471H1,CSB,8,9,biology,Data Science for Cell and Systems Biology,Foundational Discoveries in Genome Biology and Bioinformatics: AlphaFold2 and its implications
+CSB328H1,CSB471H1,CSB,8,9,biology,Animal Developmental Biology,Foundational Discoveries in Genome Biology and Bioinformatics: AlphaFold2 and its implications
+CSB329H1,CSB471H1,CSB,8,9,biology,Stem Cell Biology: Developmental Models and Cell-based Therapeutics,Foundational Discoveries in Genome Biology and Bioinformatics: AlphaFold2 and its implications
+CSB330H1,CSB471H1,CSB,8,9,biology,Techniques in Molecular and Cell Biology,Foundational Discoveries in Genome Biology and Bioinformatics: AlphaFold2 and its implications
+CSB331H1,CSB471H1,CSB,8,9,biology,Advanced Cell Biology,Foundational Discoveries in Genome Biology and Bioinformatics: AlphaFold2 and its implications
+CSB350H1,CSB471H1,CSB,8,9,biology,Laboratory in Molecular Plant Biology,Foundational Discoveries in Genome Biology and Bioinformatics: AlphaFold2 and its implications
+CSB397Y0,CSB471H1,CSB,8,9,biology,Research Abroad in Cell & Systems Biology,Foundational Discoveries in Genome Biology and Bioinformatics: AlphaFold2 and its implications
+CSB472H1,CSB474H1,CSB,8,9,genomics,Computational Genomics and Bioinformatics,Methods in Genomics and Proteomics
+CSB340H1,CSB475H1,CSB,8,9,plant,Plant Development,Plant Metabolomics
+CSB350H1,CSB475H1,CSB,8,9,plant,Laboratory in Molecular Plant Biology,Plant Metabolomics
+CSB280H1,CSB490H1,CSB,8,9,biology | cell,Data Science for Cell and Systems Biology,Team-Based Learning: Current Topics in Cell and Molecular Biology
+CSB328H1,CSB490H1,CSB,8,9,biology,Animal Developmental Biology,Team-Based Learning: Current Topics in Cell and Molecular Biology
+CSB329H1,CSB490H1,CSB,8,9,based | biology | cell,Stem Cell Biology: Developmental Models and Cell-based Therapeutics,Team-Based Learning: Current Topics in Cell and Molecular Biology
+CSB331H1,CSB490H1,CSB,8,9,biology | cell,Advanced Cell Biology,Team-Based Learning: Current Topics in Cell and Molecular Biology
+CSB350H1,CSB490H1,CSB,8,9,biology | molecular,Laboratory in Molecular Plant Biology,Team-Based Learning: Current Topics in Cell and Molecular Biology
+CSB397Y0,CSB490H1,CSB,8,9,biology | cell,Research Abroad in Cell & Systems Biology,Team-Based Learning: Current Topics in Cell and Molecular Biology
+CSB280H1,CSB491H1,CSB,8,9,biology | cell,Data Science for Cell and Systems Biology,Team-Based Research: Research in Cell and Molecular Biology
+CSB328H1,CSB491H1,CSB,8,9,biology,Animal Developmental Biology,Team-Based Research: Research in Cell and Molecular Biology
+CSB329H1,CSB491H1,CSB,8,9,based | biology | cell,Stem Cell Biology: Developmental Models and Cell-based Therapeutics,Team-Based Research: Research in Cell and Molecular Biology
+CSB331H1,CSB491H1,CSB,8,9,biology | cell,Advanced Cell Biology,Team-Based Research: Research in Cell and Molecular Biology
+CSB397Y0,CSB491H1,CSB,8,9,biology | cell,Research Abroad in Cell & Systems Biology,Team-Based Research: Research in Cell and Molecular Biology
+CSB280H1,CSB492H1,CSB,8,9,biology | cell | systems,Data Science for Cell and Systems Biology,Advanced Topics in Cell and Systems Biology
+CSB328H1,CSB492H1,CSB,8,9,biology,Animal Developmental Biology,Advanced Topics in Cell and Systems Biology
+CSB329H1,CSB492H1,CSB,8,9,biology | cell,Stem Cell Biology: Developmental Models and Cell-based Therapeutics,Advanced Topics in Cell and Systems Biology
+CSB330H1,CSB492H1,CSB,8,9,biology | cell,Techniques in Molecular and Cell Biology,Advanced Topics in Cell and Systems Biology
+CSB331H1,CSB492H1,CSB,8,9,biology | cell,Advanced Cell Biology,Advanced Topics in Cell and Systems Biology
+CSB350H1,CSB492H1,CSB,8,9,biology,Laboratory in Molecular Plant Biology,Advanced Topics in Cell and Systems Biology
+CSB397Y0,CSB492H1,CSB,8,9,biology | cell | systems,Research Abroad in Cell & Systems Biology,Advanced Topics in Cell and Systems Biology
+CSC108H1,CSC111H1,CSC,3,4,computer,Introduction to Computer Programming,Foundations of Computer Science II
+CSC110Y1,CSC148H1,CSC,3,4,computer | science,Foundations of Computer Science I,Introduction to Computer Science
+CSC111H1,CSC165H1,CSC,4,5,computer | science,Foundations of Computer Science II,Mathematical Expression and Reasoning for Computer Science
+CSC148H1,CSC165H1,CSC,4,5,computer | science,Introduction to Computer Science,Mathematical Expression and Reasoning for Computer Science
+CSC318H1,CSC271H1,CSC,8,9,computational,The Design of Interactive Computational Media,Computational Principles and Methods for Data Science
+CSC463H1,CSC271H1,CSC,8,9,computational,Computational Complexity and Computability,Computational Principles and Methods for Data Science
+CSC369H1,CSC302H1,CSC,8,9,systems,Operating Systems,Engineering Large Software Systems
+CSC318H1,CSC304H1,CSC,8,9,design,The Design of Interactive Computational Media,Algorithmic Game Theory and Mechanism Design
+CSC373H1,CSC304H1,CSC,8,9,design,"Algorithm Design, Analysis & Complexity",Algorithmic Game Theory and Mechanism Design
+CSC324H1,CSC309H1,CSC,8,9,programming,Principles of Programming Languages,Programming on the Web
+CSC324H1,CSC316H1,CSC,8,9,programming,Principles of Programming Languages,Data Visualization: Foundations and Advanced Programming
+CSC258H1,CSC317H1,CSC,7,8,computer,Computer Organization,Computer Graphics
+CSC209H1,CSC324H1,CSC,7,8,programming,Software Tools and Systems Programming,Principles of Programming Languages
+CSC317H1,CSC364H1,CSC,8,9,computer,Computer Graphics,Foundations of Computer Security
+CSC324H1,CSC367H1,CSC,8,9,programming,Principles of Programming Languages,Parallel Programming
+CSC317H1,CSC368H1,CSC,8,9,computer,Computer Graphics,Computer Architecture
+CSC320H1,CSC374H1,CSC,8,9,computing,Introduction to Visual Computing,Introduction to Quantum Computing
+CSC369H1,CSC385H1,CSC,8,9,systems,Operating Systems,Microprocessor Systems
+CSC320H1,CSC401H1,CSC,8,9,computing,Introduction to Visual Computing,Natural Language Computing
+CSC373H1,CSC404H1,CSC,8,9,design,"Algorithm Design, Analysis & Complexity",Introduction to Video Game Design
+CSC301H1,CSC410H1,CSC,8,9,software,Introduction to Software Engineering,Software Testing and Verification
+CSC317H1,CSC428H1,CSC,8,9,computer,Computer Graphics,Human-Computer Interaction
+CSC324H1,CSC448H1,CSC,8,9,languages,Principles of Programming Languages,Formal Languages and Automata
+CSC317H1,CSC457H1,CSC,8,9,computer,Computer Graphics,Principles of Computer Networks
+CSC317H1,CSC458H1,CSC,8,9,computer,Computer Graphics,Computer Networking Systems
+CSC369H1,CSC458H1,CSC,8,9,systems,Operating Systems,Computer Networking Systems
+CSC301H1,CSC465H1,CSC,8,9,software,Introduction to Software Engineering,Formal Methods in Software Design
+CSC318H1,CSC465H1,CSC,8,9,design,The Design of Interactive Computational Media,Formal Methods in Software Design
+CSC373H1,CSC465H1,CSC,8,9,design,"Algorithm Design, Analysis & Complexity",Formal Methods in Software Design
+CSC318H1,CSC469H1,CSC,8,9,design,The Design of Interactive Computational Media,Operating Systems Design and Implementation
+CSC373H1,CSC469H1,CSC,8,9,design,"Algorithm Design, Analysis & Complexity",Operating Systems Design and Implementation
+CSC318H1,CSC473H1,CSC,8,9,design,The Design of Interactive Computational Media,Advanced Algorithm Design
+CSC318H1,CSC485H1,CSC,8,9,computational,The Design of Interactive Computational Media,Computational Linguistics
+CSC463H1,CSC485H1,CSC,8,9,computational,Computational Complexity and Computability,Computational Linguistics
+ECO227Y1,ECO220Y1,ECO,6,7,econometrics,Foundations of Econometrics,Introduction to Data Analysis and Applied Econometrics
+ECO372H1,ECO225H1,ECO,8,9,data,Data Analysis and Applied Econometrics in Practice,Big-Data Tools for Economists
+ECO372H1,ECO462H1,ECO,8,9,econometrics,Data Analysis and Applied Econometrics in Practice,Financial Econometrics
+ECO374H1,ECO462H1,ECO,8,9,econometrics,Forecasting and Time Series Econometrics,Financial Econometrics
+ECO372H1,ECO475H1,ECO,8,9,applied | econometrics,Data Analysis and Applied Econometrics in Practice,Applied Econometrics II
+EEB318H1,EEB314H1,EEB,8,9,evolution,Principles of Evolution,Modeling in Ecology and Evolution
+EEB319H1,EEB314H1,EEB,8,9,ecology,Population Ecology,Modeling in Ecology and Evolution
+EEB321H1,EEB314H1,EEB,8,9,ecology,Community Ecology,Modeling in Ecology and Evolution
+EEB324H1,EEB314H1,EEB,8,9,ecology,Evolutionary Ecology,Modeling in Ecology and Evolution
+EEB328H1,EEB314H1,EEB,8,9,ecology,Physiological Ecology,Modeling in Ecology and Evolution
+EEB401H1,EEB314H1,EEB,8,9,ecology,Marine Field Ecology,Modeling in Ecology and Evolution
+EEB323H1,EEB325H1,EEB,8,9,evolutionary,Evolutionary Genetics,Evolutionary Medicine
+EEB324H1,EEB325H1,EEB,8,9,evolutionary,Evolutionary Ecology,Evolutionary Medicine
+EEB263H1,EEB340H1,EEB,8,9,comparative,Comparative Vertebrate Anatomy,Comparative Plant Morphology
+EEB268H1,EEB340H1,EEB,8,9,plant,Plant and Microbial Diversity,Comparative Plant Morphology
+EEB319H1,EEB428H1,EEB,8,9,ecology,Population Ecology,Global Change Ecology
+EEB321H1,EEB428H1,EEB,8,9,ecology,Community Ecology,Global Change Ecology
+EEB324H1,EEB428H1,EEB,8,9,ecology,Evolutionary Ecology,Global Change Ecology
+EEB328H1,EEB428H1,EEB,8,9,ecology,Physiological Ecology,Global Change Ecology
+EEB401H1,EEB428H1,EEB,8,9,ecology,Marine Field Ecology,Global Change Ecology
+EEB319H1,EEB434H1,EEB,8,9,ecology,Population Ecology,Marine Ecology
+EEB321H1,EEB434H1,EEB,8,9,ecology,Community Ecology,Marine Ecology
+EEB324H1,EEB434H1,EEB,8,9,ecology,Evolutionary Ecology,Marine Ecology
+EEB328H1,EEB434H1,EEB,8,9,ecology,Physiological Ecology,Marine Ecology
+EEB401H1,EEB434H1,EEB,8,9,ecology | marine,Marine Field Ecology,Marine Ecology
+EEB266H1,EEB440H1,EEB,8,9,animal,Animal Diversity: Invertebrates,Ecology and Evolution of Plant-Animal Interactions
+EEB267H1,EEB440H1,EEB,8,9,animal,Animal Diversity: Vertebrates,Ecology and Evolution of Plant-Animal Interactions
+EEB268H1,EEB440H1,EEB,8,9,plant,Plant and Microbial Diversity,Ecology and Evolution of Plant-Animal Interactions
+EEB313H1,EEB458H1,EEB,8,9,quantitative,Quantitative Methods in R for Biology,Evolutionary Quantitative Genetics
+EEB324H1,EEB458H1,EEB,8,9,evolutionary,Evolutionary Ecology,Evolutionary Quantitative Genetics
+EEB319H1,EEB459H1,EEB,8,9,population,Population Ecology,Population Genetics
+EEB240H1,EEB463H1,EEB,8,9,biology,Environmental Biology: From Organisms to Ecosystems,Computing Stochastic Models in Evolutionary Biology
+EEB255H1,EEB463H1,EEB,8,9,biology,Essentials of Biodiversity Science and Conservation Biology,Computing Stochastic Models in Evolutionary Biology
+EEB365H1,EEB463H1,EEB,8,9,biology,Topics in Applied Conservation Biology,Computing Stochastic Models in Evolutionary Biology
+EEB403H1,EEB463H1,EEB,8,9,biology,Tropical Field Biology,Computing Stochastic Models in Evolutionary Biology
+EEB405H1,EEB463H1,EEB,8,9,biology,Temperate Field Biology,Computing Stochastic Models in Evolutionary Biology
+EEB125H1,EEB465H1,EEB,8,9,science,Introductory Computation and Data Science for the Life Sciences,Advanced Topics in Biodiversity Science and Conservation Biology
+EEB240H1,EEB465H1,EEB,8,9,biology,Environmental Biology: From Organisms to Ecosystems,Advanced Topics in Biodiversity Science and Conservation Biology
+EEB313H1,EEB465H1,EEB,8,9,biology,Quantitative Methods in R for Biology,Advanced Topics in Biodiversity Science and Conservation Biology
+EEB365H1,EEB465H1,EEB,8,9,biology | conservation,Topics in Applied Conservation Biology,Advanced Topics in Biodiversity Science and Conservation Biology
+EEB403H1,EEB465H1,EEB,8,9,biology,Tropical Field Biology,Advanced Topics in Biodiversity Science and Conservation Biology
+EEB405H1,EEB465H1,EEB,8,9,biology,Temperate Field Biology,Advanced Topics in Biodiversity Science and Conservation Biology
+EEB255H1,EEB466H1,EEB,8,9,biodiversity,Essentials of Biodiversity Science and Conservation Biology,Approaches to the Study of Biodiversity
+ESS223H1,ESS311H1,ESS,8,9,geochemistry,Introduction to Geochemistry,Aqueous Geochemistry
+ESS322H1,ESS424H1,ESS,8,9,petrology,Igneous Petrology,Metamorphic Petrology
+HMB265H1,HMB201H1,HMB,6,7,genetics,General & Human Genetics,Introduction to Applied Genetics and Biotechnology
+HMB265H1,HMB204H1,HMB,6,7,human,General & Human Genetics,Introduction to Human Biology
+HMB303H1,HMB304H1,HMB,8,9,human,Global Health and Human Rights,Challenges of Antimicrobial Resistance in Human Biology
+HMB314H1,HMB304H1,HMB,8,9,biology | human,Laboratory in Human Biology,Challenges of Antimicrobial Resistance in Human Biology
+HMB204H1,HMB314H1,HMB,7,8,biology | human,Introduction to Human Biology,Laboratory in Human Biology
+HMB201H1,HMB321H1,HMB,7,8,genetics,Introduction to Applied Genetics and Biotechnology,Topics in Genetics
+HMB303H1,HMB325H1,HMB,8,9,human,Global Health and Human Rights,Biostatistics and Data Science for Human Biology
+HMB314H1,HMB325H1,HMB,8,9,biology | human,Laboratory in Human Biology,Biostatistics and Data Science for Human Biology
+HMB202H1,HMB342H1,HMB,7,8,disease | health,Introduction to Health and Disease,Epidemiology of Health & Disease
+HMB203H1,HMB342H1,HMB,7,8,health,Introduction to Global Health,Epidemiology of Health & Disease
+HMB303H1,HMB385H1,HMB,8,9,health | human,Global Health and Human Rights,The Human Microbiome in Health & Disease
+HMB312H1,HMB385H1,HMB,8,9,disease | health,Laboratory in Health and Disease,The Human Microbiome in Health & Disease
+HMB314H1,HMB385H1,HMB,8,9,human,Laboratory in Human Biology,The Human Microbiome in Health & Disease
+HMB322H1,HMB385H1,HMB,8,9,disease | health,Topics in Health & Disease,The Human Microbiome in Health & Disease
+HMB323H1,HMB385H1,HMB,8,9,health,Global Health Research,The Human Microbiome in Health & Disease
+HMB342H1,HMB385H1,HMB,8,9,disease | health,Epidemiology of Health & Disease,The Human Microbiome in Health & Disease
+HMB301H1,HMB421H1,HMB,8,9,biotechnology,Biotechnology,Seminar in Applied Genetics and Biotechnology
+HMB311H1,HMB421H1,HMB,8,9,applied | biotechnology | genetics,Laboratory in Applied Genetics and Biotechnology,Seminar in Applied Genetics and Biotechnology
+HMB321H1,HMB421H1,HMB,8,9,genetics,Topics in Genetics,Seminar in Applied Genetics and Biotechnology
+HMB303H1,HMB422H1,HMB,8,9,health,Global Health and Human Rights,Seminar in Health & Disease
+HMB312H1,HMB422H1,HMB,8,9,disease | health,Laboratory in Health and Disease,Seminar in Health & Disease
+HMB323H1,HMB422H1,HMB,8,9,health,Global Health Research,Seminar in Health & Disease
+HMB342H1,HMB422H1,HMB,8,9,disease | health,Epidemiology of Health & Disease,Seminar in Health & Disease
+HMB303H1,HMB423H1,HMB,8,9,global | health,Global Health and Human Rights,Non-Communicable Diseases: A Global Health Challenge
+HMB312H1,HMB423H1,HMB,8,9,health,Laboratory in Health and Disease,Non-Communicable Diseases: A Global Health Challenge
+HMB322H1,HMB423H1,HMB,8,9,health,Topics in Health & Disease,Non-Communicable Diseases: A Global Health Challenge
+HMB323H1,HMB423H1,HMB,8,9,global | health,Global Health Research,Non-Communicable Diseases: A Global Health Challenge
+HMB342H1,HMB423H1,HMB,8,9,health,Epidemiology of Health & Disease,Non-Communicable Diseases: A Global Health Challenge
+HMB310H1,HMB430H1,HMB,8,9,neuroscience,Laboratory in Neuroscience,Trends in Neuroscience
+HMB312H1,HMB433H1,HMB,8,9,health,Laboratory in Health and Disease,Topics in Global Health
+HMB322H1,HMB433H1,HMB,8,9,health,Topics in Health & Disease,Topics in Global Health
+HMB342H1,HMB433H1,HMB,8,9,health,Epidemiology of Health & Disease,Topics in Global Health
+HMB314H1,HMB435H1,HMB,8,9,biology,Laboratory in Human Biology,Selected Topics in Molecular Cell Biology
+HMB303H1,HMB437H1,HMB,8,9,human,Global Health and Human Rights,The Biology of the Human Metallome
+HMB314H1,HMB437H1,HMB,8,9,biology | human,Laboratory in Human Biology,The Biology of the Human Metallome
+HMB303H1,HMB441H1,HMB,8,9,human,Global Health and Human Rights,Genetics of Human Disease
+HMB311H1,HMB441H1,HMB,8,9,genetics,Laboratory in Applied Genetics and Biotechnology,Genetics of Human Disease
+HMB312H1,HMB441H1,HMB,8,9,disease,Laboratory in Health and Disease,Genetics of Human Disease
+HMB314H1,HMB441H1,HMB,8,9,human,Laboratory in Human Biology,Genetics of Human Disease
+HMB342H1,HMB441H1,HMB,8,9,disease,Epidemiology of Health & Disease,Genetics of Human Disease
+HMB303H1,HMB443H1,HMB,8,9,global,Global Health and Human Rights,Global Hidden Hunger
+HMB323H1,HMB443H1,HMB,8,9,global,Global Health Research,Global Hidden Hunger
+HMB303H1,HMB460H1,HMB,8,9,health,Global Health and Human Rights,Seminars in Neurobiology of Mental Health
+HMB312H1,HMB460H1,HMB,8,9,health,Laboratory in Health and Disease,Seminars in Neurobiology of Mental Health
+HMB322H1,HMB460H1,HMB,8,9,health,Topics in Health & Disease,Seminars in Neurobiology of Mental Health
+HMB323H1,HMB460H1,HMB,8,9,health,Global Health Research,Seminars in Neurobiology of Mental Health
+HMB342H1,HMB460H1,HMB,8,9,health,Epidemiology of Health & Disease,Seminars in Neurobiology of Mental Health
+HMB303H1,HMB473H1,HMB,8,9,health,Global Health and Human Rights,Exercise and Mental Health
+HMB312H1,HMB473H1,HMB,8,9,health,Laboratory in Health and Disease,Exercise and Mental Health
+HMB322H1,HMB473H1,HMB,8,9,health,Topics in Health & Disease,Exercise and Mental Health
+HMB323H1,HMB473H1,HMB,8,9,health,Global Health Research,Exercise and Mental Health
+HMB342H1,HMB473H1,HMB,8,9,health,Epidemiology of Health & Disease,Exercise and Mental Health
+HMB303H1,HMB489H1,HMB,8,9,human,Global Health and Human Rights,Advanced Laboratory in Human Biology
+HMB303H1,HMB490Y1,HMB,8,9,health,Global Health and Human Rights,Health in Community
+HMB312H1,HMB490Y1,HMB,8,9,health,Laboratory in Health and Disease,Health in Community
+HMB322H1,HMB490Y1,HMB,8,9,health,Topics in Health & Disease,Health in Community
+HMB323H1,HMB490Y1,HMB,8,9,health,Global Health Research,Health in Community
+HMB342H1,HMB490Y1,HMB,8,9,health,Epidemiology of Health & Disease,Health in Community
+LMP330H1,LMP301H1,LMP,8,9,disease | human,Genetic and Computational Modeling in Human Development and Disease,Introduction to the Biochemistry of Human Disease
+LMP310H1,LMP363H1,LMP,8,9,pathobiology,Fundamentals of Pathobiology,Principles of Pathobiology
+LMP320H1,LMP363H1,LMP,8,9,pathobiology,Pathobiology of Stem Cells,Principles of Pathobiology
+LMP310H1,LMP410H1,LMP,8,9,pathobiology,Fundamentals of Pathobiology,Pathobiology of Neurodegenerative Disease
+LMP320H1,LMP410H1,LMP,8,9,pathobiology,Pathobiology of Stem Cells,Pathobiology of Neurodegenerative Disease
+LMP330H1,LMP410H1,LMP,8,9,disease,Genetic and Computational Modeling in Human Development and Disease,Pathobiology of Neurodegenerative Disease
+LMP310H1,LMP460H1,LMP,8,9,pathobiology,Fundamentals of Pathobiology,Pathobiology of the Cardiovascular System
+LMP320H1,LMP460H1,LMP,8,9,pathobiology,Pathobiology of Stem Cells,Pathobiology of the Cardiovascular System
+MAT130H1,MAT133Y1,MAT,1,2,calculus,Calculus I for Life Sciences,Calculus and Linear Algebra for Commerce
+MAT135H1,MAT133Y1,MAT,1,2,calculus,Calculus I,Calculus and Linear Algebra for Commerce
+MAT148H1,MAT133Y1,MAT,1,2,calculus,Calculus I with Proofs,Calculus and Linear Algebra for Commerce
+MAT148H1,MAT136H1,MAT,1,2,calculus,Calculus I with Proofs,Calculus II
+MAT149H1,MAT138H1,MAT,2,3,proofs,Calculus II with Proofs,Introduction to Proofs
+MAT235H1,MAT237Y1,MAT,3,4,calculus,Vector Calculus I,Multivariable Calculus with Proofs
+MAT309H1,MAT245H1,MAT,8,9,mathematical,Introduction to Mathematical Logic,Mathematical Methods in Data Science
+MAT370H1,MAT245H1,MAT,8,9,mathematical,Introduction to Mathematical Probability,Mathematical Methods in Data Science
+MAT377H1,MAT245H1,MAT,8,9,mathematical,Mathematical Probability Theory,Mathematical Methods in Data Science
+MAT133Y1,MAT247H1,MAT,2,3,algebra,Calculus and Linear Algebra for Commerce,Algebra II
+MAT223H1,MAT247H1,MAT,2,3,algebra,Linear Algebra I,Algebra II
+MAT357H1,MAT337H1,MAT,7,8,real,Foundations of Real Analysis,Introduction to Real Analysis
+MAT347Y1,MAT401H1,MAT,8,9,fields,"Groups, Rings and Fields",Polynomial Equations and Fields
+MAT351Y1,MAT401H1,MAT,8,9,equations,Partial Differential Equations,Polynomial Equations and Fields
+MAT351Y1,MAT425H1,MAT,8,9,differential,Partial Differential Equations,Differential Topology
+MAT367H1,MAT425H1,MAT,8,9,differential,Differential Geometry,Differential Topology
+MAT363H1,MAT448H1,MAT,8,9,geometry,Geometry of Curves and Surfaces,Introduction to Commutative Algebra and Algebraic Geometry
+MAT367H1,MAT448H1,MAT,8,9,geometry,Differential Geometry,Introduction to Commutative Algebra and Algebraic Geometry
+MAT363H1,MAT449H1,MAT,8,9,curves,Geometry of Curves and Surfaces,Algebraic Curves
+MAT334H1,MAT454H1,MAT,8,9,complex,Complex Variables,Complex Analysis II
+MAT337H1,MAT458H1,MAT,8,9,real,Introduction to Real Analysis,Advanced Real Analysis II
+MAT363H1,MAT464H1,MAT,8,9,geometry,Geometry of Curves and Surfaces,Riemannian Geometry
+MGY377H1,MGY200H1,MGY,8,9,microbiology,Microbiology I: Bacteria,An Introduction to Molecular Genetics and Microbiology
+MGY378H1,MGY200H1,MGY,8,9,microbiology,Microbiology II: Viruses,An Introduction to Molecular Genetics and Microbiology
+MGY380H1,MGY200H1,MGY,8,9,microbiology,Microbiology Laboratory I: Bacteria,An Introduction to Molecular Genetics and Microbiology
+MGY381H1,MGY200H1,MGY,8,9,microbiology,Microbiology Laboratory II: Viruses,An Introduction to Molecular Genetics and Microbiology
+MGY377H1,MGY277H1,MGY,8,9,microbiology,Microbiology I: Bacteria,Introduction to Medical Microbiology
+MGY378H1,MGY277H1,MGY,8,9,microbiology,Microbiology II: Viruses,Introduction to Medical Microbiology
+MGY380H1,MGY277H1,MGY,8,9,microbiology,Microbiology Laboratory I: Bacteria,Introduction to Medical Microbiology
+MGY381H1,MGY277H1,MGY,8,9,microbiology,Microbiology Laboratory II: Viruses,Introduction to Medical Microbiology
+MGY380H1,MGY360H1,MGY,8,9,laboratory,Microbiology Laboratory I: Bacteria,Whole-Genome Sequencing and Analysis Laboratory
+MGY381H1,MGY360H1,MGY,8,9,laboratory,Microbiology Laboratory II: Viruses,Whole-Genome Sequencing and Analysis Laboratory
+MGY315H1,MGY460H1,MGY,8,9,genetic,Principles of Genetic Analysis II,Genetic Analysis of Development
+NFS310H1,NFS301H1,NFS,8,9,nutrition,Introduction to Clinical Nutrition,Nutrition Literacy: Sorting Science from Snake Oil
+NFS386H1,NFS301H1,NFS,8,9,science,Introduction to Food Science,Nutrition Literacy: Sorting Science from Snake Oil
+NFS310H1,NFS302H1,NFS,8,9,nutrition,Introduction to Clinical Nutrition,"Nutrition, Athletics, Performance and Behaviour"
+NFS310H1,NFS400H1,NFS,8,9,nutrition,Introduction to Clinical Nutrition,Functional Foods and Nutraceuticals in Human Nutrition
+NFS310H1,NFS484H1,NFS,8,9,nutrition,Introduction to Clinical Nutrition,Advanced Nutrition
+NFS310H1,NFS486H1,NFS,8,9,clinical,Introduction to Clinical Nutrition,Obesity: Metabolic and Clinical Aspects
+NFS310H1,NFS487H1,NFS,8,9,nutrition,Introduction to Clinical Nutrition,Nutrigenomics and Personalized Nutrition
+NFS310H1,NFS490H1,NFS,8,9,nutrition,Introduction to Clinical Nutrition,International and Community Nutrition
+PCL381H1,PCL297H1,PCL,6,7,toxicology,Molecular Toxicology Foundations,Research Experience in Pharmacology & Toxicology I
+PCL382H1,PCL298H1,PCL,7,8,toxicology,Integrative Toxicology,Research Experience in Pharmacology & Toxicology II
+PCL298H1,PCL376H1,PCL,8,9,pharmacology | toxicology,Research Experience in Pharmacology & Toxicology II,Experimental Design and Data Analysis for Pharmacology and Toxicology
+PCL472Y1,PCL376H1,PCL,8,9,pharmacology,Project in Pharmacology,Experimental Design and Data Analysis for Pharmacology and Toxicology
+PCL474Y1,PCL376H1,PCL,8,9,toxicology,Project in Toxicology,Experimental Design and Data Analysis for Pharmacology and Toxicology
+PCL298H1,PCL386H1,PCL,8,9,pharmacology,Research Experience in Pharmacology & Toxicology II,Pharmacology of Cancer Signaling
+PCL472Y1,PCL386H1,PCL,8,9,pharmacology,Project in Pharmacology,Pharmacology of Cancer Signaling
+PCL298H1,PCL402H1,PCL,8,9,pharmacology | toxicology,Research Experience in Pharmacology & Toxicology II,Pharmacology and Toxicology in Drug Development
+PCL472Y1,PCL402H1,PCL,8,9,pharmacology,Project in Pharmacology,Pharmacology and Toxicology in Drug Development
+PCL474Y1,PCL402H1,PCL,8,9,toxicology,Project in Toxicology,Pharmacology and Toxicology in Drug Development
+PCL298H1,PCL469H1,PCL,8,9,pharmacology,Research Experience in Pharmacology & Toxicology II,Systems Pharmacology I
+PCL472Y1,PCL469H1,PCL,8,9,pharmacology,Project in Pharmacology,Systems Pharmacology I
+PCL298H1,PCL470H1,PCL,8,9,pharmacology,Research Experience in Pharmacology & Toxicology II,Systems Pharmacology II
+PCL472Y1,PCL470H1,PCL,8,9,pharmacology,Project in Pharmacology,Systems Pharmacology II
+PCL297H1,PCL472Y1,PCL,7,8,pharmacology,Research Experience in Pharmacology & Toxicology I,Project in Pharmacology
+PCL297H1,PCL474Y1,PCL,7,8,toxicology,Research Experience in Pharmacology & Toxicology I,Project in Toxicology
+PCL382H1,PCL474Y1,PCL,7,8,toxicology,Integrative Toxicology,Project in Toxicology
+PCL298H1,PCL477H1,PCL,8,9,pharmacology | toxicology,Research Experience in Pharmacology & Toxicology II,The DNA Damage Response in Pharmacology and Toxicology
+PCL472Y1,PCL477H1,PCL,8,9,pharmacology,Project in Pharmacology,The DNA Damage Response in Pharmacology and Toxicology
+PCL474Y1,PCL477H1,PCL,8,9,toxicology,Project in Toxicology,The DNA Damage Response in Pharmacology and Toxicology
+PCL298H1,PCL483H1,PCL,8,9,toxicology,Research Experience in Pharmacology & Toxicology II,Interdisciplinary and Applied Toxicology
+PCL474Y1,PCL483H1,PCL,8,9,toxicology,Project in Toxicology,Interdisciplinary and Applied Toxicology
+PCL298H1,PCL490H1,PCL,8,9,pharmacology | toxicology,Research Experience in Pharmacology & Toxicology II,Advanced Topics in Pharmacology and Toxicology
+PCL472Y1,PCL490H1,PCL,8,9,pharmacology,Project in Pharmacology,Advanced Topics in Pharmacology and Toxicology
+PCL474Y1,PCL490H1,PCL,8,9,toxicology,Project in Toxicology,Advanced Topics in Pharmacology and Toxicology
+PCL298H1,PCL497H1,PCL,8,9,pharmacology | toxicology,Research Experience in Pharmacology & Toxicology II,Advanced Research in Pharmacology or Biomedical Toxicology
+PHC301H1,PHC300H1,PHC,8,9,molecular | pharmacology,Molecular Pharmacology 2,Molecular Pharmacology 1
+PHC340Y1,PHC331H1,PHC,8,9,pharmaceutical,Pharmaceutical Chemistry Laboratory,Establishing the Bioequivalence of Pharmaceutical Products
+PHC320H1,PHC401H1,PHC,8,9,drug,Chemistry and Technologies in Drug Discovery,Drug Transport across Biological Membranes
+PHC340Y1,PHC420H1,PHC,8,9,chemistry,Pharmaceutical Chemistry Laboratory,Application of Medicinal Chemistry to Pharmacology
+PHC320H1,PHC462H1,PHC,8,9,drug,Chemistry and Technologies in Drug Discovery,Clinical Drug Development
+PHY331H1,PHY198H1,PHY,8,9,physics,Introduction to Biological Physics,Physics at the Cutting Edge
+PHY357H1,PHY198H1,PHY,8,9,physics,Nuclear and Particle Physics,Physics at the Cutting Edge
+PHY407H1,PHY198H1,PHY,8,9,physics,Computational Physics,Physics at the Cutting Edge
+PHY428H1,PHY198H1,PHY,8,9,physics,Advanced Practical Physics II,Physics at the Cutting Edge
+PHY358H1,PHY265H1,PHY,8,9,quantum,Quantum Materials: from Atoms to Crystals,Quantum Information
+PHY456H1,PHY265H1,PHY,8,9,quantum,Quantum Mechanics II,Quantum Information
+PHY426H1,PHY331H1,PHY,7,8,physics,Advanced Practical Physics I,Introduction to Biological Physics
+PHY254H1,PHY356H1,PHY,4,5,mechanics,Classical Mechanics,Quantum Mechanics I
+PHY426H1,PHY357H1,PHY,7,8,physics,Advanced Practical Physics I,Nuclear and Particle Physics
+PHY331H1,PHY359H1,PHY,8,9,physics,Introduction to Biological Physics,Understanding Neural Networks using Physics
+PHY357H1,PHY359H1,PHY,8,9,physics,Nuclear and Particle Physics,Understanding Neural Networks using Physics
+PHY407H1,PHY359H1,PHY,8,9,physics,Computational Physics,Understanding Neural Networks using Physics
+PHY428H1,PHY359H1,PHY,8,9,physics,Advanced Practical Physics II,Understanding Neural Networks using Physics
+PHY331H1,PHY392H1,PHY,8,9,physics,Introduction to Biological Physics,Physics of Climate
+PHY357H1,PHY392H1,PHY,8,9,physics,Nuclear and Particle Physics,Physics of Climate
+PHY407H1,PHY392H1,PHY,8,9,physics,Computational Physics,Physics of Climate
+PHY428H1,PHY392H1,PHY,8,9,physics,Advanced Practical Physics II,Physics of Climate
+PHY426H1,PHY407H1,PHY,7,8,physics,Advanced Practical Physics I,Computational Physics
+PHY331H1,PHY429H1,PHY,8,9,physics,Introduction to Biological Physics,Advanced Practical Physics III
+PHY357H1,PHY429H1,PHY,8,9,physics,Nuclear and Particle Physics,Advanced Practical Physics III
+PHY407H1,PHY429H1,PHY,8,9,physics,Computational Physics,Advanced Practical Physics III
+PHY357H1,PHY431H1,PHY,8,9,physics,Nuclear and Particle Physics,Topics in Biological Physics
+PHY407H1,PHY431H1,PHY,8,9,physics,Computational Physics,Topics in Biological Physics
+PHY428H1,PHY431H1,PHY,8,9,physics,Advanced Practical Physics II,Topics in Biological Physics
+PHY456H1,PHY452H1,PHY,8,9,mechanics,Quantum Mechanics II,Statistical Mechanics
+PHY456H1,PHY454H1,PHY,8,9,mechanics,Quantum Mechanics II,Continuum Mechanics
+PHY331H1,PHY460H1,PHY,8,9,physics,Introduction to Biological Physics,Nonlinear Physics
+PHY357H1,PHY460H1,PHY,8,9,physics,Nuclear and Particle Physics,Nonlinear Physics
+PHY407H1,PHY460H1,PHY,8,9,physics,Computational Physics,Nonlinear Physics
+PHY428H1,PHY460H1,PHY,8,9,physics,Advanced Practical Physics II,Nonlinear Physics
+PHY331H1,PHY485H1,PHY,8,9,physics,Introduction to Biological Physics,Laser Physics
+PHY357H1,PHY485H1,PHY,8,9,physics,Nuclear and Particle Physics,Laser Physics
+PHY407H1,PHY485H1,PHY,8,9,physics,Computational Physics,Laser Physics
+PHY428H1,PHY485H1,PHY,8,9,physics,Advanced Practical Physics II,Laser Physics
+PHY331H1,PHY487H1,PHY,8,9,physics,Introduction to Biological Physics,Condensed Matter Physics
+PHY357H1,PHY487H1,PHY,8,9,physics,Nuclear and Particle Physics,Condensed Matter Physics
+PHY407H1,PHY487H1,PHY,8,9,physics,Computational Physics,Condensed Matter Physics
+PHY428H1,PHY487H1,PHY,8,9,physics,Advanced Practical Physics II,Condensed Matter Physics
+PHY331H1,PHY489H1,PHY,8,9,physics,Introduction to Biological Physics,Introduction to High Energy Physics
+PHY357H1,PHY489H1,PHY,8,9,physics,Nuclear and Particle Physics,Introduction to High Energy Physics
+PHY407H1,PHY489H1,PHY,8,9,physics,Computational Physics,Introduction to High Energy Physics
+PHY428H1,PHY489H1,PHY,8,9,physics,Advanced Practical Physics II,Introduction to High Energy Physics
+PHY358H1,PHY491H1,PHY,8,9,quantum,Quantum Materials: from Atoms to Crystals,Current Interpretations of Quantum Mechanics
+PHY331H1,PHY492H1,PHY,8,9,physics,Introduction to Biological Physics,Advanced Atmospheric Physics
+PHY357H1,PHY492H1,PHY,8,9,physics,Nuclear and Particle Physics,Advanced Atmospheric Physics
+PHY407H1,PHY492H1,PHY,8,9,physics,Computational Physics,Advanced Atmospheric Physics
+PHY428H1,PHY492H1,PHY,8,9,physics,Advanced Practical Physics II,Advanced Atmospheric Physics
+PSL372H1,PSL201Y1,PSL,7,8,physiology,Mammalian Physiology Laboratory,Basic Human Physiology
+PSL350H1,PSL304H1,PSL,7,8,molecular,Mammalian Molecular Biology,"Topics in Cellular, Molecular and Organismic Physiology I"
+PSL372H1,PSL304H1,PSL,7,8,physiology,Mammalian Physiology Laboratory,"Topics in Cellular, Molecular and Organismic Physiology I"
+PSL350H1,PSL305H1,PSL,7,8,molecular,Mammalian Molecular Biology,"Topics in Cellular, Molecular and Organismic Physiology II"
+PSL372H1,PSL305H1,PSL,7,8,physiology,Mammalian Physiology Laboratory,"Topics in Cellular, Molecular and Organismic Physiology II"
+PSL304H1,PSL378H1,PSL,8,9,physiology,"Topics in Cellular, Molecular and Organismic Physiology I",Field Physiology: Marine Mammal Autopsy
+PSL305H1,PSL378H1,PSL,8,9,physiology,"Topics in Cellular, Molecular and Organismic Physiology II",Field Physiology: Marine Mammal Autopsy
+PSL374H1,PSL378H1,PSL,8,9,physiology,Advanced Physiology Laboratory,Field Physiology: Marine Mammal Autopsy
+PSL304H1,PSL379H0,PSL,8,9,physiology,"Topics in Cellular, Molecular and Organismic Physiology I",Comparative Marine Mammal Physiology in the Field
+PSL305H1,PSL379H0,PSL,8,9,physiology,"Topics in Cellular, Molecular and Organismic Physiology II",Comparative Marine Mammal Physiology in the Field
+PSL374H1,PSL379H0,PSL,8,9,physiology,Advanced Physiology Laboratory,Comparative Marine Mammal Physiology in the Field
+PSL304H1,PSL424H1,PSL,8,9,cellular | molecular,"Topics in Cellular, Molecular and Organismic Physiology I",Cellular and Molecular Basis of Endocrine Disorders
+PSL305H1,PSL424H1,PSL,8,9,cellular | molecular,"Topics in Cellular, Molecular and Organismic Physiology II",Cellular and Molecular Basis of Endocrine Disorders
+PSL201Y1,PSL432H1,PSL,8,9,physiology,Basic Human Physiology,Theoretical Physiology
+PSL304H1,PSL432H1,PSL,8,9,physiology,"Topics in Cellular, Molecular and Organismic Physiology I",Theoretical Physiology
+PSL305H1,PSL432H1,PSL,8,9,physiology,"Topics in Cellular, Molecular and Organismic Physiology II",Theoretical Physiology
+PSL374H1,PSL432H1,PSL,8,9,physiology,Advanced Physiology Laboratory,Theoretical Physiology
+PSL304H1,PSL445H1,PSL,8,9,cellular | molecular,"Topics in Cellular, Molecular and Organismic Physiology I",Neuroscience: Cellular and Molecular
+PSL305H1,PSL445H1,PSL,8,9,cellular | molecular,"Topics in Cellular, Molecular and Organismic Physiology II",Neuroscience: Cellular and Molecular
+PSL441H1,PSL445H1,PSL,8,9,neuroscience,"Systems Neuroscience I: Neuroanatomy, Neurophysiology and Higher Cognition",Neuroscience: Cellular and Molecular
+PSL201Y1,PSL452H1,PSL,8,9,physiology,Basic Human Physiology,Membrane Physiology
+PSL304H1,PSL452H1,PSL,8,9,physiology,"Topics in Cellular, Molecular and Organismic Physiology I",Membrane Physiology
+PSL305H1,PSL452H1,PSL,8,9,physiology,"Topics in Cellular, Molecular and Organismic Physiology II",Membrane Physiology
+PSL374H1,PSL452H1,PSL,8,9,physiology,Advanced Physiology Laboratory,Membrane Physiology
+PSL304H1,PSL462H1,PSL,8,9,molecular,"Topics in Cellular, Molecular and Organismic Physiology I",Molecular Aspects of Cardiovascular Function
+PSL305H1,PSL462H1,PSL,8,9,molecular,"Topics in Cellular, Molecular and Organismic Physiology II",Molecular Aspects of Cardiovascular Function
+PSL201Y1,PSL470H1,PSL,8,9,physiology,Basic Human Physiology,Cardiovascular Physiology
+PSL304H1,PSL470H1,PSL,8,9,physiology,"Topics in Cellular, Molecular and Organismic Physiology I",Cardiovascular Physiology
+PSL305H1,PSL470H1,PSL,8,9,physiology,"Topics in Cellular, Molecular and Organismic Physiology II",Cardiovascular Physiology
+PSL374H1,PSL470H1,PSL,8,9,physiology,Advanced Physiology Laboratory,Cardiovascular Physiology
+PSL201Y1,PSL472H1,PSL,8,9,physiology,Basic Human Physiology,Sleep Physiology and Chronobiology
+PSL304H1,PSL472H1,PSL,8,9,physiology,"Topics in Cellular, Molecular and Organismic Physiology I",Sleep Physiology and Chronobiology
+PSL305H1,PSL472H1,PSL,8,9,physiology,"Topics in Cellular, Molecular and Organismic Physiology II",Sleep Physiology and Chronobiology
+PSL374H1,PSL472H1,PSL,8,9,physiology,Advanced Physiology Laboratory,Sleep Physiology and Chronobiology
+PSL304H1,PSL480H1,PSL,8,9,physiology,"Topics in Cellular, Molecular and Organismic Physiology I",Diving Physiology of Marine Mammals
+PSL305H1,PSL480H1,PSL,8,9,physiology,"Topics in Cellular, Molecular and Organismic Physiology II",Diving Physiology of Marine Mammals
+PSL374H1,PSL480H1,PSL,8,9,physiology,Advanced Physiology Laboratory,Diving Physiology of Marine Mammals
+PSL201Y1,PSL496Y1,PSL,8,9,physiology,Basic Human Physiology,Translational Physiology Research Project
+PSL304H1,PSL496Y1,PSL,8,9,physiology,"Topics in Cellular, Molecular and Organismic Physiology I",Translational Physiology Research Project
+PSL305H1,PSL496Y1,PSL,8,9,physiology,"Topics in Cellular, Molecular and Organismic Physiology II",Translational Physiology Research Project
+PSL374H1,PSL496Y1,PSL,8,9,physiology,Advanced Physiology Laboratory,Translational Physiology Research Project
+PSL201Y1,PSL497H1,PSL,8,9,physiology,Basic Human Physiology,Translational Physiology Research Project
+PSL304H1,PSL497H1,PSL,8,9,physiology,"Topics in Cellular, Molecular and Organismic Physiology I",Translational Physiology Research Project
+PSL305H1,PSL497H1,PSL,8,9,physiology,"Topics in Cellular, Molecular and Organismic Physiology II",Translational Physiology Research Project
+PSL374H1,PSL497H1,PSL,8,9,physiology,Advanced Physiology Laboratory,Translational Physiology Research Project
+PSL201Y1,PSL498Y1,PSL,8,9,physiology,Basic Human Physiology,Project in Physiology
+PSL201Y1,PSL499H1,PSL,8,9,physiology,Basic Human Physiology,Project in Physiology
+PSY349H1,PSY203H1,PSY,8,9,psychological,Laboratory in Social Psychological Field Methods,Psychological Research
+PSY349H1,PSY305H1,PSY,8,9,psychological,Laboratory in Social Psychological Field Methods,The Treatment of Psychological Data
+PSY329H1,PSY313H1,PSY,8,9,psychology,Social Psychology Laboratory,Psychology of Aging
+PSY210H1,PSY329H1,PSY,7,8,psychology,Introduction to Developmental Psychology,Social Psychology Laboratory
+PSY270H1,PSY329H1,PSY,7,8,psychology,Introduction to Cognitive Psychology,Social Psychology Laboratory
+PSY349H1,PSY330H1,PSY,8,9,psychological,Laboratory in Social Psychological Field Methods,Psychological Measurement
+PSY329H1,PSY333H1,PSY,8,9,psychology,Social Psychology Laboratory,Health Psychology
+PSY362H1,PSY342H1,PSY,8,9,cognition,Animal Cognition,Cognition and Psychopathology
+PSY379H1,PSY360H1,PSY,8,9,learning,Human Memory and Learning Laboratory,Associative Learning
+PSY359H1,PSY372H1,PSY,8,9,human,Human Neuroimaging Laboratory,Human Memory
+PSY379H1,PSY372H1,PSY,8,9,human | memory,Human Memory and Learning Laboratory,Human Memory
+PSY329H1,PSY378H1,PSY,8,9,psychology,Social Psychology Laboratory,Engineering Psychology
+PSY319H1,PSY410H1,PSY,8,9,developmental,Developmental Laboratory,Developmental Psychology Seminar
+PSY329H1,PSY410H1,PSY,8,9,psychology,Social Psychology Laboratory,Developmental Psychology Seminar
+PSY329H1,PSY417H1,PSY,8,9,social,Social Psychology Laboratory,Aging and Social Cognition
+PSY349H1,PSY417H1,PSY,8,9,social,Laboratory in Social Psychological Field Methods,Aging and Social Cognition
+PSY362H1,PSY417H1,PSY,8,9,cognition,Animal Cognition,Aging and Social Cognition
+PSY379H1,PSY460H1,PSY,8,9,learning,Human Memory and Learning Laboratory,Seminar in Learning
+PSY359H1,PSY470H1,PSY,8,9,human,Human Neuroimaging Laboratory,Seminar in Human Memory
+PSY379H1,PSY470H1,PSY,8,9,human | memory,Human Memory and Learning Laboratory,Seminar in Human Memory
+PSY362H1,PSY471H1,PSY,8,9,cognition,Animal Cognition,Seminar in Cognition
+PSY329H1,PSY473H1,PSY,8,9,social,Social Psychology Laboratory,Social Cognitive Neuroscience
+PSY349H1,PSY473H1,PSY,8,9,social,Laboratory in Social Psychological Field Methods,Social Cognitive Neuroscience
+PSY329H1,PSY474H1,PSY,8,9,psychology,Social Psychology Laboratory,Computation in Psychology
+PSY389H1,PSY480H1,PSY,8,9,perception,Perception Laboratory,Seminar in Perception
+PSY379H1,PSY492H1,PSY,8,9,learning | memory,Human Memory and Learning Laboratory,Neurobiology of Learning and Memory
+PSY329H1,PSY494H1,PSY,8,9,psychology,Social Psychology Laboratory,Physiology and Psychology of Emotion
+STA220H1,STA237H1,STA,4,5,statistics,The Practice of Statistics I,"Probability, Statistics and Data Analysis I"
+STA288H1,STA237H1,STA,4,5,statistics,Statistics and Scientific Inquiry in the Life Sciences,"Probability, Statistics and Data Analysis I"
+STA221H1,STA238H1,STA,5,6,statistics,The Practice of Statistics II,"Probability, Statistics and Data Analysis II"
+STA221H1,STA248H1,STA,5,6,statistics,The Practice of Statistics II,Statistics for Computer Scientists
+STA220H1,STA257H1,STA,4,5,statistics,The Practice of Statistics I,Probability and Statistics I
+STA288H1,STA257H1,STA,4,5,statistics,Statistics and Scientific Inquiry in the Life Sciences,Probability and Statistics I
+STA221H1,STA261H1,STA,5,6,statistics,The Practice of Statistics II,Probability and Statistics II
+STA237H1,STA261H1,STA,5,6,probability | statistics,"Probability, Statistics and Data Analysis I",Probability and Statistics II
+STA247H1,STA261H1,STA,5,6,probability,Probability with Computer Applications,Probability and Statistics II
+STA303H1,STA272H1,STA,8,9,data,Methods of Data Analysis II,Statistical Models for Data Science
+STA304H1,STA272H1,STA,8,9,data,"Surveys, Sampling and Observational Data",Statistical Models for Data Science
+STA314H1,STA272H1,STA,8,9,statistical,Statistical Methods for Machine Learning I,Statistical Models for Data Science
+STA302H1,STA304H1,STA,7,8,data,Methods of Data Analysis I,"Surveys, Sampling and Observational Data"
+STA303H1,STA313H1,STA,8,9,data,Methods of Data Analysis II,Data Visualization
+STA304H1,STA313H1,STA,8,9,data,"Surveys, Sampling and Observational Data",Data Visualization
+STA355H1,STA314H1,STA,7,8,statistical,Theory of Statistical Practice,Statistical Methods for Machine Learning I
+STA238H1,STA347H1,STA,6,7,probability,"Probability, Statistics and Data Analysis II",Probability
+STA261H1,STA347H1,STA,6,7,probability,Probability and Statistics II,Probability
+STA347H1,STA357H1,STA,7,8,probability,Probability,Theoretical Probability
+STA452H1,STA365H1,STA,8,9,statistics,Mathematical Statistics I,Applied Bayesian Statistics
+STA314H1,STA410H1,STA,8,9,statistical,Statistical Methods for Machine Learning I,Statistical Computation
+STA314H1,STA422H1,STA,8,9,statistical,Statistical Methods for Machine Learning I,Theory of Statistical Inference
+STA303H1,STA437H1,STA,8,9,data,Methods of Data Analysis II,Methods for Multivariate Data
+STA304H1,STA437H1,STA,8,9,data,"Surveys, Sampling and Observational Data",Methods for Multivariate Data
+STA452H1,STA442H1,STA,8,9,statistics,Mathematical Statistics I,Methods of Applied Statistics
+STA304H1,STA465H1,STA,8,9,data,"Surveys, Sampling and Observational Data",Spatial Data Analysis
+STA314H1,STA480H1,STA,8,9,statistical,Statistical Methods for Machine Learning I,Fundamentals of Statistical Genetics
+STA314H1,STA490Y1,STA,8,9,statistical,Statistical Methods for Machine Learning I,"Statistical Consultation, Communication, and Collaboration"
