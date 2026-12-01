@@ -1,0 +1,42 @@
+code,block,block_size,stratum,block_order,title,subject_code,url,in_lcc,domain,scope_method,area,campus,level
+CHM135H1,76,1,1,16,Chemistry: Physical Principles,CHM,https://artsci.calendar.utoronto.ca/course/chm135h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,100
+CHM136H1,77,1,2,17,Introductory Organic Chemistry I,CHM,https://artsci.calendar.utoronto.ca/course/chm136h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,100
+CHM151Y1,78,1,2,18,Chemistry: The Molecular Science,CHM,https://artsci.calendar.utoronto.ca/course/chm151y1,True,physical,science_area_and_course_series,CHM,A&S catalogue,100
+CHM220H1,81,1,3,237,Physical Chemistry for Life Sciences,CHM,https://artsci.calendar.utoronto.ca/course/chm220h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,200
+CHM222H1,82,1,3,383,Introduction to Physical Chemistry,CHM,https://artsci.calendar.utoronto.ca/course/chm222h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,200
+CHM228H1,84,1,3,238,Mathematical Methods for Chemical Sciences,CHM,https://artsci.calendar.utoronto.ca/course/chm228h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,200
+CHM223H1,83,1,4,384,Physical Chemistry: The Molecular Viewpoint,CHM,https://artsci.calendar.utoronto.ca/course/chm223h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,200
+CHM236H1,86,1,6,30,Introductory Inorganic Chemistry I,CHM,https://artsci.calendar.utoronto.ca/course/chm236h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,200
+CHM237H1,87,1,7,31,Introductory Inorganic Chemistry II,CHM,https://artsci.calendar.utoronto.ca/course/chm237h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,200
+CHM247H1,88,1,7,32,Introductory Organic Chemistry II,CHM,https://artsci.calendar.utoronto.ca/course/chm247h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,200
+CHM249H1,89,1,7,33,Organic Chemistry,CHM,https://artsci.calendar.utoronto.ca/course/chm249h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,200
+CHM210H1,79,1,8,217,Chemistry of Environmental Change,CHM,https://artsci.calendar.utoronto.ca/course/chm210h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,200
+CHM217H1,80,1,8,236,Introduction to Analytical Chemistry,CHM,https://artsci.calendar.utoronto.ca/course/chm217h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,200
+CHM310H1,91,1,8,241,Environmental Fate and Toxicity of Organic Contaminants,CHM,https://artsci.calendar.utoronto.ca/course/chm310h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,300
+CHM326H1,92,1,8,385,Introductory Quantum Mechanics and Spectroscopy,CHM,https://artsci.calendar.utoronto.ca/course/chm326h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,300
+CHM328H1,93,1,8,386,Modern Physical Chemistry,CHM,https://artsci.calendar.utoronto.ca/course/chm328h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,300
+CHM338H1,94,1,8,37,Intermediate Inorganic Chemistry,CHM,https://artsci.calendar.utoronto.ca/course/chm338h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,300
+CHM342H1,95,1,8,38,"Synthetic Organic Chemistry: Fundamental Principles, Methods and Applications in Pharmaceutical and Natural Product Synthesis",CHM,https://artsci.calendar.utoronto.ca/course/chm342h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,300
+CHM343H1,96,1,8,39,Organic Synthesis Techniques,CHM,https://artsci.calendar.utoronto.ca/course/chm343h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,300
+CHM347H1,97,1,8,40,Organic Chemistry of Biological Compounds,CHM,https://artsci.calendar.utoronto.ca/course/chm347h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,300
+CHM348H1,98,1,8,41,Organic Reaction Mechanisms,CHM,https://artsci.calendar.utoronto.ca/course/chm348h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,300
+CHM355H1,99,1,8,387,Introduction to Inorganic and Polymer Materials Chemistry,CHM,https://artsci.calendar.utoronto.ca/course/chm355h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,300
+CHM229H1,85,1,9,239,Data Analysis in Chemistry,CHM,https://artsci.calendar.utoronto.ca/course/chm229h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,200
+CHM295H1,90,1,9,240,Research Experience in Chemistry,CHM,https://artsci.calendar.utoronto.ca/course/chm295h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,200
+CHM379H1,100,1,9,42,Biomolecular Chemistry,CHM,https://artsci.calendar.utoronto.ca/course/chm379h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,300
+CHM410H1,101,1,9,242,Analytical Environmental Chemistry,CHM,https://artsci.calendar.utoronto.ca/course/chm410h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,400
+CHM414H1,102,1,9,388,Biosensors and Chemical Sensors,CHM,https://artsci.calendar.utoronto.ca/course/chm414h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,400
+CHM415H1,103,1,9,389,Topics in Atmospheric Chemistry,CHM,https://artsci.calendar.utoronto.ca/course/chm415h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,400
+CHM423H1,104,1,9,390,Applications of Quantum Mechanics,CHM,https://artsci.calendar.utoronto.ca/course/chm423h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,400
+CHM427H1,105,1,9,391,Statistical Mechanics,CHM,https://artsci.calendar.utoronto.ca/course/chm427h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,400
+CHM432H1,106,1,9,43,Organometallic Chemistry and Catalysis,CHM,https://artsci.calendar.utoronto.ca/course/chm432h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,400
+CHM437H1,107,1,9,44,Bioinorganic Chemistry,CHM,https://artsci.calendar.utoronto.ca/course/chm437h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,400
+CHM440H1,108,1,9,45,Advanced Synthetic Organic Chemistry: Synthetic Methods and Applications from the Pharmaceutical and Biotech Sectors,CHM,https://artsci.calendar.utoronto.ca/course/chm440h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,400
+CHM441H1,109,1,9,46,Spectroscopic Analysis in Organic Chemistry,CHM,https://artsci.calendar.utoronto.ca/course/chm441h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,400
+CHM443H1,110,1,9,392,Physical Organic Chemistry,CHM,https://artsci.calendar.utoronto.ca/course/chm443h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,400
+CHM447H1,111,1,9,47,Bio-organic Chemistry,CHM,https://artsci.calendar.utoronto.ca/course/chm447h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,400
+CHM455H1,112,1,9,393,Advanced Materials Chemistry,CHM,https://artsci.calendar.utoronto.ca/course/chm455h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,400
+CHM456H1,113,1,9,394,Organic Materials Chemistry,CHM,https://artsci.calendar.utoronto.ca/course/chm456h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,400
+CHM457H1,114,1,9,395,Polymer Chemistry,CHM,https://artsci.calendar.utoronto.ca/course/chm457h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,400
+CHM458H1,115,1,9,396,"Soft Materials for Life, Energy, and the Environment",CHM,https://artsci.calendar.utoronto.ca/course/chm458h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,400
+CHM479H1,116,1,9,48,Biological Chemistry,CHM,https://artsci.calendar.utoronto.ca/course/chm479h1,True,physical,science_area_and_course_series,CHM,A&S catalogue,400

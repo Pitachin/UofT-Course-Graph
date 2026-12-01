@@ -1,0 +1,5 @@
+code,block,block_size,stratum,block_order,title,subject_code,url,in_lcc,domain,scope_method,area,campus,level
+RSM338H1,679,1,9,686,Applications of Machine Learning in Finance,RSM,https://artsci.calendar.utoronto.ca/course/rsm338h1,True,formal,individual_content_review,RSM,A&S catalogue,300
+RSM371H1,680,1,9,564,Data and Information Management for Business Analytics,RSM,https://artsci.calendar.utoronto.ca/course/rsm371h1,True,formal,individual_content_review,RSM,A&S catalogue,300
+RSM384H1,681,1,9,687,Sports Analytics,RSM,https://artsci.calendar.utoronto.ca/course/rsm384h1,True,formal,individual_content_review,RSM,A&S catalogue,300
+RSM470H1,682,1,9,688,Management Science Modeling with Spreadsheets,RSM,https://artsci.calendar.utoronto.ca/course/rsm470h1,True,formal,individual_content_review,RSM,A&S catalogue,400

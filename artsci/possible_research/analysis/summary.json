@@ -1,0 +1,345 @@
+{
+  "graph_input_sha256": "a782a3a343f7c26b6c7303923271f6ca039a2cad5203ef4cded3a0bd5cfcdd6b",
+  "reference_implementation": "11d437e",
+  "packages": {
+    "networkx": "3.6.1",
+    "numpy": "2.4.6",
+    "pandas": "3.1.1",
+    "scipy": "1.17.1",
+    "matplotlib": "3.11.2",
+    "igraph": "1.0.0"
+  },
+  "repetitions": 1000,
+  "seed": 221001,
+  "full": {
+    "nodes": 5368,
+    "edges": 7386,
+    "isolates": 2721,
+    "isolate_pct": 50.689269746646794,
+    "weak_components": 2830,
+    "component_size_frequency": {
+      "1": 2721,
+      "2": 43,
+      "3": 15,
+      "4": 9,
+      "5": 7,
+      "6": 7,
+      "7": 4,
+      "8": 3,
+      "9": 3,
+      "10": 4,
+      "11": 1,
+      "12": 2,
+      "14": 1,
+      "15": 2,
+      "16": 1,
+      "18": 1,
+      "20": 2,
+      "27": 1,
+      "41": 1,
+      "43": 1,
+      "2020": 1
+    },
+    "density": 0.0002563688178877542,
+    "sources": 3272,
+    "sinks": 4299,
+    "dag": false
+  },
+  "lcc": {
+    "nodes": 2020,
+    "edges": 6643,
+    "isolates": 0,
+    "isolate_pct": 0.0,
+    "weak_components": 1,
+    "component_size_frequency": {
+      "2020": 1
+    },
+    "density": 0.0016288330170312721,
+    "sources": 354,
+    "sinks": 1240,
+    "dag": false
+  },
+  "verification": {
+    "pairs_reviewed": 2502,
+    "accepted": 1790,
+    "remaining": 711
+  },
+  "degree": {
+    "one_or_two_in_pct": 44.05940594059406,
+    "zero_out_pct": 61.386138613861384,
+    "degree_correlation": {
+      "r": -0.03871626609346196,
+      "p": 0.08191963681990946,
+      "n": 2020
+    },
+    "pr_betweenness_correlation": {
+      "r": 0.23204622765192828,
+      "p": 4.2256369252740144e-26,
+      "n": 2020
+    },
+    "mean_in": 3.2886138613861386,
+    "high_degree_threshold": 19,
+    "high_degree_n": 109,
+    "high_degree_out_share": 0.9080042689434366
+  },
+  "pagerank_validation": {
+    "max_residual": 2.708944180085382e-14,
+    "max_normalized_difference": 4.212038703932386e-14,
+    "max_rank_inversion": 5.800481622797449e-17
+  },
+  "rankings_top20_overlap": {
+    "out_degree": [
+      "BIO230H1",
+      "CIN105Y1",
+      "MAT158H1"
+    ],
+    "betweenness": [
+      "BIO230H1"
+    ]
+  },
+  "power_law": [
+    {
+      "measure": "in_degree",
+      "k_min": 17,
+      "gamma": 15.183980180943125,
+      "ks": 0.05960588309076577,
+      "tail_n": 12,
+      "tail_pct": 0.594059405940594,
+      "reps": 1000,
+      "seed": 221001,
+      "exceedances": 431,
+      "p_boot": 0.431,
+      "mc_se": 0.015660108556456432,
+      "pl_loglik": -15.071387938755791,
+      "exp_loglik": -15.158203246486487,
+      "lognormal_loglik": -15.070919486810453,
+      "geometric_p": 0.5454545454545454,
+      "lognormal_mu": -74349.19720403224,
+      "lognormal_sigma": 72.54285307804885,
+      "lognormal_converged": true,
+      "delta_aic_exp_minus_pl": 0.17363061546139136,
+      "delta_aic_lognormal_minus_pl": 1.9990630961093245,
+      "mc_ci95_low": 0.4000486224245832,
+      "mc_ci95_high": 0.46235875955960865,
+      "decision": "fail_to_reject"
+    },
+    {
+      "measure": "out_degree",
+      "k_min": 2,
+      "gamma": 1.7797575210627488,
+      "ks": 0.04462027862230211,
+      "tail_n": 567,
+      "tail_pct": 28.06930693069307,
+      "reps": 1000,
+      "seed": 221002,
+      "exceedances": 0,
+      "p_boot": 0.0,
+      "mc_se": 0.0,
+      "pl_loglik": -1694.118040345872,
+      "exp_loglik": -1863.198580108751,
+      "lognormal_loglik": -1682.8970033965068,
+      "geometric_p": 0.09670816987890159,
+      "lognormal_mu": -1.1175080545792404,
+      "lognormal_sigma": 2.2058082812170587,
+      "lognormal_converged": true,
+      "delta_aic_exp_minus_pl": 338.16107952575794,
+      "delta_aic_lognormal_minus_pl": -20.44207389873054,
+      "mc_ci95_low": 0.0,
+      "mc_ci95_high": 0.003682083896639526,
+      "decision": "reject"
+    },
+    {
+      "measure": "total_degree",
+      "k_min": 10,
+      "gamma": 2.6843535841969905,
+      "ks": 0.04133950852305113,
+      "tail_n": 383,
+      "tail_pct": 18.96039603960396,
+      "reps": 1000,
+      "seed": 221003,
+      "exceedances": 36,
+      "p_boot": 0.036,
+      "mc_se": 0.005891010100144117,
+      "pl_loglik": -1274.2072976008521,
+      "exp_loglik": -1334.3164204043564,
+      "lognormal_loglik": -1274.084832833174,
+      "geometric_p": 0.08005852842809365,
+      "lognormal_mu": -17.950145702369397,
+      "lognormal_sigma": 3.563282216790574,
+      "lognormal_converged": true,
+      "delta_aic_exp_minus_pl": 120.21824560700861,
+      "delta_aic_lognormal_minus_pl": 1.7550704646437225,
+      "mc_ci95_low": 0.02533891492983785,
+      "mc_ci95_high": 0.049492911718012365,
+      "decision": "reject"
+    }
+  ],
+  "top_courses": {
+    "in_degree": {
+      "code": "HPS445H1",
+      "score": 22
+    },
+    "out_degree": {
+      "code": "ECO220Y1",
+      "score": 147
+    },
+    "total_degree": {
+      "code": "ECO220Y1",
+      "score": 158
+    },
+    "pagerank_paper": {
+      "code": "EAS103H1",
+      "score": 55.77189133804568
+    },
+    "betweenness": {
+      "code": "ECO220Y1",
+      "score": 1073.8701298701294
+    }
+  },
+  "strata": 9,
+  "scc_blocks": 2019,
+  "cyclic_components": [
+    {
+      "members": [
+        "HIS394H1",
+        "HIS481H1"
+      ],
+      "example": [
+        [
+          "HIS394H1",
+          "HIS481H1"
+        ],
+        [
+          "HIS481H1",
+          "HIS394H1"
+        ]
+      ],
+      "edges": [
+        {
+          "source": "HIS394H1",
+          "target": "HIS481H1",
+          "classification": "credit_pool_member",
+          "reason": "",
+          "earlier_edge": "True",
+          "earlier_unconfirmed": "False",
+          "possible": true,
+          "mandatory": "False",
+          "tags": "credit_pool_member",
+          "certificate": "manual_membership",
+          "url": "https://artsci.calendar.utoronto.ca/search-courses?page=83",
+          "prerequisite": "14.0 credits and 1.0 credit from the following: HIS319H1 , AFR370H1 , HIS322H1 1, HIS342H1 1, HIS352H1 1, HIS383Y1 , HIS394H1"
+        },
+        {
+          "source": "HIS481H1",
+          "target": "HIS394H1",
+          "classification": "alternative",
+          "reason": "",
+          "earlier_edge": "True",
+          "earlier_unconfirmed": "False",
+          "possible": true,
+          "mandatory": "False",
+          "tags": "alternative",
+          "certificate": "independent_complete_expression",
+          "url": "https://artsci.calendar.utoronto.ca/search-courses?page=81",
+          "prerequisite": "HIS295Y1 / HIS297Y1 / HIS383H1 / HIS383Y1 / HIS386H1 / HIS481H1 / NEW160Y1 / NEW261Y1 / AFR351Y1 / POL301Y1 / POL361H1 or by permission from the Instructor."
+        }
+      ]
+    }
+  ],
+  "hidden_candidates": 2995,
+  "area": {
+    "groups": 96,
+    "edges": 294,
+    "leaders": {
+      "in_degree": [
+        "ENV",
+        "HMB"
+      ],
+      "out_degree": [
+        "MAT"
+      ],
+      "pagerank_paper": [
+        "MAT"
+      ],
+      "betweenness": [
+        "HMB"
+      ],
+      "intradependence": [
+        "EUR",
+        "JPE"
+      ]
+    },
+    "maximum_mutual_cliques": [
+      [
+        "BCH",
+        "CSB",
+        "MGY",
+        "PSL"
+      ],
+      [
+        "CSB",
+        "HMB",
+        "MGY",
+        "PSL"
+      ]
+    ],
+    "pagerank_check": {
+      "max_residual": 3.552713678800501e-15,
+      "max_normalized_difference": 7.167877402736167e-15,
+      "max_rank_inversion": 0.0
+    },
+    "strongest": [
+      {
+        "source": "ENG",
+        "receiver": "JFL",
+        "inverse_surprisal": "Infinity",
+        "reverse": 0.0,
+        "difference": "Infinity",
+        "edges": 1
+      },
+      {
+        "source": "CAS",
+        "receiver": "JHA",
+        "inverse_surprisal": 1.701297528018137,
+        "reverse": 0.0,
+        "difference": 1.701297528018137,
+        "edges": 10
+      },
+      {
+        "source": "JEG",
+        "receiver": "JGE",
+        "inverse_surprisal": 1.4426950408889634,
+        "reverse": 0.0,
+        "difference": 1.4426950408889634,
+        "edges": 1
+      }
+    ],
+    "asymmetric": [
+      {
+        "source": "ENG",
+        "receiver": "JFL",
+        "inverse_surprisal": "Infinity",
+        "reverse": 0.0,
+        "difference": "Infinity",
+        "edges": 1
+      },
+      {
+        "source": "CAS",
+        "receiver": "JHA",
+        "inverse_surprisal": 1.701297528018137,
+        "reverse": 0.0,
+        "difference": 1.701297528018137,
+        "edges": 10
+      },
+      {
+        "source": "JEG",
+        "receiver": "JGE",
+        "inverse_surprisal": 1.4426950408889634,
+        "reverse": 0.0,
+        "difference": 1.4426950408889634,
+        "edges": 1
+      }
+    ],
+    "maximum_clique_size": 4
+  }
+}

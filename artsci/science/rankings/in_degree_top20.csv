@@ -1,0 +1,21 @@
+code,position,title,in_degree
+CSC311H1,1,Introduction to Machine Learning,19
+PSY380H1,2,Vision Science,18
+EEB440H1,3,Ecology and Evolution of Plant-Animal Interactions,17
+PSY390H1,4,Behavioural Genetics,17
+PSY493H1,5,Cognitive Neuroscience,17
+PSY494H1,6,Physiology and Psychology of Emotion,17
+PSY362H1,7,Animal Cognition,16
+PSY473H1,8,Social Cognitive Neuroscience,16
+PSY496H1,9,Cognitive Dysfunction in Neurological Disorders,16
+PSY396H1,10,Neurochemical Basis of Behaviour,15
+PSY397H1,11,Biological Rhythms,15
+PSY492H1,12,Neurobiology of Learning and Memory,15
+STA272H1,13,Statistical Models for Data Science,15
+CHM222H1,14,Introduction to Physical Chemistry,14
+ENV238H1,15,Physics of the Changing Environment B,14
+PSY342H1,16,Cognition and Psychopathology,14
+PSY371H1,17,Higher Cognitive Processes,14
+PSY372H1,18,Human Memory,14
+PSY378H1,19,Engineering Psychology,14
+PSY475H1,20,Attention and Performance,14

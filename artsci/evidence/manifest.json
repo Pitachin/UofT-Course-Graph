@@ -1,0 +1,2788 @@
+{
+  "https://artsci.calendar.utoronto.ca/search-courses": {
+    "file": "3c4d0090cc611f872eaec3e52a6861f48f36e4fb00bccbc0f8d1ddc4b5ce733d.html.gz",
+    "sha256": "3c4d0090cc611f872eaec3e52a6861f48f36e4fb00bccbc0f8d1ddc4b5ce733d",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses",
+    "status": 200,
+    "captured": "2026-12-01T00:28:29.626490+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=0": {
+    "file": "4627dedfe79149b86118a81fb916023725ddfbcbb443ab6aef55f215fd65b239.html.gz",
+    "sha256": "4627dedfe79149b86118a81fb916023725ddfbcbb443ab6aef55f215fd65b239",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=0",
+    "status": 200,
+    "captured": "2026-12-01T00:28:29.977348+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=1": {
+    "file": "c755a673446c65512c6966467bc3fb1e989aa5c9c7c8f6a189c927e573be756f.html.gz",
+    "sha256": "c755a673446c65512c6966467bc3fb1e989aa5c9c7c8f6a189c927e573be756f",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=1",
+    "status": 200,
+    "captured": "2026-12-01T00:28:30.273174+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=2": {
+    "file": "4b2d64903c33f3419092c44a6819e2d01a57da7d83ff5ef2cd2caf7bd0009543.html.gz",
+    "sha256": "4b2d64903c33f3419092c44a6819e2d01a57da7d83ff5ef2cd2caf7bd0009543",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=2",
+    "status": 200,
+    "captured": "2026-12-01T00:28:30.575113+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=3": {
+    "file": "8dfc86feac2a481b4996dfb532cc61918144f54647b1a124fc60825d82b4df08.html.gz",
+    "sha256": "8dfc86feac2a481b4996dfb532cc61918144f54647b1a124fc60825d82b4df08",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=3",
+    "status": 200,
+    "captured": "2026-12-01T00:28:30.868596+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=4": {
+    "file": "89fb90a1b6165103d57164abb5912d6d40850107547fb3aeebcc14f3193664c9.html.gz",
+    "sha256": "89fb90a1b6165103d57164abb5912d6d40850107547fb3aeebcc14f3193664c9",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=4",
+    "status": 200,
+    "captured": "2026-12-01T00:28:31.171004+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=5": {
+    "file": "274404079d914893c6055cebb78dfda92c4f6b2dfda372df3e4bfe6253e1fb80.html.gz",
+    "sha256": "274404079d914893c6055cebb78dfda92c4f6b2dfda372df3e4bfe6253e1fb80",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=5",
+    "status": 200,
+    "captured": "2026-12-01T00:28:31.469588+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=6": {
+    "file": "b7275e8b87816384ce92813acddea8b4aa71180e0b4c7210a95ed72974d8b7fb.html.gz",
+    "sha256": "b7275e8b87816384ce92813acddea8b4aa71180e0b4c7210a95ed72974d8b7fb",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=6",
+    "status": 200,
+    "captured": "2026-12-01T00:28:31.764373+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=7": {
+    "file": "c7165a79d9bbe500bb9f904ea5e5f118dde37dc21064d6ebd5e4a96fe82f4c15.html.gz",
+    "sha256": "c7165a79d9bbe500bb9f904ea5e5f118dde37dc21064d6ebd5e4a96fe82f4c15",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=7",
+    "status": 200,
+    "captured": "2026-12-01T00:28:32.100464+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=8": {
+    "file": "36b34901ed7adef6eaef49832040a40db5b607f2133b104c95ef066c8b36bc39.html.gz",
+    "sha256": "36b34901ed7adef6eaef49832040a40db5b607f2133b104c95ef066c8b36bc39",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=8",
+    "status": 200,
+    "captured": "2026-12-01T00:28:32.385332+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=9": {
+    "file": "e78aaf81972f4c169433b4d7f45ef79cbf6b9a78a059225a8466d1ccbe3269a6.html.gz",
+    "sha256": "e78aaf81972f4c169433b4d7f45ef79cbf6b9a78a059225a8466d1ccbe3269a6",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=9",
+    "status": 200,
+    "captured": "2026-12-01T00:28:32.671816+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=10": {
+    "file": "f414cfd098f122e8f78a453c3e425821d23176bab986da33fa79ccd4ec0f89ca.html.gz",
+    "sha256": "f414cfd098f122e8f78a453c3e425821d23176bab986da33fa79ccd4ec0f89ca",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=10",
+    "status": 200,
+    "captured": "2026-12-01T00:28:32.963028+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=11": {
+    "file": "8d77cd9710b0e627755ac1faadb2800691e4cc1441ed61a7591ab85843764ff6.html.gz",
+    "sha256": "8d77cd9710b0e627755ac1faadb2800691e4cc1441ed61a7591ab85843764ff6",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=11",
+    "status": 200,
+    "captured": "2026-12-01T00:28:33.240722+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=12": {
+    "file": "77403426ce1523f18f5f4313ef3330eba53f62ea59952df958ca7d55be17a1ec.html.gz",
+    "sha256": "77403426ce1523f18f5f4313ef3330eba53f62ea59952df958ca7d55be17a1ec",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=12",
+    "status": 200,
+    "captured": "2026-12-01T00:28:33.527943+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=13": {
+    "file": "e7a537cde346d903e2401b7ec37b0309e2d25893c4b3dce35ccda83dde182cd8.html.gz",
+    "sha256": "e7a537cde346d903e2401b7ec37b0309e2d25893c4b3dce35ccda83dde182cd8",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=13",
+    "status": 200,
+    "captured": "2026-12-01T00:28:33.827199+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=14": {
+    "file": "5074fc2a2843c0121092235b7011e10529d4b4177909673a0f9b938e6688796a.html.gz",
+    "sha256": "5074fc2a2843c0121092235b7011e10529d4b4177909673a0f9b938e6688796a",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=14",
+    "status": 200,
+    "captured": "2026-12-01T00:28:34.125434+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=15": {
+    "file": "9a6ed0c92774fb0aa2c8f01ff4eab3538e50ce60ea07a857b38cdcf348461eea.html.gz",
+    "sha256": "9a6ed0c92774fb0aa2c8f01ff4eab3538e50ce60ea07a857b38cdcf348461eea",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=15",
+    "status": 200,
+    "captured": "2026-12-01T00:28:34.425512+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=16": {
+    "file": "e3d2f40c796421278e0c829810443a07475080bd30b56fc6d71377f45b10ef09.html.gz",
+    "sha256": "e3d2f40c796421278e0c829810443a07475080bd30b56fc6d71377f45b10ef09",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=16",
+    "status": 200,
+    "captured": "2026-12-01T00:28:34.721084+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=17": {
+    "file": "82909920061654a50394580d2d54e7f05f7f5d0e0d768655da537c828afa79d6.html.gz",
+    "sha256": "82909920061654a50394580d2d54e7f05f7f5d0e0d768655da537c828afa79d6",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=17",
+    "status": 200,
+    "captured": "2026-12-01T00:28:35.006160+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=18": {
+    "file": "185ef76ab510b94fbca5d6c77beedca8f7d010f1e9d62f287dff67d577f58e92.html.gz",
+    "sha256": "185ef76ab510b94fbca5d6c77beedca8f7d010f1e9d62f287dff67d577f58e92",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=18",
+    "status": 200,
+    "captured": "2026-12-01T00:28:35.312676+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=19": {
+    "file": "e30e70727a5c70081b819e814bc388af4237321fcb20fe87c18c0b14f73fcb37.html.gz",
+    "sha256": "e30e70727a5c70081b819e814bc388af4237321fcb20fe87c18c0b14f73fcb37",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=19",
+    "status": 200,
+    "captured": "2026-12-01T00:28:35.612157+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=20": {
+    "file": "4bad6575fdbc74e4e40a7e995257a2fef6dd7f2562015681ef8c14fe885a15fd.html.gz",
+    "sha256": "4bad6575fdbc74e4e40a7e995257a2fef6dd7f2562015681ef8c14fe885a15fd",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=20",
+    "status": 200,
+    "captured": "2026-12-01T00:28:35.894910+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=21": {
+    "file": "f90723de7c5a7b01035599bcf8c3c77b66e97f39c74673c6f82026e6d06d9896.html.gz",
+    "sha256": "f90723de7c5a7b01035599bcf8c3c77b66e97f39c74673c6f82026e6d06d9896",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=21",
+    "status": 200,
+    "captured": "2026-12-01T00:28:36.181503+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=22": {
+    "file": "4c3552bcf3831a12051eaf6650bc03ab501ac59b804a027d55d448992481b96b.html.gz",
+    "sha256": "4c3552bcf3831a12051eaf6650bc03ab501ac59b804a027d55d448992481b96b",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=22",
+    "status": 200,
+    "captured": "2026-12-01T00:28:36.485248+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=23": {
+    "file": "3aab7fe60115ebff8268aa5cee193a71bddb7fd0cb3e42fdded92ca35371fc9a.html.gz",
+    "sha256": "3aab7fe60115ebff8268aa5cee193a71bddb7fd0cb3e42fdded92ca35371fc9a",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=23",
+    "status": 200,
+    "captured": "2026-12-01T00:28:36.776468+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=24": {
+    "file": "3c46a4a9f1fc37daa2e8f0728901b568c8f0ec868160389359e55ec0ae8e1a9f.html.gz",
+    "sha256": "3c46a4a9f1fc37daa2e8f0728901b568c8f0ec868160389359e55ec0ae8e1a9f",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=24",
+    "status": 200,
+    "captured": "2026-12-01T00:28:37.063656+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=25": {
+    "file": "78dbc9140115ab7a5af4c1959cd1c768033a088542a6010dfaf5302d6d6402aa.html.gz",
+    "sha256": "78dbc9140115ab7a5af4c1959cd1c768033a088542a6010dfaf5302d6d6402aa",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=25",
+    "status": 200,
+    "captured": "2026-12-01T00:28:37.358952+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=26": {
+    "file": "ab953301afcef09ebb80dac858d186810d9fa8990b5fa7e2c8f62f3045ed132e.html.gz",
+    "sha256": "ab953301afcef09ebb80dac858d186810d9fa8990b5fa7e2c8f62f3045ed132e",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=26",
+    "status": 200,
+    "captured": "2026-12-01T00:28:38.076178+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=27": {
+    "file": "74574d4dc8e60071d2f4eaf6d6ecd3113caffe574178944fe6e44efd39bb8ac1.html.gz",
+    "sha256": "74574d4dc8e60071d2f4eaf6d6ecd3113caffe574178944fe6e44efd39bb8ac1",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=27",
+    "status": 200,
+    "captured": "2026-12-01T00:28:38.367127+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=28": {
+    "file": "9e322ed3c66a66d91e18d0a85f1fc66af488747408fe75c95de814166d0b01b0.html.gz",
+    "sha256": "9e322ed3c66a66d91e18d0a85f1fc66af488747408fe75c95de814166d0b01b0",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=28",
+    "status": 200,
+    "captured": "2026-12-01T00:28:38.663872+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=29": {
+    "file": "99ed7aa15d5569373d936f60c4c930d029bf215a61a2bb5a2eb1262fdb4c5c50.html.gz",
+    "sha256": "99ed7aa15d5569373d936f60c4c930d029bf215a61a2bb5a2eb1262fdb4c5c50",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=29",
+    "status": 200,
+    "captured": "2026-12-01T00:28:38.953557+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=30": {
+    "file": "ab13ebd99c4c8b1f091866c8c8cb38cfb85fd9eb009644f958c0eaa0c3a16fb8.html.gz",
+    "sha256": "ab13ebd99c4c8b1f091866c8c8cb38cfb85fd9eb009644f958c0eaa0c3a16fb8",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=30",
+    "status": 200,
+    "captured": "2026-12-01T00:28:39.241568+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=31": {
+    "file": "eeba995f8ddbc33dfbfae476f9ec4fd51c43bed531683431b4ea2b27ef27124d.html.gz",
+    "sha256": "eeba995f8ddbc33dfbfae476f9ec4fd51c43bed531683431b4ea2b27ef27124d",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=31",
+    "status": 200,
+    "captured": "2026-12-01T00:28:39.535151+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=32": {
+    "file": "19b00e180ea056a2379aab38a18bdb667930fb356b3dbba6170aabd2e7aaaffa.html.gz",
+    "sha256": "19b00e180ea056a2379aab38a18bdb667930fb356b3dbba6170aabd2e7aaaffa",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=32",
+    "status": 200,
+    "captured": "2026-12-01T00:28:39.829951+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=33": {
+    "file": "20e4346d262fe41ec2a4e56df00216654dc590876ff19628c889d00a00db32fc.html.gz",
+    "sha256": "20e4346d262fe41ec2a4e56df00216654dc590876ff19628c889d00a00db32fc",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=33",
+    "status": 200,
+    "captured": "2026-12-01T00:28:40.154788+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=34": {
+    "file": "3734bbb3e53acc55b792e73ed7d77f42237f6c08af40e9566e98c045230a4858.html.gz",
+    "sha256": "3734bbb3e53acc55b792e73ed7d77f42237f6c08af40e9566e98c045230a4858",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=34",
+    "status": 200,
+    "captured": "2026-12-01T00:28:40.474046+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=35": {
+    "file": "3d1fb179458d54771b9673031428fad8785cf0c3cac764ef15c071780c3707f3.html.gz",
+    "sha256": "3d1fb179458d54771b9673031428fad8785cf0c3cac764ef15c071780c3707f3",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=35",
+    "status": 200,
+    "captured": "2026-12-01T00:28:40.768922+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=36": {
+    "file": "78a751db43bc93b24d905362bc8cc412cb97a6bd42aec32325c7f25a0d3c4ed1.html.gz",
+    "sha256": "78a751db43bc93b24d905362bc8cc412cb97a6bd42aec32325c7f25a0d3c4ed1",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=36",
+    "status": 200,
+    "captured": "2026-12-01T00:28:41.066863+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=37": {
+    "file": "b7db6f5f66a3409b5aa283d72a25b3f8d47b8c735f09f679ef98b618f729363b.html.gz",
+    "sha256": "b7db6f5f66a3409b5aa283d72a25b3f8d47b8c735f09f679ef98b618f729363b",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=37",
+    "status": 200,
+    "captured": "2026-12-01T00:28:41.401450+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=38": {
+    "file": "e603a0390fb5a3d3479519f257a0e0e1d052cadbbf59ec2a505487a5d49e30c3.html.gz",
+    "sha256": "e603a0390fb5a3d3479519f257a0e0e1d052cadbbf59ec2a505487a5d49e30c3",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=38",
+    "status": 200,
+    "captured": "2026-12-01T00:28:41.698024+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=39": {
+    "file": "f1ebfd08afdae5f443c85e300c32aafecb0e03bd511b4f69ff34ecda13d5e82c.html.gz",
+    "sha256": "f1ebfd08afdae5f443c85e300c32aafecb0e03bd511b4f69ff34ecda13d5e82c",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=39",
+    "status": 200,
+    "captured": "2026-12-01T00:28:42.024442+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=40": {
+    "file": "b1dac3cebac8f654105d0016d5b17c0a3562285e0d0ae4e286e25c2accaa54f6.html.gz",
+    "sha256": "b1dac3cebac8f654105d0016d5b17c0a3562285e0d0ae4e286e25c2accaa54f6",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=40",
+    "status": 200,
+    "captured": "2026-12-01T00:28:42.319119+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=41": {
+    "file": "191ba88777e9410ad1af0d50f25d34feb07faadfd021ac58e313514b0da6cf6c.html.gz",
+    "sha256": "191ba88777e9410ad1af0d50f25d34feb07faadfd021ac58e313514b0da6cf6c",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=41",
+    "status": 200,
+    "captured": "2026-12-01T00:28:42.610493+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=42": {
+    "file": "08fbb310286f2bc7caa2f8acf3f18a6c6bbcae3c8e09d4ea53d9a3900964bd39.html.gz",
+    "sha256": "08fbb310286f2bc7caa2f8acf3f18a6c6bbcae3c8e09d4ea53d9a3900964bd39",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=42",
+    "status": 200,
+    "captured": "2026-12-01T00:28:42.904551+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=43": {
+    "file": "daafd73d97596d24418c1739e53b5081bb4d5a42d30ddc84a419160518403975.html.gz",
+    "sha256": "daafd73d97596d24418c1739e53b5081bb4d5a42d30ddc84a419160518403975",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=43",
+    "status": 200,
+    "captured": "2026-12-01T00:28:43.213273+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=44": {
+    "file": "0cf3b7f5711a8ab06ff8295af61f27a771f6c52a30ad25d342d3dccb70d45c4a.html.gz",
+    "sha256": "0cf3b7f5711a8ab06ff8295af61f27a771f6c52a30ad25d342d3dccb70d45c4a",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=44",
+    "status": 200,
+    "captured": "2026-12-01T00:28:43.493347+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=45": {
+    "file": "2aa97058cca73af6f1f6f5dd5b5079710975ca9a48be202cdf158756fe1c7ce8.html.gz",
+    "sha256": "2aa97058cca73af6f1f6f5dd5b5079710975ca9a48be202cdf158756fe1c7ce8",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=45",
+    "status": 200,
+    "captured": "2026-12-01T00:28:43.782962+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=46": {
+    "file": "018eecce65a5c1fdb80716df2e30eca882d9f9a69ff9a3b7bf93a1b3b05c0780.html.gz",
+    "sha256": "018eecce65a5c1fdb80716df2e30eca882d9f9a69ff9a3b7bf93a1b3b05c0780",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=46",
+    "status": 200,
+    "captured": "2026-12-01T00:28:44.075979+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=47": {
+    "file": "f828a8115d78a755c2bbc98eb3a3a41dd0799bd30400eb575d0fd8714d260d08.html.gz",
+    "sha256": "f828a8115d78a755c2bbc98eb3a3a41dd0799bd30400eb575d0fd8714d260d08",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=47",
+    "status": 200,
+    "captured": "2026-12-01T00:28:44.371095+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=48": {
+    "file": "34639e911ecd43ae332d2ca8330f76bbf94d3d91857bc70bdf07b83274028656.html.gz",
+    "sha256": "34639e911ecd43ae332d2ca8330f76bbf94d3d91857bc70bdf07b83274028656",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=48",
+    "status": 200,
+    "captured": "2026-12-01T00:28:44.667978+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=49": {
+    "file": "332e80c68e687ec459214139aef9f8f1483c56474549c011d5b6008fb9049002.html.gz",
+    "sha256": "332e80c68e687ec459214139aef9f8f1483c56474549c011d5b6008fb9049002",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=49",
+    "status": 200,
+    "captured": "2026-12-01T00:28:44.963652+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=50": {
+    "file": "f5d75e215a4e1536c1e77e6612a6db09d7eb079d5fc654fec086f2e07b61862e.html.gz",
+    "sha256": "f5d75e215a4e1536c1e77e6612a6db09d7eb079d5fc654fec086f2e07b61862e",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=50",
+    "status": 200,
+    "captured": "2026-12-01T00:28:45.267313+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=51": {
+    "file": "76b3ecf2ce02503fa6ae7735b0023b522b7adad963c849a35ce0caa520b751c4.html.gz",
+    "sha256": "76b3ecf2ce02503fa6ae7735b0023b522b7adad963c849a35ce0caa520b751c4",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=51",
+    "status": 200,
+    "captured": "2026-12-01T00:28:45.603659+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=52": {
+    "file": "d0278beca88f3ea5e69abd9873ff729c702434374b6ede3c7713a2b782954ae4.html.gz",
+    "sha256": "d0278beca88f3ea5e69abd9873ff729c702434374b6ede3c7713a2b782954ae4",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=52",
+    "status": 200,
+    "captured": "2026-12-01T00:28:45.902011+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=53": {
+    "file": "58c1c6fb3bd3dc89f1919ae18ff662169e69f97ca0ae89c6b85e2f8908afe3a9.html.gz",
+    "sha256": "58c1c6fb3bd3dc89f1919ae18ff662169e69f97ca0ae89c6b85e2f8908afe3a9",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=53",
+    "status": 200,
+    "captured": "2026-12-01T00:28:46.193475+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=54": {
+    "file": "f525d44a24ca28c62e3914ef5835b787c174708cab6cd7277f313a669a05bb68.html.gz",
+    "sha256": "f525d44a24ca28c62e3914ef5835b787c174708cab6cd7277f313a669a05bb68",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=54",
+    "status": 200,
+    "captured": "2026-12-01T00:28:46.491932+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=55": {
+    "file": "2906dca1c40822ecc6d534004fd29fd0a0c67ff7781b3eeea0852fc8f75a39a6.html.gz",
+    "sha256": "2906dca1c40822ecc6d534004fd29fd0a0c67ff7781b3eeea0852fc8f75a39a6",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=55",
+    "status": 200,
+    "captured": "2026-12-01T00:28:46.786520+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=56": {
+    "file": "cdbcc9174cf6a3391d4f79c3ed0ffeaad393fa597f01614de700c57ba9149521.html.gz",
+    "sha256": "cdbcc9174cf6a3391d4f79c3ed0ffeaad393fa597f01614de700c57ba9149521",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=56",
+    "status": 200,
+    "captured": "2026-12-01T00:28:47.075056+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=57": {
+    "file": "4c74280abd6da4f779971aacb18e4d85314faee254acf8a5866479f47ae99e70.html.gz",
+    "sha256": "4c74280abd6da4f779971aacb18e4d85314faee254acf8a5866479f47ae99e70",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=57",
+    "status": 200,
+    "captured": "2026-12-01T00:28:47.446209+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=58": {
+    "file": "ac0dd321f2aa22f7637df829d3161de924ef362a3e582238746ad48fd486fa0e.html.gz",
+    "sha256": "ac0dd321f2aa22f7637df829d3161de924ef362a3e582238746ad48fd486fa0e",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=58",
+    "status": 200,
+    "captured": "2026-12-01T00:28:47.750487+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=59": {
+    "file": "c908e3a9b97c70958e4e09e3cd03c5715e4dc759c64513756b40ceb58040eef8.html.gz",
+    "sha256": "c908e3a9b97c70958e4e09e3cd03c5715e4dc759c64513756b40ceb58040eef8",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=59",
+    "status": 200,
+    "captured": "2026-12-01T00:28:48.042920+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=60": {
+    "file": "3a484ac8da3ad300a1a8bddc1347cacf4bdfaa4ee627c282cc7535f4ecd7260b.html.gz",
+    "sha256": "3a484ac8da3ad300a1a8bddc1347cacf4bdfaa4ee627c282cc7535f4ecd7260b",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=60",
+    "status": 200,
+    "captured": "2026-12-01T00:28:48.338059+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=61": {
+    "file": "c0a92c3a24404fa2e40660ba57752e898f0fdd50cbb823d55ec280b87fffb94b.html.gz",
+    "sha256": "c0a92c3a24404fa2e40660ba57752e898f0fdd50cbb823d55ec280b87fffb94b",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=61",
+    "status": 200,
+    "captured": "2026-12-01T00:28:48.629147+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=62": {
+    "file": "43089868fae964ce10a3c33fb714aa1816e2de8a86697bde07d3f3afb2ebf07f.html.gz",
+    "sha256": "43089868fae964ce10a3c33fb714aa1816e2de8a86697bde07d3f3afb2ebf07f",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=62",
+    "status": 200,
+    "captured": "2026-12-01T00:28:48.950893+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=63": {
+    "file": "448647226a5d2a38380aa7d2e5c4cb820d7d8828dcfc6331aa118b73138c0a0f.html.gz",
+    "sha256": "448647226a5d2a38380aa7d2e5c4cb820d7d8828dcfc6331aa118b73138c0a0f",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=63",
+    "status": 200,
+    "captured": "2026-12-01T00:28:49.245516+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=64": {
+    "file": "40c38b5b8063d212808cebdd6a8d3e9b1fb93148a99846b4104143303c55d151.html.gz",
+    "sha256": "40c38b5b8063d212808cebdd6a8d3e9b1fb93148a99846b4104143303c55d151",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=64",
+    "status": 200,
+    "captured": "2026-12-01T00:28:49.532732+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=65": {
+    "file": "6729485f87275d5b14328a063b361f93b8e1e2bca8e91f8f65df00879e2b774c.html.gz",
+    "sha256": "6729485f87275d5b14328a063b361f93b8e1e2bca8e91f8f65df00879e2b774c",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=65",
+    "status": 200,
+    "captured": "2026-12-01T00:28:49.838993+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=66": {
+    "file": "2f70baf14486af1f0fb73e765535bd20d80bd28fc6e6a39a6405e0ffa8fcd56d.html.gz",
+    "sha256": "2f70baf14486af1f0fb73e765535bd20d80bd28fc6e6a39a6405e0ffa8fcd56d",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=66",
+    "status": 200,
+    "captured": "2026-12-01T00:28:50.190068+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=67": {
+    "file": "e6cac41ba9813672666e180cf0f94341fd78efd6cb5d06714de819cb4ab0c7d0.html.gz",
+    "sha256": "e6cac41ba9813672666e180cf0f94341fd78efd6cb5d06714de819cb4ab0c7d0",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=67",
+    "status": 200,
+    "captured": "2026-12-01T00:28:50.484344+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=68": {
+    "file": "ab551025a6e159d0529d79f27735356c3883bbd311fa6811cbf2a087b6566dae.html.gz",
+    "sha256": "ab551025a6e159d0529d79f27735356c3883bbd311fa6811cbf2a087b6566dae",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=68",
+    "status": 200,
+    "captured": "2026-12-01T00:28:50.777745+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=69": {
+    "file": "34a760d7bf5f3f3f13f05bd7e37aebc0408665f6d6ea7d53536581da2ff996ff.html.gz",
+    "sha256": "34a760d7bf5f3f3f13f05bd7e37aebc0408665f6d6ea7d53536581da2ff996ff",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=69",
+    "status": 200,
+    "captured": "2026-12-01T00:28:51.071570+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=70": {
+    "file": "c8dc0a98bb40b2573e4c6ce2365278ca959edb17507d39ff7b338f12651518d2.html.gz",
+    "sha256": "c8dc0a98bb40b2573e4c6ce2365278ca959edb17507d39ff7b338f12651518d2",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=70",
+    "status": 200,
+    "captured": "2026-12-01T00:28:51.367907+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=71": {
+    "file": "efb3565d68f6d599b9dfb96e706c99b490e4ea9037cbb157aa83a5ed25994ea2.html.gz",
+    "sha256": "efb3565d68f6d599b9dfb96e706c99b490e4ea9037cbb157aa83a5ed25994ea2",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=71",
+    "status": 200,
+    "captured": "2026-12-01T00:28:51.666953+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=72": {
+    "file": "d44ee20a3f459e89e70baab515cde6b038b9e6dd68ac962308b6fe378629ee72.html.gz",
+    "sha256": "d44ee20a3f459e89e70baab515cde6b038b9e6dd68ac962308b6fe378629ee72",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=72",
+    "status": 200,
+    "captured": "2026-12-01T00:28:51.960360+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=73": {
+    "file": "f0ae3c9b02b0dd1297e1561579188b9a58b1108634e5e01a09757e04f470ee0e.html.gz",
+    "sha256": "f0ae3c9b02b0dd1297e1561579188b9a58b1108634e5e01a09757e04f470ee0e",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=73",
+    "status": 200,
+    "captured": "2026-12-01T00:28:52.261305+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=74": {
+    "file": "7be4e031a6562d2ab587c2fdc5c878d5f9e79b0098e278dfec3bfac7c7c054c3.html.gz",
+    "sha256": "7be4e031a6562d2ab587c2fdc5c878d5f9e79b0098e278dfec3bfac7c7c054c3",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=74",
+    "status": 200,
+    "captured": "2026-12-01T00:28:52.582423+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=75": {
+    "file": "4ade1267c4216f7b14b09c14f36924bdca31985039fc52e9f011dc75037c54c5.html.gz",
+    "sha256": "4ade1267c4216f7b14b09c14f36924bdca31985039fc52e9f011dc75037c54c5",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=75",
+    "status": 200,
+    "captured": "2026-12-01T00:28:52.875279+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=76": {
+    "file": "87b2301bd1c04b5e09495a1583a63611b8e44b608bf6939daeec251dde78378b.html.gz",
+    "sha256": "87b2301bd1c04b5e09495a1583a63611b8e44b608bf6939daeec251dde78378b",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=76",
+    "status": 200,
+    "captured": "2026-12-01T00:28:53.159675+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=77": {
+    "file": "2f88dfc286f2771c63927a18838dd668071aae87acea14d830464720cf6b213f.html.gz",
+    "sha256": "2f88dfc286f2771c63927a18838dd668071aae87acea14d830464720cf6b213f",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=77",
+    "status": 200,
+    "captured": "2026-12-01T00:28:53.457404+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=78": {
+    "file": "8a748a5c700bfae0f7cfdd753b60991330f923b4b935a0de0f54f82f44d54c04.html.gz",
+    "sha256": "8a748a5c700bfae0f7cfdd753b60991330f923b4b935a0de0f54f82f44d54c04",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=78",
+    "status": 200,
+    "captured": "2026-12-01T00:28:53.761655+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=79": {
+    "file": "facbc538c2fd35b3810c43f84ac9532052adb4246255ad213e474da4731d74c8.html.gz",
+    "sha256": "facbc538c2fd35b3810c43f84ac9532052adb4246255ad213e474da4731d74c8",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=79",
+    "status": 200,
+    "captured": "2026-12-01T00:28:54.056262+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=80": {
+    "file": "b5193bd29aac2fb1fe6f6af12738745a12b9ee8ac4c8136b9ba5c7cde6f7ef85.html.gz",
+    "sha256": "b5193bd29aac2fb1fe6f6af12738745a12b9ee8ac4c8136b9ba5c7cde6f7ef85",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=80",
+    "status": 200,
+    "captured": "2026-12-01T00:28:54.359612+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=81": {
+    "file": "91b29506539adfeb07d9b3be9264cbb19e78d5d056d7ba179c764b742c44a0f5.html.gz",
+    "sha256": "91b29506539adfeb07d9b3be9264cbb19e78d5d056d7ba179c764b742c44a0f5",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=81",
+    "status": 200,
+    "captured": "2026-12-01T00:28:54.662286+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=82": {
+    "file": "391fc698f91003f9d4801077e8c2da6b22d86bdf492072ef1b9c0c1428faae9c.html.gz",
+    "sha256": "391fc698f91003f9d4801077e8c2da6b22d86bdf492072ef1b9c0c1428faae9c",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=82",
+    "status": 200,
+    "captured": "2026-12-01T00:28:54.967150+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=83": {
+    "file": "0a3d9d0d5606ce5f409f6ebcc4657b095b337c0345a45f0678cedc36a2eaeb5e.html.gz",
+    "sha256": "0a3d9d0d5606ce5f409f6ebcc4657b095b337c0345a45f0678cedc36a2eaeb5e",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=83",
+    "status": 200,
+    "captured": "2026-12-01T00:28:55.276729+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=84": {
+    "file": "354e0b43c5225ac109491f30854cece404a753939e6f3160d6755d7e3f3c2584.html.gz",
+    "sha256": "354e0b43c5225ac109491f30854cece404a753939e6f3160d6755d7e3f3c2584",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=84",
+    "status": 200,
+    "captured": "2026-12-01T00:28:55.571315+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=85": {
+    "file": "73495087637ea380dbdcc9511e35ec2accdfc7456c1973766aa23125f2d95a5d.html.gz",
+    "sha256": "73495087637ea380dbdcc9511e35ec2accdfc7456c1973766aa23125f2d95a5d",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=85",
+    "status": 200,
+    "captured": "2026-12-01T00:28:55.867663+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=86": {
+    "file": "4a6919c6e0c8d1b9c5be1a2416d25c542d6b9923b02cfbe8b36a1857df8c0626.html.gz",
+    "sha256": "4a6919c6e0c8d1b9c5be1a2416d25c542d6b9923b02cfbe8b36a1857df8c0626",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=86",
+    "status": 200,
+    "captured": "2026-12-01T00:28:56.170230+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=87": {
+    "file": "d1f0b407a95eeac142434509a2320f7dc898809b6dc999ca9f1d52ed359d2422.html.gz",
+    "sha256": "d1f0b407a95eeac142434509a2320f7dc898809b6dc999ca9f1d52ed359d2422",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=87",
+    "status": 200,
+    "captured": "2026-12-01T00:28:56.468442+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=88": {
+    "file": "cff881cca1bccbdfc1c2ebe7b919f3045458f278e6c78b99e48babb7cd144090.html.gz",
+    "sha256": "cff881cca1bccbdfc1c2ebe7b919f3045458f278e6c78b99e48babb7cd144090",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=88",
+    "status": 200,
+    "captured": "2026-12-01T00:28:56.750854+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=89": {
+    "file": "f88f09ee796666e9a84a504a7d2df832624993e32deafbe1b1418fa856b2e7ce.html.gz",
+    "sha256": "f88f09ee796666e9a84a504a7d2df832624993e32deafbe1b1418fa856b2e7ce",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=89",
+    "status": 200,
+    "captured": "2026-12-01T00:28:57.043052+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=90": {
+    "file": "3e9dddce8ee173d267da395a16b16c7adec15f5f1e25b449ac194cafc9983a01.html.gz",
+    "sha256": "3e9dddce8ee173d267da395a16b16c7adec15f5f1e25b449ac194cafc9983a01",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=90",
+    "status": 200,
+    "captured": "2026-12-01T00:28:57.340440+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=91": {
+    "file": "59f6813c498e8a3a71950faec55048842827b3d08f39f84bfcb6e65faa0added.html.gz",
+    "sha256": "59f6813c498e8a3a71950faec55048842827b3d08f39f84bfcb6e65faa0added",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=91",
+    "status": 200,
+    "captured": "2026-12-01T00:28:57.633605+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=92": {
+    "file": "c6ea70b443701a80bd409347b5ea593179f61d53cfc00f537f202b3862b340e1.html.gz",
+    "sha256": "c6ea70b443701a80bd409347b5ea593179f61d53cfc00f537f202b3862b340e1",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=92",
+    "status": 200,
+    "captured": "2026-12-01T00:28:57.922301+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=93": {
+    "file": "c7193349c9e2a7f7e1f189f1d3704a6a4ce885ece0fabc42d220b15fd21a3e64.html.gz",
+    "sha256": "c7193349c9e2a7f7e1f189f1d3704a6a4ce885ece0fabc42d220b15fd21a3e64",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=93",
+    "status": 200,
+    "captured": "2026-12-01T00:28:58.220192+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=94": {
+    "file": "d96d6f27a318d526820461b849597120b8f57f8de03e8e951aeb4975a2c94084.html.gz",
+    "sha256": "d96d6f27a318d526820461b849597120b8f57f8de03e8e951aeb4975a2c94084",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=94",
+    "status": 200,
+    "captured": "2026-12-01T00:28:58.633159+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=95": {
+    "file": "67f5dbd3dbe7c9f1098a31cf20b95914f718d73c067650ed9e2b8734981f295e.html.gz",
+    "sha256": "67f5dbd3dbe7c9f1098a31cf20b95914f718d73c067650ed9e2b8734981f295e",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=95",
+    "status": 200,
+    "captured": "2026-12-01T00:28:58.930236+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=96": {
+    "file": "83e189f31c034f6c42256c60698c44f7c33ae90f5ee95e82bfef0a98f734e0bc.html.gz",
+    "sha256": "83e189f31c034f6c42256c60698c44f7c33ae90f5ee95e82bfef0a98f734e0bc",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=96",
+    "status": 200,
+    "captured": "2026-12-01T00:28:59.228999+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=97": {
+    "file": "ef9753184c954e5b076acf6de4c205d6cad6617c628eb74547d19435fc66a038.html.gz",
+    "sha256": "ef9753184c954e5b076acf6de4c205d6cad6617c628eb74547d19435fc66a038",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=97",
+    "status": 200,
+    "captured": "2026-12-01T00:28:59.531638+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=98": {
+    "file": "7bfb5f16c74ba39121ac19c61d55744d47ee8ea3dc0f11b495a08d1583ee017b.html.gz",
+    "sha256": "7bfb5f16c74ba39121ac19c61d55744d47ee8ea3dc0f11b495a08d1583ee017b",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=98",
+    "status": 200,
+    "captured": "2026-12-01T00:28:59.829788+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=99": {
+    "file": "e555094268d50654eff36f020759622c500149e627ed821816d9317caa9fea7a.html.gz",
+    "sha256": "e555094268d50654eff36f020759622c500149e627ed821816d9317caa9fea7a",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=99",
+    "status": 200,
+    "captured": "2026-12-01T00:29:00.206315+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=100": {
+    "file": "0e929dc043ca1e0177dc03d0f15a7ff44d86b815af598e7f14a918b9faddb4c6.html.gz",
+    "sha256": "0e929dc043ca1e0177dc03d0f15a7ff44d86b815af598e7f14a918b9faddb4c6",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=100",
+    "status": 200,
+    "captured": "2026-12-01T00:29:00.494728+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=101": {
+    "file": "e6ef263707422ad6990ba0ee85ec67f908a8c193098801a4cd5837d3e7a0f5a7.html.gz",
+    "sha256": "e6ef263707422ad6990ba0ee85ec67f908a8c193098801a4cd5837d3e7a0f5a7",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=101",
+    "status": 200,
+    "captured": "2026-12-01T00:29:00.776023+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=102": {
+    "file": "0c327555b98ff69dae3cd004e47d4f6f0d08bab3f96f95244629ae450db905d3.html.gz",
+    "sha256": "0c327555b98ff69dae3cd004e47d4f6f0d08bab3f96f95244629ae450db905d3",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=102",
+    "status": 200,
+    "captured": "2026-12-01T00:29:01.064175+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=103": {
+    "file": "0ea25ecb0de7174f88681c0d335cc7c5dcaf74563185d8d89f5cc4d1917b5c88.html.gz",
+    "sha256": "0ea25ecb0de7174f88681c0d335cc7c5dcaf74563185d8d89f5cc4d1917b5c88",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=103",
+    "status": 200,
+    "captured": "2026-12-01T00:29:01.354544+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=104": {
+    "file": "556b62bcc21fef537a07305c0794f3736197c67e3b554bd6f5d6d9d5660b3986.html.gz",
+    "sha256": "556b62bcc21fef537a07305c0794f3736197c67e3b554bd6f5d6d9d5660b3986",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=104",
+    "status": 200,
+    "captured": "2026-12-01T00:29:01.649545+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=105": {
+    "file": "8c23c63117b57bf4cf4a799a5a830dc7567e59fd974b8be922ac9c74e98308a0.html.gz",
+    "sha256": "8c23c63117b57bf4cf4a799a5a830dc7567e59fd974b8be922ac9c74e98308a0",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=105",
+    "status": 200,
+    "captured": "2026-12-01T00:29:01.955132+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=106": {
+    "file": "5072f2801c73391677616b213c94cec2833f176f1c364fd6c078c86c95d3ae9c.html.gz",
+    "sha256": "5072f2801c73391677616b213c94cec2833f176f1c364fd6c078c86c95d3ae9c",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=106",
+    "status": 200,
+    "captured": "2026-12-01T00:29:02.253790+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=107": {
+    "file": "8ac2f220b88517eb0b42809500507e3d9ff0ea5ec5b1f2c25371b555cd5762bf.html.gz",
+    "sha256": "8ac2f220b88517eb0b42809500507e3d9ff0ea5ec5b1f2c25371b555cd5762bf",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=107",
+    "status": 200,
+    "captured": "2026-12-01T00:29:02.548799+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=108": {
+    "file": "356e8d6c9bd36421f04bc5180559f199f8b9ce68ad3dcd9d3467ccb70bdcb2a4.html.gz",
+    "sha256": "356e8d6c9bd36421f04bc5180559f199f8b9ce68ad3dcd9d3467ccb70bdcb2a4",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=108",
+    "status": 200,
+    "captured": "2026-12-01T00:29:02.845400+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=109": {
+    "file": "b708994d39949edc0200d7997df9bc885cb234fc91a90ad668b94d5ff6fbe903.html.gz",
+    "sha256": "b708994d39949edc0200d7997df9bc885cb234fc91a90ad668b94d5ff6fbe903",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=109",
+    "status": 200,
+    "captured": "2026-12-01T00:29:03.148042+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=110": {
+    "file": "aff1d8bcd6c931f921694c726f53972a924bd8017a57d4ce0a8dd97038cb86c8.html.gz",
+    "sha256": "aff1d8bcd6c931f921694c726f53972a924bd8017a57d4ce0a8dd97038cb86c8",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=110",
+    "status": 200,
+    "captured": "2026-12-01T00:29:03.450921+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=111": {
+    "file": "951429d56767559ffc6962f4f84ba6f2d6f0305fe6023d331cca71e72ab0edc5.html.gz",
+    "sha256": "951429d56767559ffc6962f4f84ba6f2d6f0305fe6023d331cca71e72ab0edc5",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=111",
+    "status": 200,
+    "captured": "2026-12-01T00:29:03.744043+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=112": {
+    "file": "3f2e1e009f39bc977bff2b39c61d39921e135d7596c8b0c236e314f3b47a132d.html.gz",
+    "sha256": "3f2e1e009f39bc977bff2b39c61d39921e135d7596c8b0c236e314f3b47a132d",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=112",
+    "status": 200,
+    "captured": "2026-12-01T00:29:04.053893+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=113": {
+    "file": "faac72566e08783a86323e37470ce3f2f7e3972a7dd4923be9137619b199cd35.html.gz",
+    "sha256": "faac72566e08783a86323e37470ce3f2f7e3972a7dd4923be9137619b199cd35",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=113",
+    "status": 200,
+    "captured": "2026-12-01T00:29:04.340799+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=114": {
+    "file": "ec67a8182d8c5f585ef2b7061b32cf0a565a500dcfeb812b649665bb3bfd4e42.html.gz",
+    "sha256": "ec67a8182d8c5f585ef2b7061b32cf0a565a500dcfeb812b649665bb3bfd4e42",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=114",
+    "status": 200,
+    "captured": "2026-12-01T00:29:04.626316+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=115": {
+    "file": "50dbc587da5f0cfe741af21306067d559e69710fd73ecc49ae234b1838e9c6d0.html.gz",
+    "sha256": "50dbc587da5f0cfe741af21306067d559e69710fd73ecc49ae234b1838e9c6d0",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=115",
+    "status": 200,
+    "captured": "2026-12-01T00:29:04.922005+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=116": {
+    "file": "6e6486b71015adeb2df9850119d0d6ba42ac589386eb62e010bf2b823d52a97a.html.gz",
+    "sha256": "6e6486b71015adeb2df9850119d0d6ba42ac589386eb62e010bf2b823d52a97a",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=116",
+    "status": 200,
+    "captured": "2026-12-01T00:29:05.214737+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=117": {
+    "file": "598a4fec409f6344681062c9f5532016a8bfa39c57fad65c4f134812376894a4.html.gz",
+    "sha256": "598a4fec409f6344681062c9f5532016a8bfa39c57fad65c4f134812376894a4",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=117",
+    "status": 200,
+    "captured": "2026-12-01T00:29:05.599843+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=118": {
+    "file": "bf3bb0873e9dca02926e92df019b37507148f9d615aafdee28667ce0693c40ee.html.gz",
+    "sha256": "bf3bb0873e9dca02926e92df019b37507148f9d615aafdee28667ce0693c40ee",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=118",
+    "status": 200,
+    "captured": "2026-12-01T00:29:05.892947+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=119": {
+    "file": "32d6e89238f1b18aa900a34580d575b57d8fa61117c5d1b43868efda66ffd0b6.html.gz",
+    "sha256": "32d6e89238f1b18aa900a34580d575b57d8fa61117c5d1b43868efda66ffd0b6",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=119",
+    "status": 200,
+    "captured": "2026-12-01T00:29:06.192954+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=120": {
+    "file": "3a888b4d80201333e32f504546c8dab8e5a437b6dd9ba18d0a6a35bce18634b9.html.gz",
+    "sha256": "3a888b4d80201333e32f504546c8dab8e5a437b6dd9ba18d0a6a35bce18634b9",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=120",
+    "status": 200,
+    "captured": "2026-12-01T00:29:06.482687+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=121": {
+    "file": "b0199e95139b0dbc3b120fc8f8ee38f00913c232c84b470e06d5be5dbac8f170.html.gz",
+    "sha256": "b0199e95139b0dbc3b120fc8f8ee38f00913c232c84b470e06d5be5dbac8f170",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=121",
+    "status": 200,
+    "captured": "2026-12-01T00:29:06.784640+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=122": {
+    "file": "5e2e08dd8bf895b7f9802c36b2b6e554a47b97e5b38a2863816931453bb95206.html.gz",
+    "sha256": "5e2e08dd8bf895b7f9802c36b2b6e554a47b97e5b38a2863816931453bb95206",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=122",
+    "status": 200,
+    "captured": "2026-12-01T00:29:07.080039+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=123": {
+    "file": "4a3e9a93575a2266555207ba310d944991b215a8e70317550188d47417929cad.html.gz",
+    "sha256": "4a3e9a93575a2266555207ba310d944991b215a8e70317550188d47417929cad",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=123",
+    "status": 200,
+    "captured": "2026-12-01T00:29:07.375491+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=124": {
+    "file": "d374d4f0e0b7c73ce69a16b9b520e50034d940d0822e2caaac6eaa02cdea27fc.html.gz",
+    "sha256": "d374d4f0e0b7c73ce69a16b9b520e50034d940d0822e2caaac6eaa02cdea27fc",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=124",
+    "status": 200,
+    "captured": "2026-12-01T00:29:07.684073+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=125": {
+    "file": "485c0b3482bd2abf87cadb83221a804753116c5849aa45bee7636bd28569cec1.html.gz",
+    "sha256": "485c0b3482bd2abf87cadb83221a804753116c5849aa45bee7636bd28569cec1",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=125",
+    "status": 200,
+    "captured": "2026-12-01T00:29:07.979887+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=126": {
+    "file": "d09040afeda29e6e7e75b5bb530100e30dfba488354f86950fb5f2cfe7231a84.html.gz",
+    "sha256": "d09040afeda29e6e7e75b5bb530100e30dfba488354f86950fb5f2cfe7231a84",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=126",
+    "status": 200,
+    "captured": "2026-12-01T00:29:08.280795+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=127": {
+    "file": "783f69912a742f83f706f76f0b811e0577c6621b821688c2023996cb24ae2cd1.html.gz",
+    "sha256": "783f69912a742f83f706f76f0b811e0577c6621b821688c2023996cb24ae2cd1",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=127",
+    "status": 200,
+    "captured": "2026-12-01T00:29:08.578672+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=128": {
+    "file": "3b2c8ff50075fc407c4573edb59a66e7d8d917675dc655e1a56acc2daf2d976f.html.gz",
+    "sha256": "3b2c8ff50075fc407c4573edb59a66e7d8d917675dc655e1a56acc2daf2d976f",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=128",
+    "status": 200,
+    "captured": "2026-12-01T00:29:08.869489+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=129": {
+    "file": "c348d7549b361be34de3126b4e0178e2b0468ce8bf07b7f5894fbd551cf83f99.html.gz",
+    "sha256": "c348d7549b361be34de3126b4e0178e2b0468ce8bf07b7f5894fbd551cf83f99",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=129",
+    "status": 200,
+    "captured": "2026-12-01T00:29:09.164945+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=130": {
+    "file": "2a86ded66482498f326bb51159bc7b63fba594d4032b04dc61a322662ddf4338.html.gz",
+    "sha256": "2a86ded66482498f326bb51159bc7b63fba594d4032b04dc61a322662ddf4338",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=130",
+    "status": 200,
+    "captured": "2026-12-01T00:29:09.459553+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=131": {
+    "file": "f93769864d60c6a66e874e3fcaba91c8ba8012b9a9ccbfc5accb0d0ce9a60d80.html.gz",
+    "sha256": "f93769864d60c6a66e874e3fcaba91c8ba8012b9a9ccbfc5accb0d0ce9a60d80",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=131",
+    "status": 200,
+    "captured": "2026-12-01T00:29:09.844825+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=132": {
+    "file": "567827feb4080259d5c7b116acde09dc0b410ab806c4ece32040c57b6011e24a.html.gz",
+    "sha256": "567827feb4080259d5c7b116acde09dc0b410ab806c4ece32040c57b6011e24a",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=132",
+    "status": 200,
+    "captured": "2026-12-01T00:29:10.143669+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=133": {
+    "file": "9121409e7014cbbd8b67d80dfb7d11cd2c0229d2297ccf37a642a6cea36fe29a.html.gz",
+    "sha256": "9121409e7014cbbd8b67d80dfb7d11cd2c0229d2297ccf37a642a6cea36fe29a",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=133",
+    "status": 200,
+    "captured": "2026-12-01T00:29:10.420734+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=134": {
+    "file": "2bf836c3a1d5809ca0e28ef39692add57ddf93d07eeddd4d961cab89334d8a0e.html.gz",
+    "sha256": "2bf836c3a1d5809ca0e28ef39692add57ddf93d07eeddd4d961cab89334d8a0e",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=134",
+    "status": 200,
+    "captured": "2026-12-01T00:29:10.707679+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=135": {
+    "file": "85099fbd9bd5ec1f1916647df29191a3eb57b08d3a186869695c64d1ec09a148.html.gz",
+    "sha256": "85099fbd9bd5ec1f1916647df29191a3eb57b08d3a186869695c64d1ec09a148",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=135",
+    "status": 200,
+    "captured": "2026-12-01T00:29:10.990644+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=136": {
+    "file": "4d12dea43a5805097610c529f6476a99265e916df0bbe86a2fdd3ae8237c247c.html.gz",
+    "sha256": "4d12dea43a5805097610c529f6476a99265e916df0bbe86a2fdd3ae8237c247c",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=136",
+    "status": 200,
+    "captured": "2026-12-01T00:29:11.288786+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=137": {
+    "file": "956f63a43063d85be7bc7513b48632a09e5a31397005f5255d6289a46285263e.html.gz",
+    "sha256": "956f63a43063d85be7bc7513b48632a09e5a31397005f5255d6289a46285263e",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=137",
+    "status": 200,
+    "captured": "2026-12-01T00:29:11.579761+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=138": {
+    "file": "7532618e328beec1d57c565e17001c0106bd9c8ca88f84ba84a47e5b910fe82d.html.gz",
+    "sha256": "7532618e328beec1d57c565e17001c0106bd9c8ca88f84ba84a47e5b910fe82d",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=138",
+    "status": 200,
+    "captured": "2026-12-01T00:29:11.876006+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=139": {
+    "file": "9b5432637ead2bac4d28fa059eb2112e4c01537f39ae815f5ebeda1ccf2f8b76.html.gz",
+    "sha256": "9b5432637ead2bac4d28fa059eb2112e4c01537f39ae815f5ebeda1ccf2f8b76",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=139",
+    "status": 200,
+    "captured": "2026-12-01T00:29:12.175949+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=140": {
+    "file": "3483e30b92bff0f325a78d8745c0998ddbadec4615adab6fc13c82b1e7bd42a6.html.gz",
+    "sha256": "3483e30b92bff0f325a78d8745c0998ddbadec4615adab6fc13c82b1e7bd42a6",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=140",
+    "status": 200,
+    "captured": "2026-12-01T00:29:12.477590+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=141": {
+    "file": "68cab12890d970c092d3dfc44a3774c208186d438ed839ea653093de1dc25eb2.html.gz",
+    "sha256": "68cab12890d970c092d3dfc44a3774c208186d438ed839ea653093de1dc25eb2",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=141",
+    "status": 200,
+    "captured": "2026-12-01T00:29:12.783498+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=142": {
+    "file": "82dfbc2b23d2a99de863f5af131266ddac34f82c00c1f35386826a6e9269e4fe.html.gz",
+    "sha256": "82dfbc2b23d2a99de863f5af131266ddac34f82c00c1f35386826a6e9269e4fe",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=142",
+    "status": 200,
+    "captured": "2026-12-01T00:29:13.098806+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=143": {
+    "file": "e8a24a79d1b691778888833eac4ed146f2fdb31380e70cbfd061d1b8667a86c4.html.gz",
+    "sha256": "e8a24a79d1b691778888833eac4ed146f2fdb31380e70cbfd061d1b8667a86c4",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=143",
+    "status": 200,
+    "captured": "2026-12-01T00:29:13.397559+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=144": {
+    "file": "5c73f0df60d97fc18d25c1d9dc9cf49e091e4a7f035145c16f99f98667629aa9.html.gz",
+    "sha256": "5c73f0df60d97fc18d25c1d9dc9cf49e091e4a7f035145c16f99f98667629aa9",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=144",
+    "status": 200,
+    "captured": "2026-12-01T00:29:13.790987+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=145": {
+    "file": "788bc254dd961a941d8f9962a43895b4d83f1119a115e8daa4bc955bcef59217.html.gz",
+    "sha256": "788bc254dd961a941d8f9962a43895b4d83f1119a115e8daa4bc955bcef59217",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=145",
+    "status": 200,
+    "captured": "2026-12-01T00:29:14.198800+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=146": {
+    "file": "648bbf7e0e7769dafc26e8cafe8dee90acf495fca1e8718c306bfe816b29da42.html.gz",
+    "sha256": "648bbf7e0e7769dafc26e8cafe8dee90acf495fca1e8718c306bfe816b29da42",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=146",
+    "status": 200,
+    "captured": "2026-12-01T00:29:14.500671+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=147": {
+    "file": "b6fe399708f794a3af3db7769f350f67f7311ad15ba4554ba7d854ab30999e8d.html.gz",
+    "sha256": "b6fe399708f794a3af3db7769f350f67f7311ad15ba4554ba7d854ab30999e8d",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=147",
+    "status": 200,
+    "captured": "2026-12-01T00:29:14.797108+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=148": {
+    "file": "cc3e199790d1c2a80b63b1507006b823786fe077525e3f34ca4ddfb320c8890f.html.gz",
+    "sha256": "cc3e199790d1c2a80b63b1507006b823786fe077525e3f34ca4ddfb320c8890f",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=148",
+    "status": 200,
+    "captured": "2026-12-01T00:29:15.086875+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=149": {
+    "file": "522a7a34e7160c1f0e541378af0ab3d787d40d0aba7cf7dfd0c77db22a5f9944.html.gz",
+    "sha256": "522a7a34e7160c1f0e541378af0ab3d787d40d0aba7cf7dfd0c77db22a5f9944",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=149",
+    "status": 200,
+    "captured": "2026-12-01T00:29:15.383523+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=150": {
+    "file": "52bcbcbae33379c6f5dabf2c28d3ff7946bc5bc7eae4b375e68504d9e70fd47c.html.gz",
+    "sha256": "52bcbcbae33379c6f5dabf2c28d3ff7946bc5bc7eae4b375e68504d9e70fd47c",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=150",
+    "status": 200,
+    "captured": "2026-12-01T00:29:15.679755+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=151": {
+    "file": "5db01429955f95f3dbcffb8abeaa9c2f8b3394bf7f95023b565ec908437b218c.html.gz",
+    "sha256": "5db01429955f95f3dbcffb8abeaa9c2f8b3394bf7f95023b565ec908437b218c",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=151",
+    "status": 200,
+    "captured": "2026-12-01T00:29:15.971177+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=152": {
+    "file": "0ffc92469af02a272af6e1848c58dac0dc2e302b23b95c27bb813d0e1f535a7f.html.gz",
+    "sha256": "0ffc92469af02a272af6e1848c58dac0dc2e302b23b95c27bb813d0e1f535a7f",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=152",
+    "status": 200,
+    "captured": "2026-12-01T00:29:16.267062+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=153": {
+    "file": "3637d321403d3a70c39ce6fb994bfb82b7e6887b81fc84f88ed6b94108e986df.html.gz",
+    "sha256": "3637d321403d3a70c39ce6fb994bfb82b7e6887b81fc84f88ed6b94108e986df",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=153",
+    "status": 200,
+    "captured": "2026-12-01T00:29:16.558882+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=154": {
+    "file": "c7630d056486c1e92527b2cdd48f7312b33acb1e3394cce358e998ca40e2f1c7.html.gz",
+    "sha256": "c7630d056486c1e92527b2cdd48f7312b33acb1e3394cce358e998ca40e2f1c7",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=154",
+    "status": 200,
+    "captured": "2026-12-01T00:29:16.857811+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=155": {
+    "file": "f622f5f42f39d73ad7989b9406496b037ddf42106331b959d408d04221bb7517.html.gz",
+    "sha256": "f622f5f42f39d73ad7989b9406496b037ddf42106331b959d408d04221bb7517",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=155",
+    "status": 200,
+    "captured": "2026-12-01T00:29:17.167295+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=156": {
+    "file": "789eae5d8c1b10950246a25d786e8f64f3522c6d8458a07873128042f9fc2f90.html.gz",
+    "sha256": "789eae5d8c1b10950246a25d786e8f64f3522c6d8458a07873128042f9fc2f90",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=156",
+    "status": 200,
+    "captured": "2026-12-01T00:29:17.501784+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=157": {
+    "file": "505243b40238c354dafd0758fd7108532c8596bee5c1c4e144e2675cfae04746.html.gz",
+    "sha256": "505243b40238c354dafd0758fd7108532c8596bee5c1c4e144e2675cfae04746",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=157",
+    "status": 200,
+    "captured": "2026-12-01T00:29:17.801820+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=158": {
+    "file": "50b2b9ec5531c0bda5ab72ef9f28ba1123cdf6e41bb1a60e46f6ce19b615a9ff.html.gz",
+    "sha256": "50b2b9ec5531c0bda5ab72ef9f28ba1123cdf6e41bb1a60e46f6ce19b615a9ff",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=158",
+    "status": 200,
+    "captured": "2026-12-01T00:29:18.126153+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=159": {
+    "file": "7c26c1eb06584f81e36c7a30e87d34d7203870543fa1a219c66791baca58bcb0.html.gz",
+    "sha256": "7c26c1eb06584f81e36c7a30e87d34d7203870543fa1a219c66791baca58bcb0",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=159",
+    "status": 200,
+    "captured": "2026-12-01T00:29:18.430383+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=160": {
+    "file": "eed7fdd1aa0d0972098c53a07cbd0a19c9ef514fa7b7ffd14a2effce513b3562.html.gz",
+    "sha256": "eed7fdd1aa0d0972098c53a07cbd0a19c9ef514fa7b7ffd14a2effce513b3562",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=160",
+    "status": 200,
+    "captured": "2026-12-01T00:29:18.733955+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=161": {
+    "file": "b2ba3de82edbedf8471ce1405c3c0131d0442de916c9e8bba7d0b7db1551c596.html.gz",
+    "sha256": "b2ba3de82edbedf8471ce1405c3c0131d0442de916c9e8bba7d0b7db1551c596",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=161",
+    "status": 200,
+    "captured": "2026-12-01T00:29:19.056473+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=162": {
+    "file": "be6a98d6d3ff641f7c9a80232cb7205712c6d68f148ba53e0b04ba96bd9671ce.html.gz",
+    "sha256": "be6a98d6d3ff641f7c9a80232cb7205712c6d68f148ba53e0b04ba96bd9671ce",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=162",
+    "status": 200,
+    "captured": "2026-12-01T00:29:19.354170+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=163": {
+    "file": "a5a477d787bde878ab65c30ae17486c39deb4d76c062b6f0fbbc002682de0b7a.html.gz",
+    "sha256": "a5a477d787bde878ab65c30ae17486c39deb4d76c062b6f0fbbc002682de0b7a",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=163",
+    "status": 200,
+    "captured": "2026-12-01T00:29:19.649526+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=164": {
+    "file": "8769694e183e8bc027c53f34828031f8f85337dfc7d236d875adbc9390c6c276.html.gz",
+    "sha256": "8769694e183e8bc027c53f34828031f8f85337dfc7d236d875adbc9390c6c276",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=164",
+    "status": 200,
+    "captured": "2026-12-01T00:29:19.979515+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=165": {
+    "file": "018ecdc61d10ef02393051b2c9041ef925893788cbc2809a8a701522df86cba7.html.gz",
+    "sha256": "018ecdc61d10ef02393051b2c9041ef925893788cbc2809a8a701522df86cba7",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=165",
+    "status": 200,
+    "captured": "2026-12-01T00:29:20.289461+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=166": {
+    "file": "feeede037d8a59073fa07a5eadf2cb549a7aa440a5fb2c4a23ae3c2a3792b3cc.html.gz",
+    "sha256": "feeede037d8a59073fa07a5eadf2cb549a7aa440a5fb2c4a23ae3c2a3792b3cc",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=166",
+    "status": 200,
+    "captured": "2026-12-01T00:29:20.590045+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=167": {
+    "file": "175acf125ddfa879d3907241a13d26faf71c564d111bc3030e9f5aad35844738.html.gz",
+    "sha256": "175acf125ddfa879d3907241a13d26faf71c564d111bc3030e9f5aad35844738",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=167",
+    "status": 200,
+    "captured": "2026-12-01T00:29:20.897197+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=168": {
+    "file": "120f455f8ac71a32fec53c0d2e274d331277928aa4c5f90896994c633dff3867.html.gz",
+    "sha256": "120f455f8ac71a32fec53c0d2e274d331277928aa4c5f90896994c633dff3867",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=168",
+    "status": 200,
+    "captured": "2026-12-01T00:29:21.195550+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=169": {
+    "file": "257362afb02e4f8c6ea4aa50716bb948b55cca3e87a4e4e9fa87478c9ec79181.html.gz",
+    "sha256": "257362afb02e4f8c6ea4aa50716bb948b55cca3e87a4e4e9fa87478c9ec79181",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=169",
+    "status": 200,
+    "captured": "2026-12-01T00:29:21.501042+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=170": {
+    "file": "d79697f05ec34820638e443a53d15c2dd6e3fd9c532e31691cd71dbfc7ccb7e2.html.gz",
+    "sha256": "d79697f05ec34820638e443a53d15c2dd6e3fd9c532e31691cd71dbfc7ccb7e2",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=170",
+    "status": 200,
+    "captured": "2026-12-01T00:29:21.806595+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=171": {
+    "file": "51a691e423b73b4f27ab91e748c1e97e8d96895e0c0766038a55184b925f6f87.html.gz",
+    "sha256": "51a691e423b73b4f27ab91e748c1e97e8d96895e0c0766038a55184b925f6f87",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=171",
+    "status": 200,
+    "captured": "2026-12-01T00:29:22.100571+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=172": {
+    "file": "a551a7b4ded569bd7bd0a5845e4cac3b2dd3a9fccdaf59ea736cf91cb56ea2c0.html.gz",
+    "sha256": "a551a7b4ded569bd7bd0a5845e4cac3b2dd3a9fccdaf59ea736cf91cb56ea2c0",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=172",
+    "status": 200,
+    "captured": "2026-12-01T00:29:22.493670+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=173": {
+    "file": "5520ba76687a8194fb1d9d8b96e774c9cff379d98ff92593628801fbd19fb4a8.html.gz",
+    "sha256": "5520ba76687a8194fb1d9d8b96e774c9cff379d98ff92593628801fbd19fb4a8",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=173",
+    "status": 200,
+    "captured": "2026-12-01T00:29:23.005196+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=174": {
+    "file": "c404499314935766e901df35025f21d9d6f39b020d5751802af665e603f4b627.html.gz",
+    "sha256": "c404499314935766e901df35025f21d9d6f39b020d5751802af665e603f4b627",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=174",
+    "status": 200,
+    "captured": "2026-12-01T00:29:23.303570+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=175": {
+    "file": "e50984aee7c3d7dd055ea977715f0f243b1232c43728af7bcf66c1d5323d724c.html.gz",
+    "sha256": "e50984aee7c3d7dd055ea977715f0f243b1232c43728af7bcf66c1d5323d724c",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=175",
+    "status": 200,
+    "captured": "2026-12-01T00:29:23.599976+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=176": {
+    "file": "1f8b8fa2c3b2cb4abc80e378b7bc113514efa9bcc98822a7728da038cb4f57ac.html.gz",
+    "sha256": "1f8b8fa2c3b2cb4abc80e378b7bc113514efa9bcc98822a7728da038cb4f57ac",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=176",
+    "status": 200,
+    "captured": "2026-12-01T00:29:23.892302+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=177": {
+    "file": "1a25df499aeb6528bd571a33fb6f1c77744aa35ab7a395aa4747781cbbdfd92e.html.gz",
+    "sha256": "1a25df499aeb6528bd571a33fb6f1c77744aa35ab7a395aa4747781cbbdfd92e",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=177",
+    "status": 200,
+    "captured": "2026-12-01T00:29:24.186045+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/search-courses?page=178": {
+    "file": "5d9d08b40fbf7f26c4e921ac8f41518ddafe90f249b51fccc66f9e3b36e23c42.html.gz",
+    "sha256": "5d9d08b40fbf7f26c4e921ac8f41518ddafe90f249b51fccc66f9e3b36e23c42",
+    "url": "https://artsci.calendar.utoronto.ca/search-courses?page=178",
+    "status": 200,
+    "captured": "2026-12-01T00:29:24.447666+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/listing-program-subject-areas": {
+    "file": "af47bbbdec7c45e1d92bb1f6f4d7c134465b5b3086b11f8ac31e6bda6a14a632.html.gz",
+    "sha256": "af47bbbdec7c45e1d92bb1f6f4d7c134465b5b3086b11f8ac31e6bda6a14a632",
+    "url": "https://artsci.calendar.utoronto.ca/listing-program-subject-areas",
+    "status": 200,
+    "captured": "2026-12-01T00:29:24.714065+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Academic-Bridging-Program": {
+    "file": "7870e051c20707b6cacdbc056f3262d5d91a9809be615b707f8d7f7b93505d8f.html.gz",
+    "sha256": "7870e051c20707b6cacdbc056f3262d5d91a9809be615b707f8d7f7b93505d8f",
+    "url": "https://artsci.calendar.utoronto.ca/section/Academic-Bridging-Program",
+    "status": 200,
+    "captured": "2026-12-01T00:29:25.004225+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Actuarial-Science": {
+    "file": "c8268632a617b717369734edbaa91150ebed3e713cf2e6c8e6eade4bd3cfc2da.html.gz",
+    "sha256": "c8268632a617b717369734edbaa91150ebed3e713cf2e6c8e6eade4bd3cfc2da",
+    "url": "https://artsci.calendar.utoronto.ca/section/Actuarial-Science",
+    "status": 200,
+    "captured": "2026-12-01T00:29:25.257220+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/African-Studies": {
+    "file": "7dedbf4fba919dd46a413077f371533040743cd4a2f6e20eebf7ea274d2d9ebd.html.gz",
+    "sha256": "7dedbf4fba919dd46a413077f371533040743cd4a2f6e20eebf7ea274d2d9ebd",
+    "url": "https://artsci.calendar.utoronto.ca/section/African-Studies",
+    "status": 200,
+    "captured": "2026-12-01T00:29:25.573472+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/American-Studies": {
+    "file": "03eb27e275072689d6f98ea8526bcd7a4d0005b4b65ad93bb3d993d826d7c76c.html.gz",
+    "sha256": "03eb27e275072689d6f98ea8526bcd7a4d0005b4b65ad93bb3d993d826d7c76c",
+    "url": "https://artsci.calendar.utoronto.ca/section/American-Studies",
+    "status": 200,
+    "captured": "2026-12-01T00:29:25.874246+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Anatomy": {
+    "file": "258b8062dd1473a0713c48467cd477916db5e13d041159667cf93b00f3a4cb12.html.gz",
+    "sha256": "258b8062dd1473a0713c48467cd477916db5e13d041159667cf93b00f3a4cb12",
+    "url": "https://artsci.calendar.utoronto.ca/section/Anatomy",
+    "status": 200,
+    "captured": "2026-12-01T00:29:26.182287+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Anthropology": {
+    "file": "0b6430517b160f521231958548f19b2cef6f7606a19cf18862ab9c0f445ea49c.html.gz",
+    "sha256": "0b6430517b160f521231958548f19b2cef6f7606a19cf18862ab9c0f445ea49c",
+    "url": "https://artsci.calendar.utoronto.ca/section/Anthropology",
+    "status": 200,
+    "captured": "2026-12-01T00:29:26.482112+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Archaeology": {
+    "file": "33862856f747cdf27ceffdf4e57a1ee459b8c5fb5e7787e92ff6154233c150f5.html.gz",
+    "sha256": "33862856f747cdf27ceffdf4e57a1ee459b8c5fb5e7787e92ff6154233c150f5",
+    "url": "https://artsci.calendar.utoronto.ca/section/Archaeology",
+    "status": 200,
+    "captured": "2026-12-01T00:29:26.779284+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Architecture-and-Visual-Studies": {
+    "file": "743ad1106d5c61400c3c20bc27c545cb7d97ca9d326486f0b179e15533459b15.html.gz",
+    "sha256": "743ad1106d5c61400c3c20bc27c545cb7d97ca9d326486f0b179e15533459b15",
+    "url": "https://artsci.calendar.utoronto.ca/section/Architecture-and-Visual-Studies",
+    "status": 200,
+    "captured": "2026-12-01T00:29:27.076658+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Art-History": {
+    "file": "0197116a8c739bbe0cade8accd3e3e5ed3d003a9e1298a919878b7c0af7a70f8.html.gz",
+    "sha256": "0197116a8c739bbe0cade8accd3e3e5ed3d003a9e1298a919878b7c0af7a70f8",
+    "url": "https://artsci.calendar.utoronto.ca/section/Art-History",
+    "status": 200,
+    "captured": "2026-12-01T00:29:27.371694+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/ASIP": {
+    "file": "6242ee1dca51964af1d2555c298f565c6a941e4f5ac89767b7593fa80bc7791a.html.gz",
+    "sha256": "6242ee1dca51964af1d2555c298f565c6a941e4f5ac89767b7593fa80bc7791a",
+    "url": "https://artsci.calendar.utoronto.ca/section/ASIP",
+    "status": 200,
+    "captured": "2026-12-01T00:29:27.703913+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/University-College": {
+    "file": "6a9bcb3888149f451f148ebfcb8a1ca1c198b774e82f3041c97cde27a9e2848f.html.gz",
+    "sha256": "6a9bcb3888149f451f148ebfcb8a1ca1c198b774e82f3041c97cde27a9e2848f",
+    "url": "https://artsci.calendar.utoronto.ca/section/University-College",
+    "status": 200,
+    "captured": "2026-12-01T00:29:28.016004+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Astronomy-and-Astrophysics": {
+    "file": "cb2c61934d6230d197a81f0448fb3ca121f551953287a9d5d9de1f0bc97c3ba2.html.gz",
+    "sha256": "cb2c61934d6230d197a81f0448fb3ca121f551953287a9d5d9de1f0bc97c3ba2",
+    "url": "https://artsci.calendar.utoronto.ca/section/Astronomy-and-Astrophysics",
+    "status": 200,
+    "captured": "2026-12-01T00:29:28.342949+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Biochemistry": {
+    "file": "882497e2aa2caedf940dfb5bed5eed953e6414a62d315c1772d71b668490bb7b.html.gz",
+    "sha256": "882497e2aa2caedf940dfb5bed5eed953e6414a62d315c1772d71b668490bb7b",
+    "url": "https://artsci.calendar.utoronto.ca/section/Biochemistry",
+    "status": 200,
+    "captured": "2026-12-01T00:29:28.605529+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Biology": {
+    "file": "c1d9ff72127d1f75638884e6f2344ebebb551cd03656883ba3ee99bb6295c5ba.html.gz",
+    "sha256": "c1d9ff72127d1f75638884e6f2344ebebb551cd03656883ba3ee99bb6295c5ba",
+    "url": "https://artsci.calendar.utoronto.ca/section/Biology",
+    "status": 200,
+    "captured": "2026-12-01T00:29:28.904466+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/St.-Michael's-College": {
+    "file": "22265fc4dd862c4d9efd0efdda71a4253d9f86830398b563460d5a4f138dad20.html.gz",
+    "sha256": "22265fc4dd862c4d9efd0efdda71a4253d9f86830398b563460d5a4f138dad20",
+    "url": "https://artsci.calendar.utoronto.ca/section/St.-Michael's-College",
+    "status": 200,
+    "captured": "2026-12-01T00:29:29.243819+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/New-College": {
+    "file": "04344fc081d9f33385246f6dbdb88f9cd068752575d1a6113d9c90284184fcf7.html.gz",
+    "sha256": "04344fc081d9f33385246f6dbdb88f9cd068752575d1a6113d9c90284184fcf7",
+    "url": "https://artsci.calendar.utoronto.ca/section/New-College",
+    "status": 200,
+    "captured": "2026-12-01T00:29:29.610369+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Business-Fundamentals": {
+    "file": "f734ba9bb392596a8108967f81933031fdcd3a2f4b28419ff9c11a81e0e531c0.html.gz",
+    "sha256": "f734ba9bb392596a8108967f81933031fdcd3a2f4b28419ff9c11a81e0e531c0",
+    "url": "https://artsci.calendar.utoronto.ca/section/Business-Fundamentals",
+    "status": 200,
+    "captured": "2026-12-01T00:29:29.899805+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Centre-for-Caribbean-Studies": {
+    "file": "9fb4b9a1d2df771de18d6287dfb51d87a78d98587055f05f21ac96206e61d05d.html.gz",
+    "sha256": "9fb4b9a1d2df771de18d6287dfb51d87a78d98587055f05f21ac96206e61d05d",
+    "url": "https://artsci.calendar.utoronto.ca/section/Centre-for-Caribbean-Studies",
+    "status": 200,
+    "captured": "2026-12-01T00:29:30.196995+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Cell-and-Systems-Biology": {
+    "file": "d336c9971487f87c6b95715517acc89fb41ffe2f49838fc917425ee05b1070ea.html.gz",
+    "sha256": "d336c9971487f87c6b95715517acc89fb41ffe2f49838fc917425ee05b1070ea",
+    "url": "https://artsci.calendar.utoronto.ca/section/Cell-and-Systems-Biology",
+    "status": 200,
+    "captured": "2026-12-01T00:29:30.518609+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Chemistry": {
+    "file": "6be3229c49b1b9750b4494fd73475e053ae7ca511a197db21955cb327a392b29.html.gz",
+    "sha256": "6be3229c49b1b9750b4494fd73475e053ae7ca511a197db21955cb327a392b29",
+    "url": "https://artsci.calendar.utoronto.ca/section/Chemistry",
+    "status": 200,
+    "captured": "2026-12-01T00:29:30.817029+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Cinema-Studies-Institute": {
+    "file": "0685154b010744b62932a0a6eb8bc35805a9e658495ca36554ac90606e2c5c56.html.gz",
+    "sha256": "0685154b010744b62932a0a6eb8bc35805a9e658495ca36554ac90606e2c5c56",
+    "url": "https://artsci.calendar.utoronto.ca/section/Cinema-Studies-Institute",
+    "status": 200,
+    "captured": "2026-12-01T00:29:31.108633+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Classics": {
+    "file": "b3d5a0dbe7aa92021a8bb5afacaec2c9242be3c9fcd12172e74d9b3ee1ee2f49.html.gz",
+    "sha256": "b3d5a0dbe7aa92021a8bb5afacaec2c9242be3c9fcd12172e74d9b3ee1ee2f49",
+    "url": "https://artsci.calendar.utoronto.ca/section/Classics",
+    "status": 200,
+    "captured": "2026-12-01T00:29:31.390969+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Combined-Degree": {
+    "file": "2c4d1cd9556e95811dd68b042f0b44b016082c62d49262cd724ac94e1a2c7fa6.html.gz",
+    "sha256": "2c4d1cd9556e95811dd68b042f0b44b016082c62d49262cd724ac94e1a2c7fa6",
+    "url": "https://artsci.calendar.utoronto.ca/section/Combined-Degree",
+    "status": 200,
+    "captured": "2026-12-01T00:29:31.702413+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Computer-Science": {
+    "file": "16b900da6ca4a4d79167865b59fbfdb5aa425e4067481de509429d2f265de0b9.html.gz",
+    "sha256": "16b900da6ca4a4d79167865b59fbfdb5aa425e4067481de509429d2f265de0b9",
+    "url": "https://artsci.calendar.utoronto.ca/section/Computer-Science",
+    "status": 200,
+    "captured": "2026-12-01T00:29:31.959392+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Contemporary-Asian-Studies": {
+    "file": "efab3658cfca97eaf26112b32ea333532ed581fc68fab8db2ee783de43652acd.html.gz",
+    "sha256": "efab3658cfca97eaf26112b32ea333532ed581fc68fab8db2ee783de43652acd",
+    "url": "https://artsci.calendar.utoronto.ca/section/Contemporary-Asian-Studies",
+    "status": 200,
+    "captured": "2026-12-01T00:29:32.305248+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Victoria-College": {
+    "file": "3d2e2e158dc4b1417b6a747b094037b861d1d990750bcb0a6169b58d806a4106.html.gz",
+    "sha256": "3d2e2e158dc4b1417b6a747b094037b861d1d990750bcb0a6169b58d806a4106",
+    "url": "https://artsci.calendar.utoronto.ca/section/Victoria-College",
+    "status": 200,
+    "captured": "2026-12-01T00:29:32.639228+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Criminology-and-Sociolegal-Studies": {
+    "file": "3f9805c08ef08a66106e30e4ce54440115402defe93925b1a4db3f40c89accc8.html.gz",
+    "sha256": "3f9805c08ef08a66106e30e4ce54440115402defe93925b1a4db3f40c89accc8",
+    "url": "https://artsci.calendar.utoronto.ca/section/Criminology-and-Sociolegal-Studies",
+    "status": 200,
+    "captured": "2026-12-01T00:29:32.945145+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Data-Science": {
+    "file": "82a974ad6ab61f7de4aabfe1bc8f10093e34e6200e7eb1f6952727ecafcefbd7.html.gz",
+    "sha256": "82a974ad6ab61f7de4aabfe1bc8f10093e34e6200e7eb1f6952727ecafcefbd7",
+    "url": "https://artsci.calendar.utoronto.ca/section/Data-Science",
+    "status": 200,
+    "captured": "2026-12-01T00:29:33.287594+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Diaspora-and-Transnational-Studies": {
+    "file": "db2cc8e5ad79c9b1a3fee009e3f4ad70fe2e3ccff7ca21f9aac608f673c2ead6.html.gz",
+    "sha256": "db2cc8e5ad79c9b1a3fee009e3f4ad70fe2e3ccff7ca21f9aac608f673c2ead6",
+    "url": "https://artsci.calendar.utoronto.ca/section/Diaspora-and-Transnational-Studies",
+    "status": 200,
+    "captured": "2026-12-01T00:29:33.678947+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Woodsworth-College": {
+    "file": "0290ffb043fb15a157470d2ec0c8a1e2fabfe33840c2dc15ca5f5e24e98a81c5.html.gz",
+    "sha256": "0290ffb043fb15a157470d2ec0c8a1e2fabfe33840c2dc15ca5f5e24e98a81c5",
+    "url": "https://artsci.calendar.utoronto.ca/section/Woodsworth-College",
+    "status": 200,
+    "captured": "2026-12-01T00:29:33.996287+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Drama,-Theatre-and-Performance-Studies": {
+    "file": "a1c1e46ab6bdfc46c9f5877b9e213488c52d037b569f849e0ad7e6f67dce5170.html.gz",
+    "sha256": "a1c1e46ab6bdfc46c9f5877b9e213488c52d037b569f849e0ad7e6f67dce5170",
+    "url": "https://artsci.calendar.utoronto.ca/section/Drama,-Theatre-and-Performance-Studies",
+    "status": 200,
+    "captured": "2026-12-01T00:29:34.292299+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Earth-Sciences": {
+    "file": "1a99b8c765288a4729e3fe732bd664e1368b9c84c920494339ed915249b5bf5c.html.gz",
+    "sha256": "1a99b8c765288a4729e3fe732bd664e1368b9c84c920494339ed915249b5bf5c",
+    "url": "https://artsci.calendar.utoronto.ca/section/Earth-Sciences",
+    "status": 200,
+    "captured": "2026-12-01T00:29:34.574967+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/East-Asian-Studies": {
+    "file": "ecfd44253c0bb1871b5845e6943692006b9ea2a7e596ea6e15b192cc93058ad9.html.gz",
+    "sha256": "ecfd44253c0bb1871b5845e6943692006b9ea2a7e596ea6e15b192cc93058ad9",
+    "url": "https://artsci.calendar.utoronto.ca/section/East-Asian-Studies",
+    "status": 200,
+    "captured": "2026-12-01T00:29:34.905940+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Ecology-and-Evolutionary-Biology": {
+    "file": "fdbae6e7a74e0ce69d08239cc900d6135617c1849d42334beb807d306243cd10.html.gz",
+    "sha256": "fdbae6e7a74e0ce69d08239cc900d6135617c1849d42334beb807d306243cd10",
+    "url": "https://artsci.calendar.utoronto.ca/section/Ecology-and-Evolutionary-Biology",
+    "status": 200,
+    "captured": "2026-12-01T00:29:35.209896+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Economics": {
+    "file": "7c9ab428a378b3b2e81e1f081b4e08cbf9529e33254c3a7dec9734109931c741.html.gz",
+    "sha256": "7c9ab428a378b3b2e81e1f081b4e08cbf9529e33254c3a7dec9734109931c741",
+    "url": "https://artsci.calendar.utoronto.ca/section/Economics",
+    "status": 200,
+    "captured": "2026-12-01T00:29:35.538601+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/English": {
+    "file": "59569f1e69b145065a19ae4612ee839a4c1b37fb4c6e292caae8013d31139001.html.gz",
+    "sha256": "59569f1e69b145065a19ae4612ee839a4c1b37fb4c6e292caae8013d31139001",
+    "url": "https://artsci.calendar.utoronto.ca/section/English",
+    "status": 200,
+    "captured": "2026-12-01T00:29:35.870545+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Centre-for-Entrepreneurship": {
+    "file": "c71dd84cdff450a13c71df4dac570c361b0f554b87ccfaa24640b477d033d2ad.html.gz",
+    "sha256": "c71dd84cdff450a13c71df4dac570c361b0f554b87ccfaa24640b477d033d2ad",
+    "url": "https://artsci.calendar.utoronto.ca/section/Centre-for-Entrepreneurship",
+    "status": 200,
+    "captured": "2026-12-01T00:29:36.190516+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/School-of-the-Environment": {
+    "file": "3673dc1677aed16c509947d631a98c89895d134f9f736ed6eaa2a5112ff8433e.html.gz",
+    "sha256": "3673dc1677aed16c509947d631a98c89895d134f9f736ed6eaa2a5112ff8433e",
+    "url": "https://artsci.calendar.utoronto.ca/section/School-of-the-Environment",
+    "status": 200,
+    "captured": "2026-12-01T00:29:36.496007+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Slavic-and-East-European-Languages-and-Cultures": {
+    "file": "dc30b3f325f2611a5f0bce70b2d04480f63794eba801a7038e91c1c79fbfc5ce.html.gz",
+    "sha256": "dc30b3f325f2611a5f0bce70b2d04480f63794eba801a7038e91c1c79fbfc5ce",
+    "url": "https://artsci.calendar.utoronto.ca/section/Slavic-and-East-European-Languages-and-Cultures",
+    "status": 200,
+    "captured": "2026-12-01T00:29:36.798500+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Centre-for-Ethics": {
+    "file": "b5671ebb8a559ca946489339fd6061f01f012766cdde47ff0f7505a93f1ac4bb.html.gz",
+    "sha256": "b5671ebb8a559ca946489339fd6061f01f012766cdde47ff0f7505a93f1ac4bb",
+    "url": "https://artsci.calendar.utoronto.ca/section/Centre-for-Ethics",
+    "status": 200,
+    "captured": "2026-12-01T00:29:37.126099+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Trinity-College": {
+    "file": "e1e1c5f535a845d4b6c051f960b92f602fc41b60f0c3d39c87a5256e80b2aed3.html.gz",
+    "sha256": "e1e1c5f535a845d4b6c051f960b92f602fc41b60f0c3d39c87a5256e80b2aed3",
+    "url": "https://artsci.calendar.utoronto.ca/section/Trinity-College",
+    "status": 200,
+    "captured": "2026-12-01T00:29:37.421323+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/European-Affairs": {
+    "file": "599cd9de23919b2f1e1a3580b048e6ec14e5d006f34e5034cc105d430bb3c25e.html.gz",
+    "sha256": "599cd9de23919b2f1e1a3580b048e6ec14e5d006f34e5034cc105d430bb3c25e",
+    "url": "https://artsci.calendar.utoronto.ca/section/European-Affairs",
+    "status": 200,
+    "captured": "2026-12-01T00:29:37.741716+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/First-Year-Foundations": {
+    "file": "1869f21a9d1ce84d191d0b536421a2fd80be4e12a70a06dd18287a7a1ea75733.html.gz",
+    "sha256": "1869f21a9d1ce84d191d0b536421a2fd80be4e12a70a06dd18287a7a1ea75733",
+    "url": "https://artsci.calendar.utoronto.ca/section/First-Year-Foundations",
+    "status": 200,
+    "captured": "2026-12-01T00:29:38.073128+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Forest-Conservation-and-Forest-Biomaterials-Science": {
+    "file": "4e479335b27a390372634fa20aae809b26bde641e2ff8c6046a995ef6a3c70d0.html.gz",
+    "sha256": "4e479335b27a390372634fa20aae809b26bde641e2ff8c6046a995ef6a3c70d0",
+    "url": "https://artsci.calendar.utoronto.ca/section/Forest-Conservation-and-Forest-Biomaterials-Science",
+    "status": 200,
+    "captured": "2026-12-01T00:29:38.444775+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/French": {
+    "file": "1ae4cc04b8947f08440ed842b754b4f697f7c540c5c229c53a66678b11f6f507.html.gz",
+    "sha256": "1ae4cc04b8947f08440ed842b754b4f697f7c540c5c229c53a66678b11f6f507",
+    "url": "https://artsci.calendar.utoronto.ca/section/French",
+    "status": 200,
+    "captured": "2026-12-01T00:29:38.853252+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Geography-and-Planning": {
+    "file": "348ef8c9ea1c683b53df0fc9cd870f7b33d1ecbf9382221a97f1316258b00d9a.html.gz",
+    "sha256": "348ef8c9ea1c683b53df0fc9cd870f7b33d1ecbf9382221a97f1316258b00d9a",
+    "url": "https://artsci.calendar.utoronto.ca/section/Geography-and-Planning",
+    "status": 200,
+    "captured": "2026-12-01T00:29:39.148443+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/German": {
+    "file": "995f1177bd27f40b561d1f82d5b2e70a6d92069d091ec634371e040ad12d217b.html.gz",
+    "sha256": "995f1177bd27f40b561d1f82d5b2e70a6d92069d091ec634371e040ad12d217b",
+    "url": "https://artsci.calendar.utoronto.ca/section/German",
+    "status": 200,
+    "captured": "2026-12-01T00:29:39.506231+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/History": {
+    "file": "8b9ab3784014203051527bfc90af4f0c5525661cc7780ecc94df50ebb428c63c.html.gz",
+    "sha256": "8b9ab3784014203051527bfc90af4f0c5525661cc7780ecc94df50ebb428c63c",
+    "url": "https://artsci.calendar.utoronto.ca/section/History",
+    "status": 200,
+    "captured": "2026-12-01T00:29:39.915583+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/History-and-Philosophy-of-Science-and-Technology": {
+    "file": "ee06b3f2d01165b21493aad9c0ec4483fbd8cee352fab576b3875ccd90de3b8d.html.gz",
+    "sha256": "ee06b3f2d01165b21493aad9c0ec4483fbd8cee352fab576b3875ccd90de3b8d",
+    "url": "https://artsci.calendar.utoronto.ca/section/History-and-Philosophy-of-Science-and-Technology",
+    "status": 200,
+    "captured": "2026-12-01T00:29:40.287133+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Human-Biology": {
+    "file": "d50f0f6a55ad433fe3387e116d99e3e7f584c0383edbcbe48d7ad1a3914dcf6b.html.gz",
+    "sha256": "d50f0f6a55ad433fe3387e116d99e3e7f584c0383edbcbe48d7ad1a3914dcf6b",
+    "url": "https://artsci.calendar.utoronto.ca/section/Human-Biology",
+    "status": 200,
+    "captured": "2026-12-01T00:29:40.622518+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Hungarian": {
+    "file": "11e1f7b8d794c0a9560bce1a7fe60b985a27b67e606176c5db42a52c283f00fd.html.gz",
+    "sha256": "11e1f7b8d794c0a9560bce1a7fe60b985a27b67e606176c5db42a52c283f00fd",
+    "url": "https://artsci.calendar.utoronto.ca/section/Hungarian",
+    "status": 200,
+    "captured": "2026-12-01T00:29:40.938071+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Immunology": {
+    "file": "1940104b38084eed05c61ae102ee23e19786e353eef1bf0189926480a0477ac3.html.gz",
+    "sha256": "1940104b38084eed05c61ae102ee23e19786e353eef1bf0189926480a0477ac3",
+    "url": "https://artsci.calendar.utoronto.ca/section/Immunology",
+    "status": 200,
+    "captured": "2026-12-01T00:29:41.239846+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Indigenous-Studies": {
+    "file": "5fb935268b01b0585b4ea86d5e74dbe6bee6318ae45883424c60277e18f42ad7.html.gz",
+    "sha256": "5fb935268b01b0585b4ea86d5e74dbe6bee6318ae45883424c60277e18f42ad7",
+    "url": "https://artsci.calendar.utoronto.ca/section/Indigenous-Studies",
+    "status": 200,
+    "captured": "2026-12-01T00:29:41.506224+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Industrial-Relations-and-Human-Resources": {
+    "file": "430c958ccb21e2f33d6fd05d42062714e994672d694e3a809bcd8b102930ffa8.html.gz",
+    "sha256": "430c958ccb21e2f33d6fd05d42062714e994672d694e3a809bcd8b102930ffa8",
+    "url": "https://artsci.calendar.utoronto.ca/section/Industrial-Relations-and-Human-Resources",
+    "status": 200,
+    "captured": "2026-12-01T00:29:41.855471+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Innis-College": {
+    "file": "8b4b15108fbaaa31b98d80221fa37ee16b808419fdf6a828b2ff82a1274c934d.html.gz",
+    "sha256": "8b4b15108fbaaa31b98d80221fa37ee16b808419fdf6a828b2ff82a1274c934d",
+    "url": "https://artsci.calendar.utoronto.ca/section/Innis-College",
+    "status": 200,
+    "captured": "2026-12-01T00:29:42.158065+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Italian": {
+    "file": "b3799fa45848e2313c53094deb6f0772a08159c7739c08c64e6fd3ca1fb5e936.html.gz",
+    "sha256": "b3799fa45848e2313c53094deb6f0772a08159c7739c08c64e6fd3ca1fb5e936",
+    "url": "https://artsci.calendar.utoronto.ca/section/Italian",
+    "status": 200,
+    "captured": "2026-12-01T00:29:42.455680+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Centre-for-Jewish-Studies": {
+    "file": "3c6b99edf5521560f5f68343188ee50703f1e7bb163d58375785be582bea86ad.html.gz",
+    "sha256": "3c6b99edf5521560f5f68343188ee50703f1e7bb163d58375785be582bea86ad",
+    "url": "https://artsci.calendar.utoronto.ca/section/Centre-for-Jewish-Studies",
+    "status": 200,
+    "captured": "2026-12-01T00:29:42.751647+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Laboratory-Medicine-and-Pathobiology": {
+    "file": "90a382b9beaa24f9e8756b6160cfd2b0cdfcd8f74f2ae86a52239cf7261cfe5b.html.gz",
+    "sha256": "90a382b9beaa24f9e8756b6160cfd2b0cdfcd8f74f2ae86a52239cf7261cfe5b",
+    "url": "https://artsci.calendar.utoronto.ca/section/Laboratory-Medicine-and-Pathobiology",
+    "status": 200,
+    "captured": "2026-12-01T00:29:43.045177+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Latin-American-Studies": {
+    "file": "e0329519aedf535db14e20754ba7461e35852ef29aea7863fed2302030e22d1f.html.gz",
+    "sha256": "e0329519aedf535db14e20754ba7461e35852ef29aea7863fed2302030e22d1f",
+    "url": "https://artsci.calendar.utoronto.ca/section/Latin-American-Studies",
+    "status": 200,
+    "captured": "2026-12-01T00:29:43.336477+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Linguistics": {
+    "file": "f16791b563ea1ced7bb03deb31e3d20c8423bd5f7e05233092923d894deeca56.html.gz",
+    "sha256": "f16791b563ea1ced7bb03deb31e3d20c8423bd5f7e05233092923d894deeca56",
+    "url": "https://artsci.calendar.utoronto.ca/section/Linguistics",
+    "status": 200,
+    "captured": "2026-12-01T00:29:43.635248+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Materials-Science": {
+    "file": "ac48dcc04401762329d88445987610f2b735975e12543ffa6968bac76166a647.html.gz",
+    "sha256": "ac48dcc04401762329d88445987610f2b735975e12543ffa6968bac76166a647",
+    "url": "https://artsci.calendar.utoronto.ca/section/Materials-Science",
+    "status": 200,
+    "captured": "2026-12-01T00:29:43.945290+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Mathematics": {
+    "file": "69da67f0f467db0f69e9d74b4dd1e6f773f2870a8337c2ef2dbb4a55ed779bd8.html.gz",
+    "sha256": "69da67f0f467db0f69e9d74b4dd1e6f773f2870a8337c2ef2dbb4a55ed779bd8",
+    "url": "https://artsci.calendar.utoronto.ca/section/Mathematics",
+    "status": 200,
+    "captured": "2026-12-01T00:29:44.205435+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Centre-for-Medieval-Studies": {
+    "file": "3630ddccd38ab7a8532e6b67b9f7260ded1b5841f66e37fc6b3157c35acb13be.html.gz",
+    "sha256": "3630ddccd38ab7a8532e6b67b9f7260ded1b5841f66e37fc6b3157c35acb13be",
+    "url": "https://artsci.calendar.utoronto.ca/section/Centre-for-Medieval-Studies",
+    "status": 200,
+    "captured": "2026-12-01T00:29:44.539772+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Molecular-Genetics-and-Microbiology": {
+    "file": "7b148b9debedb1022b3f3eb82e33686b37f49817a56db1a9a312593c0d3bed06.html.gz",
+    "sha256": "7b148b9debedb1022b3f3eb82e33686b37f49817a56db1a9a312593c0d3bed06",
+    "url": "https://artsci.calendar.utoronto.ca/section/Molecular-Genetics-and-Microbiology",
+    "status": 200,
+    "captured": "2026-12-01T00:29:44.820878+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Munk-School-of-Global-Affairs-and-Public-Policy": {
+    "file": "c9a7b7cb444e2eeef7c79bedaef828468cfe464a9f96cf4e5437e967271b3f8b.html.gz",
+    "sha256": "c9a7b7cb444e2eeef7c79bedaef828468cfe464a9f96cf4e5437e967271b3f8b",
+    "url": "https://artsci.calendar.utoronto.ca/section/Munk-School-of-Global-Affairs-and-Public-Policy",
+    "status": 200,
+    "captured": "2026-12-01T00:29:45.120058+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Music": {
+    "file": "1d555b01ffce9ebb9509e7da9584d6888ec0a31930d51558b773ef286b2609ab.html.gz",
+    "sha256": "1d555b01ffce9ebb9509e7da9584d6888ec0a31930d51558b773ef286b2609ab",
+    "url": "https://artsci.calendar.utoronto.ca/section/Music",
+    "status": 200,
+    "captured": "2026-12-01T00:29:45.404300+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Near-and-Middle-Eastern-Civilizations": {
+    "file": "b70239fa05511a2c41d483149b0032ad920e38355affa2809a6b6f3bb3dcda85.html.gz",
+    "sha256": "b70239fa05511a2c41d483149b0032ad920e38355affa2809a6b6f3bb3dcda85",
+    "url": "https://artsci.calendar.utoronto.ca/section/Near-and-Middle-Eastern-Civilizations",
+    "status": 200,
+    "captured": "2026-12-01T00:29:45.748971+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Nutritional-Sciences": {
+    "file": "c87ba17eb0b6ed80bcc368c7b31b802560f76e1bb9de80edf3f7549087912530.html.gz",
+    "sha256": "c87ba17eb0b6ed80bcc368c7b31b802560f76e1bb9de80edf3f7549087912530",
+    "url": "https://artsci.calendar.utoronto.ca/section/Nutritional-Sciences",
+    "status": 200,
+    "captured": "2026-12-01T00:29:46.101547+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Pharmacology-and-Toxicology": {
+    "file": "b5215e414b87e03f9aa76492e469a1653573761e7f60453390efc22416170889.html.gz",
+    "sha256": "b5215e414b87e03f9aa76492e469a1653573761e7f60453390efc22416170889",
+    "url": "https://artsci.calendar.utoronto.ca/section/Pharmacology-and-Toxicology",
+    "status": 200,
+    "captured": "2026-12-01T00:29:46.402767+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Philosophy": {
+    "file": "af24d1656ec4ddc86aa2003d5dbd70ef31a03329bdc07cefa9bd75dfb46baf7f.html.gz",
+    "sha256": "af24d1656ec4ddc86aa2003d5dbd70ef31a03329bdc07cefa9bd75dfb46baf7f",
+    "url": "https://artsci.calendar.utoronto.ca/section/Philosophy",
+    "status": 200,
+    "captured": "2026-12-01T00:29:46.704249+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Physics": {
+    "file": "d10eb423c00444632fc8545cea2a8d164f9ff1894a7f893d5dce80bd00147e91.html.gz",
+    "sha256": "d10eb423c00444632fc8545cea2a8d164f9ff1894a7f893d5dce80bd00147e91",
+    "url": "https://artsci.calendar.utoronto.ca/section/Physics",
+    "status": 200,
+    "captured": "2026-12-01T00:29:47.047690+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Physiology": {
+    "file": "f683e255580541d994229c24feb30d1456d77889ac933ddd34a9d7792f80af7e.html.gz",
+    "sha256": "f683e255580541d994229c24feb30d1456d77889ac933ddd34a9d7792f80af7e",
+    "url": "https://artsci.calendar.utoronto.ca/section/Physiology",
+    "status": 200,
+    "captured": "2026-12-01T00:29:47.369167+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Planetary-Science": {
+    "file": "ea75a30cfc66e4b645929d8de42866aedf317a84ce3d7601222e8985c1bd3123.html.gz",
+    "sha256": "ea75a30cfc66e4b645929d8de42866aedf317a84ce3d7601222e8985c1bd3123",
+    "url": "https://artsci.calendar.utoronto.ca/section/Planetary-Science",
+    "status": 200,
+    "captured": "2026-12-01T00:29:47.673732+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Political-Science": {
+    "file": "d8b5cf14c678ec08d492ccfd6cbc54a85349678974022ded755efcf2310fd261.html.gz",
+    "sha256": "d8b5cf14c678ec08d492ccfd6cbc54a85349678974022ded755efcf2310fd261",
+    "url": "https://artsci.calendar.utoronto.ca/section/Political-Science",
+    "status": 200,
+    "captured": "2026-12-01T00:29:47.935402+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Portuguese": {
+    "file": "cea210d71bfa77e45dec50deaae29d727633ae0934543d60d6b4b760de227b6a.html.gz",
+    "sha256": "cea210d71bfa77e45dec50deaae29d727633ae0934543d60d6b4b760de227b6a",
+    "url": "https://artsci.calendar.utoronto.ca/section/Portuguese",
+    "status": 200,
+    "captured": "2026-12-01T00:29:48.271068+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Psychology": {
+    "file": "29d76bf1214306e213c6218e02ca2770728433e4367428bd9eb3b1ff498186ac.html.gz",
+    "sha256": "29d76bf1214306e213c6218e02ca2770728433e4367428bd9eb3b1ff498186ac",
+    "url": "https://artsci.calendar.utoronto.ca/section/Psychology",
+    "status": 200,
+    "captured": "2026-12-01T00:29:48.547675+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Religion": {
+    "file": "2ba4bad84a3fb1d856f1f25bb21ab88d9fd1bb9b6b27ab3baaa3ee44858bfe20.html.gz",
+    "sha256": "2ba4bad84a3fb1d856f1f25bb21ab88d9fd1bb9b6b27ab3baaa3ee44858bfe20",
+    "url": "https://artsci.calendar.utoronto.ca/section/Religion",
+    "status": 200,
+    "captured": "2026-12-01T00:29:48.877787+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Rotman-Commerce": {
+    "file": "b22122876cf0aa865ede6b353ae455828daf7bf51d91a32a05a21f69ee164691.html.gz",
+    "sha256": "b22122876cf0aa865ede6b353ae455828daf7bf51d91a32a05a21f69ee164691",
+    "url": "https://artsci.calendar.utoronto.ca/section/Rotman-Commerce",
+    "status": 200,
+    "captured": "2026-12-01T00:29:49.234500+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Sexual-Diversity-Studies": {
+    "file": "2804aa48beef1e3396368956ea88bbd268ce22c9e8ea5c6e5813ffac4f6b0375.html.gz",
+    "sha256": "2804aa48beef1e3396368956ea88bbd268ce22c9e8ea5c6e5813ffac4f6b0375",
+    "url": "https://artsci.calendar.utoronto.ca/section/Sexual-Diversity-Studies",
+    "status": 200,
+    "captured": "2026-12-01T00:29:49.574839+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Sociology": {
+    "file": "558a26e926decf561ce0ec1c0f6c8d9cddd718a023e72fae4ffd78628dbc9aed.html.gz",
+    "sha256": "558a26e926decf561ce0ec1c0f6c8d9cddd718a023e72fae4ffd78628dbc9aed",
+    "url": "https://artsci.calendar.utoronto.ca/section/Sociology",
+    "status": 200,
+    "captured": "2026-12-01T00:29:49.892650+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/South-Asian-Studies": {
+    "file": "9b45a5fac99922df37ad1309943aee9264391fd653b4b7726a0c18a1873a4387.html.gz",
+    "sha256": "9b45a5fac99922df37ad1309943aee9264391fd653b4b7726a0c18a1873a4387",
+    "url": "https://artsci.calendar.utoronto.ca/section/South-Asian-Studies",
+    "status": 200,
+    "captured": "2026-12-01T00:29:50.216357+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Spanish": {
+    "file": "4fe677b7ae7a68651eb628e8b715f51bba1cb294754d19537373644562de3222.html.gz",
+    "sha256": "4fe677b7ae7a68651eb628e8b715f51bba1cb294754d19537373644562de3222",
+    "url": "https://artsci.calendar.utoronto.ca/section/Spanish",
+    "status": 200,
+    "captured": "2026-12-01T00:29:50.508205+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Statistical-Sciences": {
+    "file": "01baa405786f75815558d3331c955f4fcb43a9a752baf1410c8a153a299ebde6.html.gz",
+    "sha256": "01baa405786f75815558d3331c955f4fcb43a9a752baf1410c8a153a299ebde6",
+    "url": "https://artsci.calendar.utoronto.ca/section/Statistical-Sciences",
+    "status": 200,
+    "captured": "2026-12-01T00:29:50.837594+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Canadian-Institute-for-Theoretical-Astrophysics": {
+    "file": "100a92bd1235d2e446d7d660f0274f711ebc7ae48a8a2a61edf1135b079452af.html.gz",
+    "sha256": "100a92bd1235d2e446d7d660f0274f711ebc7ae48a8a2a61edf1135b079452af",
+    "url": "https://artsci.calendar.utoronto.ca/section/Canadian-Institute-for-Theoretical-Astrophysics",
+    "status": 200,
+    "captured": "2026-12-01T00:29:51.171811+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Women-and-Gender-Studies": {
+    "file": "530949477d34c054d81dc4b6fd017014e92056ba82a1d6693ef49f4735cbbe33.html.gz",
+    "sha256": "530949477d34c054d81dc4b6fd017014e92056ba82a1d6693ef49f4735cbbe33",
+    "url": "https://artsci.calendar.utoronto.ca/section/Women-and-Gender-Studies",
+    "status": 200,
+    "captured": "2026-12-01T00:29:51.462311+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/section/Yiddish-Studies": {
+    "file": "7b47abde092d0bd4a5578256346bd23693f41469c930f2bf06edc9ca0071a054.html.gz",
+    "sha256": "7b47abde092d0bd4a5578256346bd23693f41469c930f2bf06edc9ca0071a054",
+    "url": "https://artsci.calendar.utoronto.ca/section/Yiddish-Studies",
+    "status": 200,
+    "captured": "2026-12-01T00:29:51.778117+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/mat237y1": {
+    "file": "aec5b8b9f99307e34130db3efcdc7176961c36aaa0738b38db678351d5297f68.html.gz",
+    "sha256": "aec5b8b9f99307e34130db3efcdc7176961c36aaa0738b38db678351d5297f68",
+    "url": "https://artsci.calendar.utoronto.ca/course/mat237y1",
+    "status": 200,
+    "captured": "2026-12-01T00:29:52.036429+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/csc311h1": {
+    "file": "7d5d12747584881401749c75a4000107b772dba7a21322a90da8f5571d93ab1e.html.gz",
+    "sha256": "7d5d12747584881401749c75a4000107b772dba7a21322a90da8f5571d93ab1e",
+    "url": "https://artsci.calendar.utoronto.ca/course/csc311h1",
+    "status": 200,
+    "captured": "2026-12-01T00:29:52.290907+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/sta302h1": {
+    "file": "e94d8c0ce8b344c55701429c4f640b6ea555619624e5dc55f57bbf77968e8b2d.html.gz",
+    "sha256": "e94d8c0ce8b344c55701429c4f640b6ea555619624e5dc55f57bbf77968e8b2d",
+    "url": "https://artsci.calendar.utoronto.ca/course/sta302h1",
+    "status": 200,
+    "captured": "2026-12-01T00:29:52.541067+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/eco220y1": {
+    "file": "faef27cd334b7c46476ea5f9c8bad431670cdfc617e9cd2449d3a3831213ebbc.html.gz",
+    "sha256": "faef27cd334b7c46476ea5f9c8bad431670cdfc617e9cd2449d3a3831213ebbc",
+    "url": "https://artsci.calendar.utoronto.ca/course/eco220y1",
+    "status": 200,
+    "captured": "2026-12-01T00:29:52.825863+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/bio230h1": {
+    "file": "8e21bfddeb32ad0101e50597df618d94846921407fdd436ea5d13ff4b19162bc.html.gz",
+    "sha256": "8e21bfddeb32ad0101e50597df618d94846921407fdd436ea5d13ff4b19162bc",
+    "url": "https://artsci.calendar.utoronto.ca/course/bio230h1",
+    "status": 200,
+    "captured": "2026-12-01T00:29:53.104316+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/chm136h1": {
+    "file": "f27a578b1681a34f43d4e7f4f9229658ebd0f013b5b947ae406168a3c4a031fd.html.gz",
+    "sha256": "f27a578b1681a34f43d4e7f4f9229658ebd0f013b5b947ae406168a3c4a031fd",
+    "url": "https://artsci.calendar.utoronto.ca/course/chm136h1",
+    "status": 200,
+    "captured": "2026-12-01T00:29:53.382172+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/understanding-courses": {
+    "file": "fbbc15707e63074f71fdee8ca2dcacd2b7a34cd17e8a6b094dbe7347eff739fe.html.gz",
+    "sha256": "fbbc15707e63074f71fdee8ca2dcacd2b7a34cd17e8a6b094dbe7347eff739fe",
+    "url": "https://artsci.calendar.utoronto.ca/understanding-courses",
+    "status": 200,
+    "captured": "2026-12-01T00:29:53.626396+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/how-use-calendar": {
+    "file": "89e91a711511a0a6b61bdad36faf7ede857e11baa405a10bc803a1df9b1b314b.html.gz",
+    "sha256": "89e91a711511a0a6b61bdad36faf7ede857e11baa405a10bc803a1df9b1b314b",
+    "url": "https://artsci.calendar.utoronto.ca/how-use-calendar",
+    "status": 200,
+    "captured": "2026-12-01T00:30:01.207699+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/eas192h1": {
+    "file": "b1abc4b5f9e35629cd69550d8be5e05285092d43926bb729b3ea0f86d667158d.html.gz",
+    "sha256": "b1abc4b5f9e35629cd69550d8be5e05285092d43926bb729b3ea0f86d667158d",
+    "url": "https://artsci.calendar.utoronto.ca/course/eas192h1",
+    "status": 200,
+    "captured": "2026-12-01T03:52:02.262836+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/eas213h1": {
+    "file": "dd4b511a123714428a5aa8448aea086b886976d7e4b89523f7da2dd5c40f5828.html.gz",
+    "sha256": "dd4b511a123714428a5aa8448aea086b886976d7e4b89523f7da2dd5c40f5828",
+    "url": "https://artsci.calendar.utoronto.ca/course/eas213h1",
+    "status": 200,
+    "captured": "2026-12-01T03:52:02.752570+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/eas214h1": {
+    "file": "d9313b2495bd24fa9ea68568cc3a391bec7fe96a585a3d095ba0d09fdb83e494.html.gz",
+    "sha256": "d9313b2495bd24fa9ea68568cc3a391bec7fe96a585a3d095ba0d09fdb83e494",
+    "url": "https://artsci.calendar.utoronto.ca/course/eas214h1",
+    "status": 200,
+    "captured": "2026-12-01T03:52:03.257334+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/eas215h1": {
+    "file": "48670cfb325abb9ec122f7defe44f6a30ce4e04639215c04f989144edb07aa53.html.gz",
+    "sha256": "48670cfb325abb9ec122f7defe44f6a30ce4e04639215c04f989144edb07aa53",
+    "url": "https://artsci.calendar.utoronto.ca/course/eas215h1",
+    "status": 200,
+    "captured": "2026-12-01T03:52:03.547154+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/eas222h1": {
+    "file": "d348e6d628b4f56f63e25894f65936d1abe50fbbf8b473ea31159cca1bbb21df.html.gz",
+    "sha256": "d348e6d628b4f56f63e25894f65936d1abe50fbbf8b473ea31159cca1bbb21df",
+    "url": "https://artsci.calendar.utoronto.ca/course/eas222h1",
+    "status": 200,
+    "captured": "2026-12-01T03:52:03.990138+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/eas313h1": {
+    "file": "165e1a82e248648f56c38213cde3b197d9d9aecfea854bf326a20a1ca36903a9.html.gz",
+    "sha256": "165e1a82e248648f56c38213cde3b197d9d9aecfea854bf326a20a1ca36903a9",
+    "url": "https://artsci.calendar.utoronto.ca/course/eas313h1",
+    "status": 200,
+    "captured": "2026-12-01T03:52:04.591213+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/eas316h1": {
+    "file": "43fcad4e3b5d21642ad8da1ce6df38aa2a8432601ab2917f1f5c23e702873f85.html.gz",
+    "sha256": "43fcad4e3b5d21642ad8da1ce6df38aa2a8432601ab2917f1f5c23e702873f85",
+    "url": "https://artsci.calendar.utoronto.ca/course/eas316h1",
+    "status": 200,
+    "captured": "2026-12-01T03:52:05.072421+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/eas403h1": {
+    "file": "19516476d3b4a8c3ae31a72c12bd3469e00af7a88413cd3e2a376a093ff46b35.html.gz",
+    "sha256": "19516476d3b4a8c3ae31a72c12bd3469e00af7a88413cd3e2a376a093ff46b35",
+    "url": "https://artsci.calendar.utoronto.ca/course/eas403h1",
+    "status": 200,
+    "captured": "2026-12-01T03:52:05.363481+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/eas422h1": {
+    "file": "d2df24011c1008b6f7a2354c729ff0287ef0b744a8605e90e81c27966cb704fb.html.gz",
+    "sha256": "d2df24011c1008b6f7a2354c729ff0287ef0b744a8605e90e81c27966cb704fb",
+    "url": "https://artsci.calendar.utoronto.ca/course/eas422h1",
+    "status": 200,
+    "captured": "2026-12-01T03:52:05.807056+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/eas445h1": {
+    "file": "2b115e389f1970ad1fbb17ce5e70b129c0b21406c46d922e7397a17a853b655a.html.gz",
+    "sha256": "2b115e389f1970ad1fbb17ce5e70b129c0b21406c46d922e7397a17a853b655a",
+    "url": "https://artsci.calendar.utoronto.ca/course/eas445h1",
+    "status": 200,
+    "captured": "2026-12-01T03:52:06.329009+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/eas470h1": {
+    "file": "f5af659c4962e649bf0ccec380577ad33a064eb48d41824cc743d34f47b98621.html.gz",
+    "sha256": "f5af659c4962e649bf0ccec380577ad33a064eb48d41824cc743d34f47b98621",
+    "url": "https://artsci.calendar.utoronto.ca/course/eas470h1",
+    "status": 200,
+    "captured": "2026-12-01T03:52:06.836784+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/fre299h1": {
+    "file": "d4f831a832c83cf99d4871a7276ce71c66aea9884606b589c16f97d3e3d85c7e.html.gz",
+    "sha256": "d4f831a832c83cf99d4871a7276ce71c66aea9884606b589c16f97d3e3d85c7e",
+    "url": "https://artsci.calendar.utoronto.ca/course/fre299h1",
+    "status": 200,
+    "captured": "2026-12-01T03:52:07.352706+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/fre299y1": {
+    "file": "25bf5440f77595f9c3e37f584da5299ea9152383ff92f3707269f42635767544.html.gz",
+    "sha256": "25bf5440f77595f9c3e37f584da5299ea9152383ff92f3707269f42635767544",
+    "url": "https://artsci.calendar.utoronto.ca/course/fre299y1",
+    "status": 200,
+    "captured": "2026-12-01T03:52:07.633712+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/fre398h0": {
+    "file": "f9634ee663b05aa83990f134aee7f032d5eda2648cf7d9b7695494fd21e743bc.html.gz",
+    "sha256": "f9634ee663b05aa83990f134aee7f032d5eda2648cf7d9b7695494fd21e743bc",
+    "url": "https://artsci.calendar.utoronto.ca/course/fre398h0",
+    "status": 200,
+    "captured": "2026-12-01T03:52:08.057108+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/fre398y0": {
+    "file": "f0bffe831c91bfafed1cf798ca5084065435cfc6431aa4fe7559f72f78e46207.html.gz",
+    "sha256": "f0bffe831c91bfafed1cf798ca5084065435cfc6431aa4fe7559f72f78e46207",
+    "url": "https://artsci.calendar.utoronto.ca/course/fre398y0",
+    "status": 200,
+    "captured": "2026-12-01T03:52:08.472141+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/fre399h1": {
+    "file": "1670ad5e3c854badee9389176e73dd180b62e0baa5a8a0a39354d49b2dcb227f.html.gz",
+    "sha256": "1670ad5e3c854badee9389176e73dd180b62e0baa5a8a0a39354d49b2dcb227f",
+    "url": "https://artsci.calendar.utoronto.ca/course/fre399h1",
+    "status": 200,
+    "captured": "2026-12-01T03:52:09.094591+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/fre399y1": {
+    "file": "a5ac29b5ddcbb8a7d6abb0c6df7e7054275b668f97a322fff09e78cfcb82cdea.html.gz",
+    "sha256": "a5ac29b5ddcbb8a7d6abb0c6df7e7054275b668f97a322fff09e78cfcb82cdea",
+    "url": "https://artsci.calendar.utoronto.ca/course/fre399y1",
+    "status": 200,
+    "captured": "2026-12-01T03:52:09.508871+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/fre490y1": {
+    "file": "6945b7f197df75c15b25ab2f3038921ba98cfb43f87f6d93ca5350733d3c23b7.html.gz",
+    "sha256": "6945b7f197df75c15b25ab2f3038921ba98cfb43f87f6d93ca5350733d3c23b7",
+    "url": "https://artsci.calendar.utoronto.ca/course/fre490y1",
+    "status": 200,
+    "captured": "2026-12-01T03:52:09.823345+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/fre491h1": {
+    "file": "255bdd5b4eb1540695a2f11e182ea230a953b219f3b636c461ca124924b2c483.html.gz",
+    "sha256": "255bdd5b4eb1540695a2f11e182ea230a953b219f3b636c461ca124924b2c483",
+    "url": "https://artsci.calendar.utoronto.ca/course/fre491h1",
+    "status": 200,
+    "captured": "2026-12-01T03:52:10.106562+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/fre492h1": {
+    "file": "0b10ffffdc314a859d023371aca14261a730324be34e2b2c0b9430a5abb8c0de.html.gz",
+    "sha256": "0b10ffffdc314a859d023371aca14261a730324be34e2b2c0b9430a5abb8c0de",
+    "url": "https://artsci.calendar.utoronto.ca/course/fre492h1",
+    "status": 200,
+    "captured": "2026-12-01T03:52:10.393072+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/sla340h1": {
+    "file": "ec8099890fdcb364da94555eb4705ea6bcb39d111294741400d2a989d6f1161e.html.gz",
+    "sha256": "ec8099890fdcb364da94555eb4705ea6bcb39d111294741400d2a989d6f1161e",
+    "url": "https://artsci.calendar.utoronto.ca/course/sla340h1",
+    "status": 200,
+    "captured": "2026-12-01T03:52:10.677986+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/sla377h1": {
+    "file": "5d2bc9578861aea0435f4c812024b43c3e191c2eb2a531f6e26c8bb014b48030.html.gz",
+    "sha256": "5d2bc9578861aea0435f4c812024b43c3e191c2eb2a531f6e26c8bb014b48030",
+    "url": "https://artsci.calendar.utoronto.ca/course/sla377h1",
+    "status": 200,
+    "captured": "2026-12-01T03:52:10.958470+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/for410h1": {
+    "file": "6006cf3c3b706f8b50e4f9950a7b4771e5d2c38c3008eaa1bda9cf1d61e2eb2b.html.gz",
+    "sha256": "6006cf3c3b706f8b50e4f9950a7b4771e5d2c38c3008eaa1bda9cf1d61e2eb2b",
+    "url": "https://artsci.calendar.utoronto.ca/course/for410h1",
+    "status": 200,
+    "captured": "2026-12-01T03:52:11.350306+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/his394h1": {
+    "file": "5693a7824be6b366cbabd5d7f4f82185119b6922ed029b9408723e0854edbc00.html.gz",
+    "sha256": "5693a7824be6b366cbabd5d7f4f82185119b6922ed029b9408723e0854edbc00",
+    "url": "https://artsci.calendar.utoronto.ca/course/his394h1",
+    "status": 200,
+    "captured": "2026-12-01T03:52:11.627549+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/his481h1": {
+    "file": "7d9316062addd12ffa58d0333f9718b3f232f6643eccb7e2f9b924751e53c55b.html.gz",
+    "sha256": "7d9316062addd12ffa58d0333f9718b3f232f6643eccb7e2f9b924751e53c55b",
+    "url": "https://artsci.calendar.utoronto.ca/course/his481h1",
+    "status": 200,
+    "captured": "2026-12-01T03:52:11.896995+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/ana126y1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:53:37.178792+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/ant344y1": {
+    "file": "6f22690f9a8cff6f03eb28380408ee6eabbbc3b5ed53db29c9664926c674e3a3.html.gz",
+    "sha256": "6f22690f9a8cff6f03eb28380408ee6eabbbc3b5ed53db29c9664926c674e3a3",
+    "url": "https://artsci.calendar.utoronto.ca/course/ant344y1",
+    "status": 404,
+    "captured": "2026-12-01T03:53:37.528456+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/apm351y1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:53:37.919310+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/arc221h1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:53:38.398300+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/bio240h1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:53:38.829827+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/bio241h1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:53:39.171104+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/chm138h1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:53:39.514210+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/chm139h1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:53:39.854009+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/cla232h1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:53:40.198500+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/cla233h1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:53:40.544537+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/csb351y1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:53:40.895716+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/csc120h1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:53:41.266601+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/eas102y1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:53:41.704147+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/eas204y1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:53:42.141380+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/eas218h1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:53:42.475849+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/eas284y1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:53:42.819600+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/eas334y1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:53:43.154789+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/eas411h1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:53:43.513516+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/eas467h1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:53:43.865001+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/eco220h1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:53:44.336618+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/eco227h1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:53:44.672013+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/eeb401h0": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:53:45.053621+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/eeb403h0": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:53:45.397442+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/eeb405h0": {
+    "file": "9e4004a59349c5332e2ebe26ec48ad1f347c361fcdaf6624a2ad351dde68727d.html.gz",
+    "sha256": "9e4004a59349c5332e2ebe26ec48ad1f347c361fcdaf6624a2ad351dde68727d",
+    "url": "https://artsci.calendar.utoronto.ca/course/eeb405h0",
+    "status": 404,
+    "captured": "2026-12-01T03:53:45.738407+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/eeb406h0": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:53:46.115624+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/env334h1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:53:46.458725+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/ess222h1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:53:46.826175+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/ess361h1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:53:47.260690+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/est400y1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:53:47.610506+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/fre388h1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:53:47.982829+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/ger305h1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:53:48.318988+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/ggr100h1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:53:48.654794+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/ggr207h1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:53:48.998609+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/ggr321h1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:53:49.389203+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/his104y1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:53:49.786208+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/his251h1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:53:50.159053+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/his263y1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:53:50.579876+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/his281y1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:53:50.934569+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/his284y1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:53:51.299881+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/his294y1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:53:51.709588+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/his343y1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:53:52.085945+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/his344y1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:53:52.529998+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/his357y1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:53:52.872429+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/his361y1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:53:53.244907+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/his385h1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:53:53.630845+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/his385y1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:53:53.983620+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/hps240h1": {
+    "file": "0ced038a34f47d88c6fe1178de6596304d038e6028aa18362cf2f2d906dc1c43.html.gz",
+    "sha256": "0ced038a34f47d88c6fe1178de6596304d038e6028aa18362cf2f2d906dc1c43",
+    "url": "https://artsci.calendar.utoronto.ca/course/hps240h1",
+    "status": 404,
+    "captured": "2026-12-01T03:53:54.324304+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/hps260h1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:53:54.674108+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/hps379h1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:53:55.073174+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/hps431h1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:53:55.468872+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/hst350y1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:53:55.847712+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/ias200y1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:53:56.206344+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/ita151y1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:53:56.578044+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/ita251y1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:53:56.940386+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/ita252y1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:53:57.307104+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/ita351y1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:53:57.750880+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/ita352y1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:53:58.124154+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/ita371y1": {
+    "file": "219a90508572c4c97ed6eb0303c65ea3d63fbfbb1f6e5f97301ef7af1358068c.html.gz",
+    "sha256": "219a90508572c4c97ed6eb0303c65ea3d63fbfbb1f6e5f97301ef7af1358068c",
+    "url": "https://artsci.calendar.utoronto.ca/course/ita371y1",
+    "status": 404,
+    "captured": "2026-12-01T03:53:58.448269+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/jbs229h1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:53:58.875793+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/jln327h1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:53:59.204162+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/jmb170y1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:53:59.596357+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/jmc201y1": {
+    "file": "c7a0e1dafa47fec15c546accd99e1943b31316fbbb59ed71f447d26ba9351d48.html.gz",
+    "sha256": "c7a0e1dafa47fec15c546accd99e1943b31316fbbb59ed71f447d26ba9351d48",
+    "url": "https://artsci.calendar.utoronto.ca/course/jmc201y1",
+    "status": 404,
+    "captured": "2026-12-01T03:53:59.937949+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/las200y1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:54:00.320081+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/lin100y1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:54:00.687012+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/mcs224y1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:54:01.022378+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/mgy312h1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:54:01.350022+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/mun105y1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:54:01.692528+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/new160y1": {
+    "file": "27e0cf81115d439680e79d741b17384382a9e113edd613d0018702e0c98f7faf.html.gz",
+    "sha256": "27e0cf81115d439680e79d741b17384382a9e113edd613d0018702e0c98f7faf",
+    "url": "https://artsci.calendar.utoronto.ca/course/new160y1",
+    "status": 404,
+    "captured": "2026-12-01T03:54:02.091042+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/new224y1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:54:02.417656+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/new261y1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:54:02.751771+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/new369y1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:54:03.178444+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/nmc464h1": {
+    "file": "5636c078f38625173ae1abcf8b808212e9abf98e921474a022ca4ebf8302a9b9.html.gz",
+    "sha256": "5636c078f38625173ae1abcf8b808212e9abf98e921474a022ca4ebf8302a9b9",
+    "url": "https://artsci.calendar.utoronto.ca/course/nmc464h1",
+    "status": 404,
+    "captured": "2026-12-01T03:54:03.510827+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/phl250h1": {
+    "file": "76075410971d4483b2683edefff5a082b66a478b4277d5765212bf01383caf5d.html.gz",
+    "sha256": "76075410971d4483b2683edefff5a082b66a478b4277d5765212bf01383caf5d",
+    "url": "https://artsci.calendar.utoronto.ca/course/phl250h1",
+    "status": 404,
+    "captured": "2026-12-01T03:54:03.848199+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/phs350y1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:54:04.199203+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/phy395h1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:54:04.561404+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/phy404h1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:54:04.969401+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/pol330y1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:54:05.309891+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/psl302y1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:54:05.644284+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/psl303y1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:54:06.044353+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/ren240y1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:54:06.455060+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/rlg301h1": {
+    "file": "e8d97c6ba8f9c2b77e7cbada51522821a493f35d8b8dc49c94881406ff20ecf1.html.gz",
+    "sha256": "e8d97c6ba8f9c2b77e7cbada51522821a493f35d8b8dc49c94881406ff20ecf1",
+    "url": "https://artsci.calendar.utoronto.ca/course/rlg301h1",
+    "status": 404,
+    "captured": "2026-12-01T03:54:06.769157+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/rlg302h1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:54:07.126329+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/sla106y1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:54:07.479189+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/sla206y1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:54:07.852199+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/sla216y1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:54:08.182618+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/sla257y1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:54:08.605849+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/sla305h1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:54:09.007057+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/smc176y1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:54:09.352925+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/soc203h1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:54:09.729359+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/spa120y1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:54:10.074529+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/sta250h1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:54:10.439879+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/sta286h1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:54:10.798697+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/uni255h1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:54:11.169534+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/uni256h1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:54:11.552372+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/vic173h1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:54:11.888216+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/vis120h1": {
+    "file": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c.html.gz",
+    "sha256": "fe54f8271125cf5edbc6be1f7838ef16f69ad942c238e57f50e6044614a7280c",
+    "url": "https://artsci.calendar.utoronto.ca/course-not-in-calendar",
+    "status": 200,
+    "captured": "2026-12-01T03:54:12.223555+00:00"
+  },
+  "https://artsci.calendar.utoronto.ca/course/wrr203h1": {
+    "file": "d75eecd904d5a339abe85fe15d60c466b46caabb9472052aa949718f2fdf936b.html.gz",
+    "sha256": "d75eecd904d5a339abe85fe15d60c466b46caabb9472052aa949718f2fdf936b",
+    "url": "https://artsci.calendar.utoronto.ca/course/wrr203h1",
+    "status": 404,
+    "captured": "2026-12-01T03:54:12.578981+00:00"
+  },
+  "https://www.vpacademic.utoronto.ca/academic-units/academic-unit-list-departments-edus/": {
+    "file": "4a8734663f1601cd909822dcbfa16c4bd2d446095f90e08221efa424cab02fd5.html.gz",
+    "sha256": "4a8734663f1601cd909822dcbfa16c4bd2d446095f90e08221efa424cab02fd5",
+    "url": "https://www.vpacademic.utoronto.ca/academic-units/academic-unit-list-departments-edus/",
+    "status": 200,
+    "captured": "2026-12-01T03:53:45.813802+00:00"
+  }
+}

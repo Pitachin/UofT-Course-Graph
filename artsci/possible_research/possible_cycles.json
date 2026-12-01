@@ -1,0 +1,48 @@
+[
+  {
+    "members": [
+      "HIS394H1",
+      "HIS481H1"
+    ],
+    "example": [
+      [
+        "HIS394H1",
+        "HIS481H1"
+      ],
+      [
+        "HIS481H1",
+        "HIS394H1"
+      ]
+    ],
+    "edges": [
+      {
+        "source": "HIS394H1",
+        "target": "HIS481H1",
+        "classification": "credit_pool_member",
+        "reason": "",
+        "earlier_edge": "True",
+        "earlier_unconfirmed": "False",
+        "possible": true,
+        "mandatory": "False",
+        "tags": "credit_pool_member",
+        "certificate": "manual_membership",
+        "url": "https://artsci.calendar.utoronto.ca/search-courses?page=83",
+        "prerequisite": "14.0 credits and 1.0 credit from the following: HIS319H1 , AFR370H1 , HIS322H1 1, HIS342H1 1, HIS352H1 1, HIS383Y1 , HIS394H1"
+      },
+      {
+        "source": "HIS481H1",
+        "target": "HIS394H1",
+        "classification": "alternative",
+        "reason": "",
+        "earlier_edge": "True",
+        "earlier_unconfirmed": "False",
+        "possible": true,
+        "mandatory": "False",
+        "tags": "alternative",
+        "certificate": "independent_complete_expression",
+        "url": "https://artsci.calendar.utoronto.ca/search-courses?page=81",
+        "prerequisite": "HIS295Y1 / HIS297Y1 / HIS383H1 / HIS383Y1 / HIS386H1 / HIS481H1 / NEW160Y1 / NEW261Y1 / AFR351Y1 / POL301Y1 / POL361H1 or by permission from the Instructor."
+      }
+    ]
+  }
+]

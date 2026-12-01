@@ -1,0 +1,52 @@
+code,block,block_size,stratum,block_order,title,subject_code,url,in_lcc,domain,scope_method,area,campus,level
+HMB265H1,325,1,6,136,General & Human Genetics,HMB,https://artsci.calendar.utoronto.ca/course/hmb265h1,True,life,science_area_and_course_series,HMB,A&S catalogue,200
+HMB200H1,320,1,7,131,Introduction to Neuroscience,HMB,https://artsci.calendar.utoronto.ca/course/hmb200h1,True,life,science_area_and_course_series,HMB,A&S catalogue,200
+HMB201H1,321,1,7,132,Introduction to Applied Genetics and Biotechnology,HMB,https://artsci.calendar.utoronto.ca/course/hmb201h1,True,life,science_area_and_course_series,HMB,A&S catalogue,200
+HMB202H1,322,1,7,133,Introduction to Health and Disease,HMB,https://artsci.calendar.utoronto.ca/course/hmb202h1,True,life,science_area_and_course_series,HMB,A&S catalogue,200
+HMB203H1,323,1,7,134,Introduction to Global Health,HMB,https://artsci.calendar.utoronto.ca/course/hmb203h1,True,life,science_area_and_course_series,HMB,A&S catalogue,200
+HMB204H1,324,1,7,135,Introduction to Human Biology,HMB,https://artsci.calendar.utoronto.ca/course/hmb204h1,True,life,science_area_and_course_series,HMB,A&S catalogue,200
+HMB300H1,326,1,8,554,Neurobiology of Behaviour,HMB,https://artsci.calendar.utoronto.ca/course/hmb300h1,True,life,science_area_and_course_series,HMB,A&S catalogue,300
+HMB301H1,327,1,8,596,Biotechnology,HMB,https://artsci.calendar.utoronto.ca/course/hmb301h1,True,life,science_area_and_course_series,HMB,A&S catalogue,300
+HMB302H1,328,1,8,155,Vertebrate Histology and Histopathology,HMB,https://artsci.calendar.utoronto.ca/course/hmb302h1,True,life,science_area_and_course_series,HMB,A&S catalogue,300
+HMB303H1,329,1,8,156,Global Health and Human Rights,HMB,https://artsci.calendar.utoronto.ca/course/hmb303h1,True,life,science_area_and_course_series,HMB,A&S catalogue,300
+HMB310H1,331,1,8,555,Laboratory in Neuroscience,HMB,https://artsci.calendar.utoronto.ca/course/hmb310h1,True,life,science_area_and_course_series,HMB,A&S catalogue,300
+HMB311H1,332,1,8,158,Laboratory in Applied Genetics and Biotechnology,HMB,https://artsci.calendar.utoronto.ca/course/hmb311h1,True,life,science_area_and_course_series,HMB,A&S catalogue,300
+HMB312H1,333,1,8,159,Laboratory in Health and Disease,HMB,https://artsci.calendar.utoronto.ca/course/hmb312h1,True,life,science_area_and_course_series,HMB,A&S catalogue,300
+HMB314H1,334,1,8,160,Laboratory in Human Biology,HMB,https://artsci.calendar.utoronto.ca/course/hmb314h1,True,life,science_area_and_course_series,HMB,A&S catalogue,300
+HMB320H1,335,1,8,467,Neuroanatomy,HMB,https://artsci.calendar.utoronto.ca/course/hmb320h1,True,life,science_area_and_course_series,HMB,A&S catalogue,300
+HMB321H1,336,1,8,161,Topics in Genetics,HMB,https://artsci.calendar.utoronto.ca/course/hmb321h1,True,life,science_area_and_course_series,HMB,A&S catalogue,300
+HMB322H1,337,1,8,469,Topics in Health & Disease,HMB,https://artsci.calendar.utoronto.ca/course/hmb322h1,True,life,science_area_and_course_series,HMB,A&S catalogue,300
+HMB323H1,338,1,8,162,Global Health Research,HMB,https://artsci.calendar.utoronto.ca/course/hmb323h1,True,life,science_area_and_course_series,HMB,A&S catalogue,300
+HMB342H1,340,1,8,163,Epidemiology of Health & Disease,HMB,https://artsci.calendar.utoronto.ca/course/hmb342h1,True,life,science_area_and_course_series,HMB,A&S catalogue,300
+HMB360H1,341,1,8,164,Neurogenomics,HMB,https://artsci.calendar.utoronto.ca/course/hmb360h1,True,life,science_area_and_course_series,HMB,A&S catalogue,300
+HMB304H1,330,1,9,157,Challenges of Antimicrobial Resistance in Human Biology,HMB,https://artsci.calendar.utoronto.ca/course/hmb304h1,True,life,science_area_and_course_series,HMB,A&S catalogue,300
+HMB325H1,339,1,9,597,Biostatistics and Data Science for Human Biology,HMB,https://artsci.calendar.utoronto.ca/course/hmb325h1,True,life,science_area_and_course_series,HMB,A&S catalogue,300
+HMB385H1,342,1,9,165,The Human Microbiome in Health & Disease,HMB,https://artsci.calendar.utoronto.ca/course/hmb385h1,True,life,science_area_and_course_series,HMB,A&S catalogue,300
+HMB401H1,343,1,9,598,Biomedical Advances & Technologies,HMB,https://artsci.calendar.utoronto.ca/course/hmb401h1,True,life,science_area_and_course_series,HMB,A&S catalogue,400
+HMB402H1,344,1,9,514,Topics in Translational Medicine,HMB,https://artsci.calendar.utoronto.ca/course/hmb402h1,True,life,science_area_and_course_series,HMB,A&S catalogue,400
+HMB420H1,345,1,9,560,Seminar in Neurobiology of Behaviour,HMB,https://artsci.calendar.utoronto.ca/course/hmb420h1,True,life,science_area_and_course_series,HMB,A&S catalogue,400
+HMB421H1,346,1,9,166,Seminar in Applied Genetics and Biotechnology,HMB,https://artsci.calendar.utoronto.ca/course/hmb421h1,True,life,science_area_and_course_series,HMB,A&S catalogue,400
+HMB422H1,347,1,9,483,Seminar in Health & Disease,HMB,https://artsci.calendar.utoronto.ca/course/hmb422h1,True,life,science_area_and_course_series,HMB,A&S catalogue,400
+HMB423H1,348,1,9,484,Non-Communicable Diseases: A Global Health Challenge,HMB,https://artsci.calendar.utoronto.ca/course/hmb423h1,True,life,science_area_and_course_series,HMB,A&S catalogue,400
+HMB430H1,349,1,9,561,Trends in Neuroscience,HMB,https://artsci.calendar.utoronto.ca/course/hmb430h1,True,life,science_area_and_course_series,HMB,A&S catalogue,400
+HMB431H1,350,1,9,599,Innovation in Genome Engineering and Translational Research,HMB,https://artsci.calendar.utoronto.ca/course/hmb431h1,True,life,science_area_and_course_series,HMB,A&S catalogue,400
+HMB432H1,351,1,9,470,Topics in Histology & Histopathology,HMB,https://artsci.calendar.utoronto.ca/course/hmb432h1,True,life,science_area_and_course_series,HMB,A&S catalogue,400
+HMB433H1,352,1,9,167,Topics in Global Health,HMB,https://artsci.calendar.utoronto.ca/course/hmb433h1,True,life,science_area_and_course_series,HMB,A&S catalogue,400
+HMB434H1,353,1,9,471,Complementary & Integrative Medicine,HMB,https://artsci.calendar.utoronto.ca/course/hmb434h1,True,life,science_area_and_course_series,HMB,A&S catalogue,400
+HMB435H1,354,1,9,515,Selected Topics in Molecular Cell Biology,HMB,https://artsci.calendar.utoronto.ca/course/hmb435h1,True,life,science_area_and_course_series,HMB,A&S catalogue,400
+HMB437H1,355,1,9,168,The Biology of the Human Metallome,HMB,https://artsci.calendar.utoronto.ca/course/hmb437h1,True,life,science_area_and_course_series,HMB,A&S catalogue,400
+HMB440H1,356,1,9,556,Dementia,HMB,https://artsci.calendar.utoronto.ca/course/hmb440h1,True,life,science_area_and_course_series,HMB,A&S catalogue,400
+HMB441H1,357,1,9,516,Genetics of Human Disease,HMB,https://artsci.calendar.utoronto.ca/course/hmb441h1,True,life,science_area_and_course_series,HMB,A&S catalogue,400
+HMB442H1,358,1,9,557,Brain Tumours: From Diagnosis to Treatment Effects,HMB,https://artsci.calendar.utoronto.ca/course/hmb442h1,True,life,science_area_and_course_series,HMB,A&S catalogue,400
+HMB443H1,359,1,9,361,Global Hidden Hunger,HMB,https://artsci.calendar.utoronto.ca/course/hmb443h1,True,life,science_area_and_course_series,HMB,A&S catalogue,400
+HMB450H1,360,1,9,562,Neurodevelopmental Diversity and Diseases,HMB,https://artsci.calendar.utoronto.ca/course/hmb450h1,True,life,science_area_and_course_series,HMB,A&S catalogue,400
+HMB452H1,361,1,9,472,Personalized Medicine,HMB,https://artsci.calendar.utoronto.ca/course/hmb452h1,True,life,science_area_and_course_series,HMB,A&S catalogue,400
+HMB460H1,362,1,9,563,Seminars in Neurobiology of Mental Health,HMB,https://artsci.calendar.utoronto.ca/course/hmb460h1,True,life,science_area_and_course_series,HMB,A&S catalogue,400
+HMB462H1,363,1,9,169,Topics in Epidemiology,HMB,https://artsci.calendar.utoronto.ca/course/hmb462h1,True,life,science_area_and_course_series,HMB,A&S catalogue,400
+HMB470H1,364,1,9,485,Exercise and Sports Medicine,HMB,https://artsci.calendar.utoronto.ca/course/hmb470h1,True,life,science_area_and_course_series,HMB,A&S catalogue,400
+HMB471H1,365,1,9,473,Performance Enhancement,HMB,https://artsci.calendar.utoronto.ca/course/hmb471h1,True,life,science_area_and_course_series,HMB,A&S catalogue,400
+HMB472H1,366,1,9,486,Exercise Physiology,HMB,https://artsci.calendar.utoronto.ca/course/hmb472h1,True,life,science_area_and_course_series,HMB,A&S catalogue,400
+HMB473H1,367,1,9,487,Exercise and Mental Health,HMB,https://artsci.calendar.utoronto.ca/course/hmb473h1,True,life,science_area_and_course_series,HMB,A&S catalogue,400
+HMB474H1,368,1,9,488,Dental Sciences,HMB,https://artsci.calendar.utoronto.ca/course/hmb474h1,True,life,science_area_and_course_series,HMB,A&S catalogue,400
+HMB489H1,369,1,9,558,Advanced Laboratory in Human Biology,HMB,https://artsci.calendar.utoronto.ca/course/hmb489h1,True,life,science_area_and_course_series,HMB,A&S catalogue,400
+HMB490Y1,370,1,9,489,Health in Community,HMB,https://artsci.calendar.utoronto.ca/course/hmb490y1,True,life,science_area_and_course_series,HMB,A&S catalogue,400

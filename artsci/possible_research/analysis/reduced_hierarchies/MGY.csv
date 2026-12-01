@@ -1,0 +1,22 @@
+code,block,block_size,stratum,block_order,title,subject_code,url,in_lcc,area,campus,level
+MGY311Y1,1353,1,7,1086,Molecular Biology,MGY,https://artsci.calendar.utoronto.ca/course/mgy311y1,True,MGY,A&S catalogue,300
+MGY314H1,1354,1,7,1102,Principles of Genetic Analysis I,MGY,https://artsci.calendar.utoronto.ca/course/mgy314h1,True,MGY,A&S catalogue,300
+MGY340H1,1356,1,7,1103,Molecular Genetics,MGY,https://artsci.calendar.utoronto.ca/course/mgy340h1,True,MGY,A&S catalogue,300
+MGY315H1,1355,1,8,1104,Principles of Genetic Analysis II,MGY,https://artsci.calendar.utoronto.ca/course/mgy315h1,True,MGY,A&S catalogue,300
+MGY350H1,1357,1,8,1105,Model Systems to Disease,MGY,https://artsci.calendar.utoronto.ca/course/mgy350h1,True,MGY,A&S catalogue,300
+MGY377H1,1359,1,8,1108,Microbiology I: Bacteria,MGY,https://artsci.calendar.utoronto.ca/course/mgy377h1,True,MGY,A&S catalogue,300
+MGY378H1,1360,1,8,1109,Microbiology II: Viruses,MGY,https://artsci.calendar.utoronto.ca/course/mgy378h1,True,MGY,A&S catalogue,300
+MGY380H1,1361,1,8,1111,Microbiology Laboratory I: Bacteria,MGY,https://artsci.calendar.utoronto.ca/course/mgy380h1,True,MGY,A&S catalogue,300
+MGY381H1,1362,1,8,1112,Microbiology Laboratory II: Viruses,MGY,https://artsci.calendar.utoronto.ca/course/mgy381h1,True,MGY,A&S catalogue,300
+MGY428H1,1365,1,8,1115,Functional Genomics,MGY,https://artsci.calendar.utoronto.ca/course/mgy428h1,True,MGY,A&S catalogue,400
+MGY441H1,1367,1,8,1965,Bioinformatics,MGY,https://artsci.calendar.utoronto.ca/course/mgy441h1,True,MGY,A&S catalogue,400
+MGY200H1,1350,1,9,1083,An Introduction to Molecular Genetics and Microbiology,MGY,https://artsci.calendar.utoronto.ca/course/mgy200h1,True,MGY,A&S catalogue,200
+MGY250H1,1351,1,9,1084,Introduction to Medical Genetics,MGY,https://artsci.calendar.utoronto.ca/course/mgy250h1,True,MGY,A&S catalogue,200
+MGY277H1,1352,1,9,1085,Introduction to Medical Microbiology,MGY,https://artsci.calendar.utoronto.ca/course/mgy277h1,True,MGY,A&S catalogue,200
+MGY360H1,1358,1,9,1107,Whole-Genome Sequencing and Analysis Laboratory,MGY,https://artsci.calendar.utoronto.ca/course/mgy360h1,True,MGY,A&S catalogue,300
+MGY420H1,1363,1,9,1113,Regulation of Gene Expression,MGY,https://artsci.calendar.utoronto.ca/course/mgy420h1,True,MGY,A&S catalogue,400
+MGY425H1,1364,1,9,1114,Signal Transduction and Cell Cycle Regulation,MGY,https://artsci.calendar.utoronto.ca/course/mgy425h1,True,MGY,A&S catalogue,400
+MGY440H1,1366,1,9,1116,Virus-Host Interactions,MGY,https://artsci.calendar.utoronto.ca/course/mgy440h1,True,MGY,A&S catalogue,400
+MGY460H1,1368,1,9,1117,Genetic Analysis of Development,MGY,https://artsci.calendar.utoronto.ca/course/mgy460h1,True,MGY,A&S catalogue,400
+MGY470H1,1369,1,9,1118,Human and Molecular Genetics,MGY,https://artsci.calendar.utoronto.ca/course/mgy470h1,True,MGY,A&S catalogue,400
+MGY480Y1,1370,1,9,1119,Special Research Project,MGY,https://artsci.calendar.utoronto.ca/course/mgy480y1,True,MGY,A&S catalogue,400

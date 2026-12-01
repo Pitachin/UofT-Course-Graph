@@ -1,0 +1,42 @@
+code,block,block_size,stratum,block_order,title,subject_code,url,in_lcc,domain,scope_method,area,campus,level
+PHY131H1,550,1,1,376,Introduction to Physics I,PHY,https://artsci.calendar.utoronto.ca/course/phy131h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,100
+PHY151H1,552,1,1,377,Foundations of Physics I,PHY,https://artsci.calendar.utoronto.ca/course/phy151h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,100
+PHY132H1,551,1,2,378,Introduction to Physics II,PHY,https://artsci.calendar.utoronto.ca/course/phy132h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,100
+PHY152H1,553,1,2,380,Foundations of Physics II,PHY,https://artsci.calendar.utoronto.ca/course/phy152h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,100
+PHY224H1,555,1,4,414,Practical Physics I,PHY,https://artsci.calendar.utoronto.ca/course/phy224h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,200
+PHY231H1,556,1,4,415,Physics of Living Systems,PHY,https://artsci.calendar.utoronto.ca/course/phy231h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,200
+PHY250H1,557,1,4,416,Electricity and Magnetism,PHY,https://artsci.calendar.utoronto.ca/course/phy250h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,200
+PHY252H1,558,1,4,417,Thermal Physics,PHY,https://artsci.calendar.utoronto.ca/course/phy252h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,200
+PHY254H1,559,1,4,418,Classical Mechanics,PHY,https://artsci.calendar.utoronto.ca/course/phy254h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,200
+PHY256H1,560,1,4,424,Introduction to Quantum Physics,PHY,https://artsci.calendar.utoronto.ca/course/phy256h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,200
+PHY324H1,562,1,5,426,Practical Physics II,PHY,https://artsci.calendar.utoronto.ca/course/phy324h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,300
+PHY350H1,564,1,5,428,Electromagnetic Theory,PHY,https://artsci.calendar.utoronto.ca/course/phy350h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,300
+PHY354H1,565,1,5,429,Advanced Classical Mechanics,PHY,https://artsci.calendar.utoronto.ca/course/phy354h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,300
+PHY356H1,566,1,5,430,Quantum Mechanics I,PHY,https://artsci.calendar.utoronto.ca/course/phy356h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,300
+PHY424H1,574,1,6,439,Advanced Physics Laboratory,PHY,https://artsci.calendar.utoronto.ca/course/phy424h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,400
+PHY426H1,575,1,7,440,Advanced Practical Physics I,PHY,https://artsci.calendar.utoronto.ca/course/phy426h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,400
+PHY331H1,563,1,8,427,Introduction to Biological Physics,PHY,https://artsci.calendar.utoronto.ca/course/phy331h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,300
+PHY357H1,567,1,8,431,Nuclear and Particle Physics,PHY,https://artsci.calendar.utoronto.ca/course/phy357h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,300
+PHY358H1,568,1,8,432,Quantum Materials: from Atoms to Crystals,PHY,https://artsci.calendar.utoronto.ca/course/phy358h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,300
+PHY385H1,570,1,8,434,Introductory Optics,PHY,https://artsci.calendar.utoronto.ca/course/phy385h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,300
+PHY407H1,572,1,8,436,Computational Physics,PHY,https://artsci.calendar.utoronto.ca/course/phy407h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,400
+PHY408H1,573,1,8,437,Time Series Analysis,PHY,https://artsci.calendar.utoronto.ca/course/phy408h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,400
+PHY428H1,576,1,8,441,Advanced Practical Physics II,PHY,https://artsci.calendar.utoronto.ca/course/phy428h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,400
+PHY450H1,579,1,8,444,Relativistic Electrodynamics,PHY,https://artsci.calendar.utoronto.ca/course/phy450h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,400
+PHY456H1,582,1,8,448,Quantum Mechanics II,PHY,https://artsci.calendar.utoronto.ca/course/phy456h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,400
+PHY483H1,584,1,8,450,Relativity Theory I,PHY,https://artsci.calendar.utoronto.ca/course/phy483h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,400
+PHY198H1,554,1,9,413,Physics at the Cutting Edge,PHY,https://artsci.calendar.utoronto.ca/course/phy198h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,100
+PHY265H1,561,1,9,425,Quantum Information,PHY,https://artsci.calendar.utoronto.ca/course/phy265h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,200
+PHY359H1,569,1,9,433,Understanding Neural Networks using Physics,PHY,https://artsci.calendar.utoronto.ca/course/phy359h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,300
+PHY392H1,571,1,9,435,Physics of Climate,PHY,https://artsci.calendar.utoronto.ca/course/phy392h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,300
+PHY429H1,577,1,9,442,Advanced Practical Physics III,PHY,https://artsci.calendar.utoronto.ca/course/phy429h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,400
+PHY431H1,578,1,9,443,Topics in Biological Physics,PHY,https://artsci.calendar.utoronto.ca/course/phy431h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,400
+PHY452H1,580,1,9,446,Statistical Mechanics,PHY,https://artsci.calendar.utoronto.ca/course/phy452h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,400
+PHY454H1,581,1,9,447,Continuum Mechanics,PHY,https://artsci.calendar.utoronto.ca/course/phy454h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,400
+PHY460H1,583,1,9,449,Nonlinear Physics,PHY,https://artsci.calendar.utoronto.ca/course/phy460h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,400
+PHY484H1,585,1,9,451,Relativity Theory II,PHY,https://artsci.calendar.utoronto.ca/course/phy484h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,400
+PHY485H1,586,1,9,452,Laser Physics,PHY,https://artsci.calendar.utoronto.ca/course/phy485h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,400
+PHY487H1,587,1,9,453,Condensed Matter Physics,PHY,https://artsci.calendar.utoronto.ca/course/phy487h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,400
+PHY489H1,588,1,9,454,Introduction to High Energy Physics,PHY,https://artsci.calendar.utoronto.ca/course/phy489h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,400
+PHY491H1,589,1,9,455,Current Interpretations of Quantum Mechanics,PHY,https://artsci.calendar.utoronto.ca/course/phy491h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,400
+PHY492H1,590,1,9,456,Advanced Atmospheric Physics,PHY,https://artsci.calendar.utoronto.ca/course/phy492h1,True,physical,science_area_and_course_series,PHY,A&S catalogue,400

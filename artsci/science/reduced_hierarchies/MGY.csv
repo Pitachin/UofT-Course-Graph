@@ -1,0 +1,22 @@
+code,block,block_size,stratum,block_order,title,subject_code,url,in_lcc,domain,scope_method,area,campus,level
+MGY311Y1,477,1,7,320,Molecular Biology,MGY,https://artsci.calendar.utoronto.ca/course/mgy311y1,True,life,science_area_and_course_series,MGY,A&S catalogue,300
+MGY314H1,478,1,7,336,Principles of Genetic Analysis I,MGY,https://artsci.calendar.utoronto.ca/course/mgy314h1,True,life,science_area_and_course_series,MGY,A&S catalogue,300
+MGY340H1,480,1,7,337,Molecular Genetics,MGY,https://artsci.calendar.utoronto.ca/course/mgy340h1,True,life,science_area_and_course_series,MGY,A&S catalogue,300
+MGY315H1,479,1,8,338,Principles of Genetic Analysis II,MGY,https://artsci.calendar.utoronto.ca/course/mgy315h1,True,life,science_area_and_course_series,MGY,A&S catalogue,300
+MGY350H1,481,1,8,339,Model Systems to Disease,MGY,https://artsci.calendar.utoronto.ca/course/mgy350h1,True,life,science_area_and_course_series,MGY,A&S catalogue,300
+MGY377H1,483,1,8,342,Microbiology I: Bacteria,MGY,https://artsci.calendar.utoronto.ca/course/mgy377h1,True,life,science_area_and_course_series,MGY,A&S catalogue,300
+MGY378H1,484,1,8,343,Microbiology II: Viruses,MGY,https://artsci.calendar.utoronto.ca/course/mgy378h1,True,life,science_area_and_course_series,MGY,A&S catalogue,300
+MGY380H1,485,1,8,345,Microbiology Laboratory I: Bacteria,MGY,https://artsci.calendar.utoronto.ca/course/mgy380h1,True,life,science_area_and_course_series,MGY,A&S catalogue,300
+MGY381H1,486,1,8,346,Microbiology Laboratory II: Viruses,MGY,https://artsci.calendar.utoronto.ca/course/mgy381h1,True,life,science_area_and_course_series,MGY,A&S catalogue,300
+MGY428H1,489,1,8,349,Functional Genomics,MGY,https://artsci.calendar.utoronto.ca/course/mgy428h1,True,life,science_area_and_course_series,MGY,A&S catalogue,400
+MGY441H1,491,1,8,684,Bioinformatics,MGY,https://artsci.calendar.utoronto.ca/course/mgy441h1,True,life,science_area_and_course_series,MGY,A&S catalogue,400
+MGY200H1,474,1,9,317,An Introduction to Molecular Genetics and Microbiology,MGY,https://artsci.calendar.utoronto.ca/course/mgy200h1,True,life,science_area_and_course_series,MGY,A&S catalogue,200
+MGY250H1,475,1,9,318,Introduction to Medical Genetics,MGY,https://artsci.calendar.utoronto.ca/course/mgy250h1,True,life,science_area_and_course_series,MGY,A&S catalogue,200
+MGY277H1,476,1,9,319,Introduction to Medical Microbiology,MGY,https://artsci.calendar.utoronto.ca/course/mgy277h1,True,life,science_area_and_course_series,MGY,A&S catalogue,200
+MGY360H1,482,1,9,341,Whole-Genome Sequencing and Analysis Laboratory,MGY,https://artsci.calendar.utoronto.ca/course/mgy360h1,True,life,science_area_and_course_series,MGY,A&S catalogue,300
+MGY420H1,487,1,9,347,Regulation of Gene Expression,MGY,https://artsci.calendar.utoronto.ca/course/mgy420h1,True,life,science_area_and_course_series,MGY,A&S catalogue,400
+MGY425H1,488,1,9,348,Signal Transduction and Cell Cycle Regulation,MGY,https://artsci.calendar.utoronto.ca/course/mgy425h1,True,life,science_area_and_course_series,MGY,A&S catalogue,400
+MGY440H1,490,1,9,350,Virus-Host Interactions,MGY,https://artsci.calendar.utoronto.ca/course/mgy440h1,True,life,science_area_and_course_series,MGY,A&S catalogue,400
+MGY460H1,492,1,9,351,Genetic Analysis of Development,MGY,https://artsci.calendar.utoronto.ca/course/mgy460h1,True,life,science_area_and_course_series,MGY,A&S catalogue,400
+MGY470H1,493,1,9,352,Human and Molecular Genetics,MGY,https://artsci.calendar.utoronto.ca/course/mgy470h1,True,life,science_area_and_course_series,MGY,A&S catalogue,400
+MGY480Y1,494,1,9,353,Special Research Project,MGY,https://artsci.calendar.utoronto.ca/course/mgy480y1,True,life,science_area_and_course_series,MGY,A&S catalogue,400

@@ -1,0 +1,100 @@
+code,block,block_size,stratum,block_order,title,subject_code,url,in_lcc,area,campus,level
+ECO101H1,648,1,4,475,Principles of Microeconomics,ECO,https://artsci.calendar.utoronto.ca/course/eco101h1,True,ECO,A&S catalogue,100
+ECO102H1,649,1,5,476,Principles of Macroeconomics,ECO,https://artsci.calendar.utoronto.ca/course/eco102h1,True,ECO,A&S catalogue,100
+ECO105Y1,650,1,6,477,Principles of Economics for Non-Specialists,ECO,https://artsci.calendar.utoronto.ca/course/eco105y1,True,ECO,A&S catalogue,100
+ECO227Y1,660,1,6,970,Foundations of Econometrics,ECO,https://artsci.calendar.utoronto.ca/course/eco227y1,True,ECO,A&S catalogue,200
+ECO200Y1,651,1,7,993,Microeconomic Theory,ECO,https://artsci.calendar.utoronto.ca/course/eco200y1,True,ECO,A&S catalogue,200
+ECO202Y1,652,1,7,994,Macroeconomic Theory and Policy,ECO,https://artsci.calendar.utoronto.ca/course/eco202y1,True,ECO,A&S catalogue,200
+ECO204Y1,653,1,7,995,Microeconomic Theory and Applications (for Commerce),ECO,https://artsci.calendar.utoronto.ca/course/eco204y1,True,ECO,A&S catalogue,200
+ECO206Y1,654,1,7,996,Microeconomic Theory,ECO,https://artsci.calendar.utoronto.ca/course/eco206y1,True,ECO,A&S catalogue,200
+ECO208Y1,655,1,7,997,Macroeconomic Theory,ECO,https://artsci.calendar.utoronto.ca/course/eco208y1,True,ECO,A&S catalogue,200
+ECO209Y1,656,1,7,998,Macroeconomic Theory and Policy (for Commerce),ECO,https://artsci.calendar.utoronto.ca/course/eco209y1,True,ECO,A&S catalogue,200
+ECO220Y1,658,1,7,1000,Introduction to Data Analysis and Applied Econometrics,ECO,https://artsci.calendar.utoronto.ca/course/eco220y1,True,ECO,A&S catalogue,200
+ECO231H1,661,1,8,478,Economics of Global Trade,ECO,https://artsci.calendar.utoronto.ca/course/eco231h1,True,ECO,A&S catalogue,200
+ECO232H1,662,1,8,479,Global Macroeconomics and Policies,ECO,https://artsci.calendar.utoronto.ca/course/eco232h1,True,ECO,A&S catalogue,200
+ECO316H1,668,1,8,1751,Applied Game Theory,ECO,https://artsci.calendar.utoronto.ca/course/eco316h1,True,ECO,A&S catalogue,300
+ECO325H1,674,1,8,1764,Advanced Economic Theory - Macro,ECO,https://artsci.calendar.utoronto.ca/course/eco325h1,True,ECO,A&S catalogue,300
+ECO326H1,675,1,8,1752,Advanced Microeconomics - Game Theory,ECO,https://artsci.calendar.utoronto.ca/course/eco326h1,True,ECO,A&S catalogue,300
+ECO358H1,693,1,8,1779,Financial Economics I,ECO,https://artsci.calendar.utoronto.ca/course/eco358h1,True,ECO,A&S catalogue,300
+ECO364H1,696,1,8,1782,International Trade Theory,ECO,https://artsci.calendar.utoronto.ca/course/eco364h1,True,ECO,A&S catalogue,300
+ECO365H1,697,1,8,1008,International Monetary Economics,ECO,https://artsci.calendar.utoronto.ca/course/eco365h1,True,ECO,A&S catalogue,300
+ECO372H1,701,1,8,1786,Data Analysis and Applied Econometrics in Practice,ECO,https://artsci.calendar.utoronto.ca/course/eco372h1,True,ECO,A&S catalogue,300
+ECO374H1,702,1,8,1787,Forecasting and Time Series Econometrics,ECO,https://artsci.calendar.utoronto.ca/course/eco374h1,True,ECO,A&S catalogue,300
+ECO375H1,703,1,8,1788,Applied Econometrics I,ECO,https://artsci.calendar.utoronto.ca/course/eco375h1,True,ECO,A&S catalogue,300
+ECO210H1,657,1,9,999,Mathematical Methods for Economic Theory,ECO,https://artsci.calendar.utoronto.ca/course/eco210h1,True,ECO,A&S catalogue,200
+ECO225H1,659,1,9,1001,Big-Data Tools for Economists,ECO,https://artsci.calendar.utoronto.ca/course/eco225h1,True,ECO,A&S catalogue,200
+ECO250Y0,663,1,9,1002,Special Topics Abroad in Economics,ECO,https://artsci.calendar.utoronto.ca/course/eco250y0,True,ECO,A&S catalogue,200
+ECO306H1,664,1,9,1759,American Economic History,ECO,https://artsci.calendar.utoronto.ca/course/eco306h1,True,ECO,A&S catalogue,300
+ECO310H1,665,1,9,1760,Empirical Industrial Organization,ECO,https://artsci.calendar.utoronto.ca/course/eco310h1,True,ECO,A&S catalogue,300
+ECO313H1,666,1,9,1761,Environmental Economics and Policies,ECO,https://artsci.calendar.utoronto.ca/course/eco313h1,True,ECO,A&S catalogue,300
+ECO314H1,667,1,9,1762,Energy and the Environment,ECO,https://artsci.calendar.utoronto.ca/course/eco314h1,True,ECO,A&S catalogue,300
+ECO317H1,669,1,9,1003,Concepts of Fairness in Economics,ECO,https://artsci.calendar.utoronto.ca/course/eco317h1,True,ECO,A&S catalogue,300
+ECO320H1,670,1,9,1004,Economic Analysis of Law,ECO,https://artsci.calendar.utoronto.ca/course/eco320h1,True,ECO,A&S catalogue,300
+ECO321H1,671,1,9,1005,Canadian Economic History prior to 1850,ECO,https://artsci.calendar.utoronto.ca/course/eco321h1,True,ECO,A&S catalogue,300
+ECO322H1,672,1,9,1006,"Canadian Economic History, 1850-1960",ECO,https://artsci.calendar.utoronto.ca/course/eco322h1,True,ECO,A&S catalogue,300
+ECO324H1,673,1,9,1763,Economic Development,ECO,https://artsci.calendar.utoronto.ca/course/eco324h1,True,ECO,A&S catalogue,300
+ECO331H1,676,1,9,1765,Behavioural and Experimental Economics,ECO,https://artsci.calendar.utoronto.ca/course/eco331h1,True,ECO,A&S catalogue,300
+ECO332H1,677,1,9,1766,Economics of the Family,ECO,https://artsci.calendar.utoronto.ca/course/eco332h1,True,ECO,A&S catalogue,300
+ECO333H1,678,1,9,1007,Urban Economics,ECO,https://artsci.calendar.utoronto.ca/course/eco333h1,True,ECO,A&S catalogue,300
+ECO334H1,679,1,9,1767,The Political Economy of Media,ECO,https://artsci.calendar.utoronto.ca/course/eco334h1,True,ECO,A&S catalogue,300
+ECO336H1,680,1,9,1768,Public Economics,ECO,https://artsci.calendar.utoronto.ca/course/eco336h1,True,ECO,A&S catalogue,300
+ECO338H1,681,1,9,1769,Economics of Careers,ECO,https://artsci.calendar.utoronto.ca/course/eco338h1,True,ECO,A&S catalogue,300
+ECO339H1,682,1,9,1770,"Labour Economics: Employment, Wages and Public Policy",ECO,https://artsci.calendar.utoronto.ca/course/eco339h1,True,ECO,A&S catalogue,300
+ECO340H1,683,1,9,1771,Labour Economics: The Distribution of Earnings,ECO,https://artsci.calendar.utoronto.ca/course/eco340h1,True,ECO,A&S catalogue,300
+ECO341H1,684,1,9,1347,"The Economic History of the 20th Century: Trade, Migration, Money and Finance before 1945",ECO,https://artsci.calendar.utoronto.ca/course/eco341h1,True,ECO,A&S catalogue,300
+ECO342H1,685,1,9,1348,"Twentieth Century Economic History: Institutions, Growth and Inequality",ECO,https://artsci.calendar.utoronto.ca/course/eco342h1,True,ECO,A&S catalogue,300
+ECO349H1,686,1,9,1772,"Money, Banking and Financial Markets",ECO,https://artsci.calendar.utoronto.ca/course/eco349h1,True,ECO,A&S catalogue,300
+ECO350Y1,687,1,9,1773,Special Topics in Economics,ECO,https://artsci.calendar.utoronto.ca/course/eco350y1,True,ECO,A&S catalogue,300
+ECO351H1,688,1,9,1774,Special Topics in Economics,ECO,https://artsci.calendar.utoronto.ca/course/eco351h1,True,ECO,A&S catalogue,300
+ECO352H1,689,1,9,1775,Special Topics in Economics,ECO,https://artsci.calendar.utoronto.ca/course/eco352h1,True,ECO,A&S catalogue,300
+ECO353H1,690,1,9,1776,Special Topics in Economics with Data Analytics,ECO,https://artsci.calendar.utoronto.ca/course/eco353h1,True,ECO,A&S catalogue,300
+ECO354H1,691,1,9,1777,Special Topics in Economics with Data Analytics,ECO,https://artsci.calendar.utoronto.ca/course/eco354h1,True,ECO,A&S catalogue,300
+ECO357H1,692,1,9,1778,Sports Economics,ECO,https://artsci.calendar.utoronto.ca/course/eco357h1,True,ECO,A&S catalogue,300
+ECO359H1,694,1,9,1780,Financial Economics II: Corporate Finance,ECO,https://artsci.calendar.utoronto.ca/course/eco359h1,True,ECO,A&S catalogue,300
+ECO362H1,695,1,9,1781,Economic Growth,ECO,https://artsci.calendar.utoronto.ca/course/eco362h1,True,ECO,A&S catalogue,300
+ECO367H1,698,1,9,1783,The Economics of Inequality,ECO,https://artsci.calendar.utoronto.ca/course/eco367h1,True,ECO,A&S catalogue,300
+ECO368H1,699,1,9,1784,Economics of Conflict,ECO,https://artsci.calendar.utoronto.ca/course/eco368h1,True,ECO,A&S catalogue,300
+ECO369H1,700,1,9,1785,Health Economics,ECO,https://artsci.calendar.utoronto.ca/course/eco369h1,True,ECO,A&S catalogue,300
+ECO380H1,704,1,9,1789,"Markets, Competition, and Strategy",ECO,https://artsci.calendar.utoronto.ca/course/eco380h1,True,ECO,A&S catalogue,300
+ECO395H1,705,1,9,1790,Independent Study,ECO,https://artsci.calendar.utoronto.ca/course/eco395h1,True,ECO,A&S catalogue,300
+ECO401H1,706,1,9,1791,Topics in Economic Policy,ECO,https://artsci.calendar.utoronto.ca/course/eco401h1,True,ECO,A&S catalogue,400
+ECO402H1,707,1,9,1792,Topics in Health Economics,ECO,https://artsci.calendar.utoronto.ca/course/eco402h1,True,ECO,A&S catalogue,400
+ECO403H1,708,1,9,1793,Topics in Development Economics and Policy,ECO,https://artsci.calendar.utoronto.ca/course/eco403h1,True,ECO,A&S catalogue,400
+ECO404H1,709,1,9,1794,Topics in Managerial Economics,ECO,https://artsci.calendar.utoronto.ca/course/eco404h1,True,ECO,A&S catalogue,400
+ECO407H1,710,1,9,1795,Competing Views in Macroeconomic Theory and Policy,ECO,https://artsci.calendar.utoronto.ca/course/eco407h1,True,ECO,A&S catalogue,400
+ECO409H1,711,1,9,1796,"Topics in Money, Banking, and Finance",ECO,https://artsci.calendar.utoronto.ca/course/eco409h1,True,ECO,A&S catalogue,400
+ECO414H1,712,1,9,1797,Energy and Regulation,ECO,https://artsci.calendar.utoronto.ca/course/eco414h1,True,ECO,A&S catalogue,400
+ECO418H1,713,1,9,1798,Empirical Applications of Economic Theory,ECO,https://artsci.calendar.utoronto.ca/course/eco418h1,True,ECO,A&S catalogue,400
+ECO419H1,714,1,9,1799,International Macroeconomics,ECO,https://artsci.calendar.utoronto.ca/course/eco419h1,True,ECO,A&S catalogue,400
+ECO420Y1,715,1,9,1800,Special Topics in Economics,ECO,https://artsci.calendar.utoronto.ca/course/eco420y1,True,ECO,A&S catalogue,400
+ECO421H1,716,1,9,1801,Special Topics in Economics,ECO,https://artsci.calendar.utoronto.ca/course/eco421h1,True,ECO,A&S catalogue,400
+ECO422H1,717,1,9,1802,Special Topics in Economics,ECO,https://artsci.calendar.utoronto.ca/course/eco422h1,True,ECO,A&S catalogue,400
+ECO424H1,718,1,9,1803,Topics in Experimental Economics,ECO,https://artsci.calendar.utoronto.ca/course/eco424h1,True,ECO,A&S catalogue,400
+ECO425H1,719,1,9,1804,Business Cycles,ECO,https://artsci.calendar.utoronto.ca/course/eco425h1,True,ECO,A&S catalogue,400
+ECO426H1,720,1,9,1753,Market Design,ECO,https://artsci.calendar.utoronto.ca/course/eco426h1,True,ECO,A&S catalogue,400
+ECO427H1,721,1,9,1754,Economics of Information,ECO,https://artsci.calendar.utoronto.ca/course/eco427h1,True,ECO,A&S catalogue,400
+ECO428H1,722,1,9,1009,Classical Economic Thought,ECO,https://artsci.calendar.utoronto.ca/course/eco428h1,True,ECO,A&S catalogue,400
+ECO429H1,723,1,9,1010,Economic Thought after 1870,ECO,https://artsci.calendar.utoronto.ca/course/eco429h1,True,ECO,A&S catalogue,400
+ECO431H1,724,1,9,1805,Reading Course or Thesis,ECO,https://artsci.calendar.utoronto.ca/course/eco431h1,True,ECO,A&S catalogue,400
+ECO434H1,725,1,9,1806,Topics in Political Economy,ECO,https://artsci.calendar.utoronto.ca/course/eco434h1,True,ECO,A&S catalogue,400
+ECO435H1,726,1,9,1807,The Economics of Modern China,ECO,https://artsci.calendar.utoronto.ca/course/eco435h1,True,ECO,A&S catalogue,400
+ECO437H1,727,1,9,1808,Quantitative Macroeconomics,ECO,https://artsci.calendar.utoronto.ca/course/eco437h1,True,ECO,A&S catalogue,400
+ECO438H1,728,1,9,1809,Topics in Behavioural Economics,ECO,https://artsci.calendar.utoronto.ca/course/eco438h1,True,ECO,A&S catalogue,400
+ECO439H1,729,1,9,1810,Empirical Methods in Microeconomics,ECO,https://artsci.calendar.utoronto.ca/course/eco439h1,True,ECO,A&S catalogue,400
+ECO446H1,730,1,9,1811,Advanced Public Economics,ECO,https://artsci.calendar.utoronto.ca/course/eco446h1,True,ECO,A&S catalogue,400
+ECO451H1,731,1,9,1812,Macroeconomic Growth,ECO,https://artsci.calendar.utoronto.ca/course/eco451h1,True,ECO,A&S catalogue,400
+ECO452H1,732,1,9,1813,Monetary Theory and Policy Analysis,ECO,https://artsci.calendar.utoronto.ca/course/eco452h1,True,ECO,A&S catalogue,400
+ECO459H1,733,1,9,1814,Trade Policy,ECO,https://artsci.calendar.utoronto.ca/course/eco459h1,True,ECO,A&S catalogue,400
+ECO461H1,734,1,9,1815,The Economics of Financial Risk Management,ECO,https://artsci.calendar.utoronto.ca/course/eco461h1,True,ECO,A&S catalogue,400
+ECO462H1,735,1,9,1816,Financial Econometrics,ECO,https://artsci.calendar.utoronto.ca/course/eco462h1,True,ECO,A&S catalogue,400
+ECO464H1,736,1,9,1817,Empirical Financial Economics,ECO,https://artsci.calendar.utoronto.ca/course/eco464h1,True,ECO,A&S catalogue,400
+ECO465H1,737,1,9,1818,International Finance,ECO,https://artsci.calendar.utoronto.ca/course/eco465h1,True,ECO,A&S catalogue,400
+ECO466H1,738,1,9,1819,Empirical Macroeconomics and Policy,ECO,https://artsci.calendar.utoronto.ca/course/eco466h1,True,ECO,A&S catalogue,400
+ECO475H1,739,1,9,1820,Applied Econometrics II,ECO,https://artsci.calendar.utoronto.ca/course/eco475h1,True,ECO,A&S catalogue,400
+ECO480H1,740,1,9,1821,Special Topics in Economics with Data Analytics,ECO,https://artsci.calendar.utoronto.ca/course/eco480h1,True,ECO,A&S catalogue,400
+ECO481H1,741,1,9,1822,Special Topics in Economics with Data Analytics,ECO,https://artsci.calendar.utoronto.ca/course/eco481h1,True,ECO,A&S catalogue,400
+ECO482H1,742,1,9,1823,Machine Learning Applications in Macroeconomic Finance,ECO,https://artsci.calendar.utoronto.ca/course/eco482h1,True,ECO,A&S catalogue,400
+ECO483H1,743,1,9,1824,Health and Economic Inequality,ECO,https://artsci.calendar.utoronto.ca/course/eco483h1,True,ECO,A&S catalogue,400
+ECO484H1,744,1,9,1825,Climate Economics,ECO,https://artsci.calendar.utoronto.ca/course/eco484h1,True,ECO,A&S catalogue,400
+ECO489H1,745,1,9,1826,Big-Data Tools for Economists,ECO,https://artsci.calendar.utoronto.ca/course/eco489h1,True,ECO,A&S catalogue,400
+ECO499H1,746,1,9,1827,Honours Essay in Applied Microeconomics,ECO,https://artsci.calendar.utoronto.ca/course/eco499h1,True,ECO,A&S catalogue,400

@@ -1,0 +1,469 @@
+[
+  {
+    "code": "MAT237Y1",
+    "url": "https://artsci.calendar.utoronto.ca/course/mat237y1",
+    "status": 200,
+    "title": "MAT237Y1: Multivariable Calculus with Proofs",
+    "differences": [],
+    "fields": {
+      "prereq": "[ MAT133Y1 / ( MAT130H1 / MAT135H1 , MAT136H1 )/ ( MAT135H5 , MAT136H5 )/ ( MATA30H3 / MATA31H3 , MATA36H3 ), MAT138H1 / MAT102H5 / MAT246H1 ]/ ( MAT148H1 , MAT149H1 )/ MAT137Y1 / MAT137Y5 / ( MAT137H5 , MAT139H5 )/ ( MATA30H3 / MATA31H3 , MATA37H3 )/ ( MAT158H1 , MAT159H1 )/ MAT157Y1 / MAT157Y5 / ( MAT157H5 , MAT159H5 ), MAT223H1 / MATA22H3 / MATA23H3 / MAT240H1 / MAT240H5",
+      "corequisite": null,
+      "exclusion": null,
+      "recommended": null,
+      "previous": null,
+      "breadth": "The Physical and Mathematical Universes (5)"
+    }
+  },
+  {
+    "code": "CSC311H1",
+    "url": "https://artsci.calendar.utoronto.ca/course/csc311h1",
+    "status": 200,
+    "title": "CSC311H1: Introduction to Machine Learning",
+    "differences": [],
+    "fields": {
+      "prereq": "CSC207H1 / CSC207H5 / CSCB07H3 ; MAT235H1 / MAT235Y1 /​ MAT237Y1 /​ MAT257Y1 / (minimum of 77% in MAT130H1 / MAT135H1 and MAT136H1 )/ (minimum of 73% in MAT148H1 / minimum of 67% in MAT158H1 and minimum of 73% in MAT149H1 / minimum of 67% in MAT159H1 )/ minimum of 73% in MAT137Y1 / minimum of 67% in MAT157Y1 ; MAT223H1 / MAT240H1 ; STA237H1 / STA247H1 / STA255H1 / STA257H1 Prerequisite for Faculty of Applied Science and Engineering students: APS105H1 / APS106H1 / ESC180H1 / CSC180H1 ; MAT291H1 / MAT294H1 / MIE230H1 / (minimum of 77% in MAT186H1 , MAT187H1 )/ (minimum of 73% in MAT194H1 , MAT195H1 )/ (minimum of 73% in ESC194H1 , ESC195H1 ); MAT185H1 / MAT188H1 ; STA286H1 / CHE223H1 / CME263H1 / MIE231H1 / MIE236H1 / MSE238H1 / ECE286H1",
+      "corequisite": null,
+      "exclusion": "CSC411H1 , STA314H1 , ECE421H1 , CSC311H5 , CSC411H5 , CSCC11H3 . NOTE: Students not enrolled in the Computer Science Major or Specialist program at A&S, UTM, or UTSC, or the Data Science Specialist at A&S, are limited to a maximum of 1.5 credits in 300-/400-level CSC/ECE courses.",
+      "recommended": "( MAT235H1 , MAT236H1 )/ MAT235Y1 / MAT237Y1 / MAT257Y1",
+      "previous": "CSC411H1",
+      "breadth": "The Physical and Mathematical Universes (5)"
+    }
+  },
+  {
+    "code": "STA302H1",
+    "url": "https://artsci.calendar.utoronto.ca/course/sta302h1",
+    "status": 200,
+    "title": "STA302H1: Methods of Data Analysis I",
+    "differences": [],
+    "fields": {
+      "prereq": "STA238H1 / STA248H1 / STA255H1 / STA261H1 / ECO227Y1 / STAB57H3 / STA258H5 / STA260H5 / ECO227Y5 ; CSC108H1 / CSC110Y1 / CSC148H1 / CSCA08H3 / CSCA20H3 / CSCA48H3 / CSC108H5 / CSC148H5 ; MAT223H1 / MAT224H1 / MAT240H1 / MATA22H3 / MATA23H3 / MAT223H5 / MAT240H5 / MATB24H3 / MAT224H5",
+      "corequisite": null,
+      "exclusion": "STAC67H3 , STA302H5",
+      "recommended": null,
+      "previous": null,
+      "breadth": "The Physical and Mathematical Universes (5)"
+    }
+  },
+  {
+    "code": "ECO220Y1",
+    "url": "https://artsci.calendar.utoronto.ca/course/eco220y1",
+    "status": 200,
+    "title": "ECO220Y1: Introduction to Data Analysis and Applied Econometrics",
+    "differences": [
+      "breadth"
+    ],
+    "fields": {
+      "prereq": "( ECO101H1 (63%), ECO102H1 (63%))/ ECO105Y1 (80%)/ ECO100Y5 (67%)/ ( ECO101H5 (63%), ECO102H5 (63%))/ ( MGEA02H3 (67%), MGEA06H3 (67%)); MAT133Y1 / ( MAT130H1 / MAT135H1 , MAT136H1 )/ ( MAT148H1 , MAT149H1 / MAT137Y1 )/ ( MAT158H1 , MAT159H1 / MAT157Y1 )",
+      "corequisite": null,
+      "exclusion": "GGR270H1 , IRW220H1 , PSY201H1 , PSY202H1 , SOC202H1 , SOC252H1 , STA220H1 , STA221H1 , STA248H1 , ECO220Y5 , MGEB11H3 , MGEB12H3",
+      "recommended": null,
+      "previous": null,
+      "breadth": "Society and its Institutions (3) The Physical and Mathematical Universes (5)"
+    }
+  },
+  {
+    "code": "BIO230H1",
+    "url": "https://artsci.calendar.utoronto.ca/course/bio230h1",
+    "status": 200,
+    "title": "BIO230H1: From Genes to Organisms",
+    "differences": [],
+    "fields": {
+      "prereq": "BIO130H1 , ( CHM135H1 , CHM136H1 )/ ( CHM138H1 , CHM139H1 )/ CHM151Y1",
+      "corequisite": null,
+      "exclusion": "BIO255H1",
+      "recommended": null,
+      "previous": null,
+      "breadth": "Living Things and Their Environment (4)"
+    }
+  },
+  {
+    "code": "CHM136H1",
+    "url": "https://artsci.calendar.utoronto.ca/course/chm136h1",
+    "status": 200,
+    "title": "CHM136H1: Introductory Organic Chemistry I",
+    "differences": [],
+    "fields": {
+      "prereq": "CHM135H1",
+      "corequisite": "( MAT130H1 / MAT135H1 , MAT136H1 )/ ( MAT148H1 , MAT149H1 / MAT137Y1 )/ ( MAT158H1 , MAT159H1 / MAT157Y1 ) recommended but may be required for further Chemistry courses",
+      "exclusion": "CHM151Y1 , CHM242H5 , CHMB41H3",
+      "recommended": null,
+      "previous": null,
+      "breadth": "The Physical and Mathematical Universes (5)"
+    }
+  },
+  {
+    "code": "EAS192H1",
+    "url": "https://artsci.calendar.utoronto.ca/course/eas192h1",
+    "status": 200,
+    "title": "EAS192H1: China from the Margins",
+    "differences": [],
+    "fields": {
+      "prereq": null,
+      "corequisite": null,
+      "exclusion": null,
+      "recommended": null,
+      "previous": null,
+      "breadth": "Creative and Cultural Representations (1)"
+    }
+  },
+  {
+    "code": "EAS213H1",
+    "url": "https://artsci.calendar.utoronto.ca/course/eas213h1",
+    "status": 200,
+    "title": "EAS213H1: Korean Language in Media and Pop-Culture",
+    "differences": [],
+    "fields": {
+      "prereq": "EAS110Y1 / EAS211Y1 / LGGA12H3 . A placement interview is required for those who do not meet the prerequisites.",
+      "corequisite": null,
+      "exclusion": null,
+      "recommended": "EAS210Y1 / EAS211Y1 / EAS212H1",
+      "previous": null,
+      "breadth": "Creative and Cultural Representations (1)"
+    }
+  },
+  {
+    "code": "EAS214H1",
+    "url": "https://artsci.calendar.utoronto.ca/course/eas214h1",
+    "status": 200,
+    "title": "EAS214H1: Reading in Korean Across Genres",
+    "differences": [],
+    "fields": {
+      "prereq": "EAS110Y1 / EAS211Y1 / LGGA10H3 and LGGA12H3 / a placement interview",
+      "corequisite": null,
+      "exclusion": null,
+      "recommended": "EAS 210Y1/ EAS212H1",
+      "previous": null,
+      "breadth": "Creative and Cultural Representations (1)"
+    }
+  },
+  {
+    "code": "EAS215H1",
+    "url": "https://artsci.calendar.utoronto.ca/course/eas215h1",
+    "status": 200,
+    "title": "EAS215H1: Korean Language on Screen",
+    "differences": [],
+    "fields": {
+      "prereq": "EAS110Y1 / EAS211Y1 / LGGA12H3 . A placement interview is required for those who do not meet the prerequisites.",
+      "corequisite": null,
+      "exclusion": null,
+      "recommended": "EAS210Y1 / EAS211Y1 / EAS212H1",
+      "previous": null,
+      "breadth": "Creative and Cultural Representations (1)"
+    }
+  },
+  {
+    "code": "EAS222H1",
+    "url": "https://artsci.calendar.utoronto.ca/course/eas222h1",
+    "status": 200,
+    "title": "EAS222H1: Urban Horror: Asian Cities in Crisis",
+    "differences": [],
+    "fields": {
+      "prereq": null,
+      "corequisite": null,
+      "exclusion": null,
+      "recommended": null,
+      "previous": null,
+      "breadth": "Creative and Cultural Representations (1)"
+    }
+  },
+  {
+    "code": "EAS313H1",
+    "url": "https://artsci.calendar.utoronto.ca/course/eas313h1",
+    "status": 200,
+    "title": "EAS313H1: Precarious Island: Taiwan in the World",
+    "differences": [],
+    "fields": {
+      "prereq": "EAS105H1",
+      "corequisite": null,
+      "exclusion": null,
+      "recommended": null,
+      "previous": null,
+      "breadth": "Creative and Cultural Representations (1)"
+    }
+  },
+  {
+    "code": "EAS316H1",
+    "url": "https://artsci.calendar.utoronto.ca/course/eas316h1",
+    "status": 200,
+    "title": "EAS316H1: Korean Language in Media",
+    "differences": [],
+    "fields": {
+      "prereq": "EAS210Y1 / EAS211Y1 / EAS212H1 . If you do not meet the prerequisites, a placement interview is required.",
+      "corequisite": null,
+      "exclusion": "EAS213H1 , EAS215H1 , Native Korean speakers",
+      "recommended": "EAS310Y1",
+      "previous": "EAS213H1, EAS215H1",
+      "breadth": "Creative and Cultural Representations (1)"
+    }
+  },
+  {
+    "code": "EAS403H1",
+    "url": "https://artsci.calendar.utoronto.ca/course/eas403h1",
+    "status": 200,
+    "title": "EAS403H1: Chinese Language in Media",
+    "differences": [],
+    "fields": {
+      "prereq": "EAS401H1 / EAS402H1 / EAS404H1 or self-identified advanced and near-native user of Chinese.",
+      "corequisite": null,
+      "exclusion": null,
+      "recommended": null,
+      "previous": null,
+      "breadth": "Creative and Cultural Representations (1)"
+    }
+  },
+  {
+    "code": "EAS422H1",
+    "url": "https://artsci.calendar.utoronto.ca/course/eas422h1",
+    "status": 200,
+    "title": "EAS422H1: Border as Method: Rethinking Frontiers in Asia",
+    "differences": [],
+    "fields": {
+      "prereq": "EAS209H1",
+      "corequisite": null,
+      "exclusion": null,
+      "recommended": null,
+      "previous": null,
+      "breadth": "Creative and Cultural Representations (1)"
+    }
+  },
+  {
+    "code": "EAS445H1",
+    "url": "https://artsci.calendar.utoronto.ca/course/eas445h1",
+    "status": 200,
+    "title": "EAS445H1: Fascism and Japan",
+    "differences": [],
+    "fields": {
+      "prereq": "EAS209H1",
+      "corequisite": null,
+      "exclusion": null,
+      "recommended": null,
+      "previous": null,
+      "breadth": "Thought, Belief and Behaviour (2)"
+    }
+  },
+  {
+    "code": "EAS470H1",
+    "url": "https://artsci.calendar.utoronto.ca/course/eas470h1",
+    "status": 200,
+    "title": "EAS470H1: “Post-Fukushima” Literature and Culture",
+    "differences": [],
+    "fields": {
+      "prereq": "EAS209H1 , EAS320Y1 (or its equivalent Japanese language proficiency and higher), an additional 1.0 credit in EAS courses at the 300+ level",
+      "corequisite": null,
+      "exclusion": null,
+      "recommended": "3rd year Japanese language",
+      "previous": null,
+      "breadth": "Creative and Cultural Representations (1)"
+    }
+  },
+  {
+    "code": "FRE299H1",
+    "url": "https://artsci.calendar.utoronto.ca/course/fre299h1",
+    "status": 200,
+    "title": "FRE299H1: Research Opportunity Program",
+    "differences": [],
+    "fields": {
+      "prereq": null,
+      "corequisite": null,
+      "exclusion": null,
+      "recommended": null,
+      "previous": null,
+      "breadth": null
+    }
+  },
+  {
+    "code": "FRE299Y1",
+    "url": "https://artsci.calendar.utoronto.ca/course/fre299y1",
+    "status": 200,
+    "title": "FRE299Y1: Research Opportunity Program",
+    "differences": [],
+    "fields": {
+      "prereq": null,
+      "corequisite": null,
+      "exclusion": null,
+      "recommended": null,
+      "previous": null,
+      "breadth": null
+    }
+  },
+  {
+    "code": "FRE398H0",
+    "url": "https://artsci.calendar.utoronto.ca/course/fre398h0",
+    "status": 200,
+    "title": "FRE398H0: Research Excursions",
+    "differences": [],
+    "fields": {
+      "prereq": null,
+      "corequisite": null,
+      "exclusion": null,
+      "recommended": null,
+      "previous": null,
+      "breadth": null
+    }
+  },
+  {
+    "code": "FRE398Y0",
+    "url": "https://artsci.calendar.utoronto.ca/course/fre398y0",
+    "status": 200,
+    "title": "FRE398Y0: Research Excursions",
+    "differences": [],
+    "fields": {
+      "prereq": null,
+      "corequisite": null,
+      "exclusion": null,
+      "recommended": null,
+      "previous": null,
+      "breadth": null
+    }
+  },
+  {
+    "code": "FRE399H1",
+    "url": "https://artsci.calendar.utoronto.ca/course/fre399h1",
+    "status": 200,
+    "title": "FRE399H1: Research Opportunity Program",
+    "differences": [],
+    "fields": {
+      "prereq": null,
+      "corequisite": null,
+      "exclusion": null,
+      "recommended": null,
+      "previous": null,
+      "breadth": null
+    }
+  },
+  {
+    "code": "FRE399Y1",
+    "url": "https://artsci.calendar.utoronto.ca/course/fre399y1",
+    "status": 200,
+    "title": "FRE399Y1: Research Opportunity Program",
+    "differences": [],
+    "fields": {
+      "prereq": null,
+      "corequisite": null,
+      "exclusion": null,
+      "recommended": null,
+      "previous": null,
+      "breadth": null
+    }
+  },
+  {
+    "code": "FRE490Y1",
+    "url": "https://artsci.calendar.utoronto.ca/course/fre490y1",
+    "status": 200,
+    "title": "FRE490Y1: Senior Essay",
+    "differences": [],
+    "fields": {
+      "prereq": "Any 300+ FRE Linguistics/Literature/Second Language Learning course. Permission of Department.",
+      "corequisite": null,
+      "exclusion": null,
+      "recommended": null,
+      "previous": null,
+      "breadth": null
+    }
+  },
+  {
+    "code": "FRE491H1",
+    "url": "https://artsci.calendar.utoronto.ca/course/fre491h1",
+    "status": 200,
+    "title": "FRE491H1: Independent Study",
+    "differences": [],
+    "fields": {
+      "prereq": "Any 300+ FRE Linguistics/Literature/Second Language Learning course. Permission of Department.",
+      "corequisite": null,
+      "exclusion": null,
+      "recommended": null,
+      "previous": null,
+      "breadth": null
+    }
+  },
+  {
+    "code": "FRE492H1",
+    "url": "https://artsci.calendar.utoronto.ca/course/fre492h1",
+    "status": 200,
+    "title": "FRE492H1: Independent Study",
+    "differences": [],
+    "fields": {
+      "prereq": "Any 300+ FRE Linguistics/Literature/Second Language Learning course. Permission of Department.",
+      "corequisite": null,
+      "exclusion": null,
+      "recommended": null,
+      "previous": null,
+      "breadth": null
+    }
+  },
+  {
+    "code": "SLA340H1",
+    "url": "https://artsci.calendar.utoronto.ca/course/sla340h1",
+    "status": 200,
+    "title": "SLA340H1: Contemporary Women Writers from Eastern Europe",
+    "differences": [],
+    "fields": {
+      "prereq": null,
+      "corequisite": null,
+      "exclusion": null,
+      "recommended": null,
+      "previous": null,
+      "breadth": "Creative and Cultural Representations (1)"
+    }
+  },
+  {
+    "code": "SLA377H1",
+    "url": "https://artsci.calendar.utoronto.ca/course/sla377h1",
+    "status": 200,
+    "title": "SLA377H1: Revolutionary Visions of Yugoslavia: Art, Power, and Ideology",
+    "differences": [],
+    "fields": {
+      "prereq": null,
+      "corequisite": null,
+      "exclusion": null,
+      "recommended": null,
+      "previous": null,
+      "breadth": "Creative and Cultural Representations (1)"
+    }
+  },
+  {
+    "code": "FOR410H1",
+    "url": "https://artsci.calendar.utoronto.ca/course/for410h1",
+    "status": 200,
+    "title": "FOR410H1: Bioenergy and Biorefinery Technology",
+    "differences": [],
+    "fields": {
+      "prereq": "10.0 credits",
+      "corequisite": null,
+      "exclusion": "FOR425H1 (APSC)",
+      "recommended": "",
+      "previous": null,
+      "breadth": "The Physical and Mathematical Universes (5)"
+    }
+  },
+  {
+    "code": "HIS394H1",
+    "url": "https://artsci.calendar.utoronto.ca/course/his394h1",
+    "status": 200,
+    "title": "HIS394H1: 20th and 21st Century African Icons: Media and Biography",
+    "differences": [],
+    "fields": {
+      "prereq": "HIS295Y1 / HIS297Y1 / HIS383H1 / HIS383Y1 / HIS386H1 / HIS481H1 / NEW160Y1 / NEW261Y1 / AFR351Y1 / POL301Y1 / POL361H1 or by permission from the Instructor.",
+      "corequisite": null,
+      "exclusion": null,
+      "recommended": null,
+      "previous": null,
+      "breadth": "Society and its Institutions (3)"
+    }
+  },
+  {
+    "code": "HIS481H1",
+    "url": "https://artsci.calendar.utoronto.ca/course/his481h1",
+    "status": 200,
+    "title": "HIS481H1: Elite Women, Power, and Modernity in Twentieth-Century Africa",
+    "differences": [],
+    "fields": {
+      "prereq": "14.0 credits and 1.0 credit from the following: HIS319H1 , AFR370H1 , HIS322H1 1, HIS342H1 1, HIS352H1 1, HIS383Y1 , HIS394H1",
+      "corequisite": null,
+      "exclusion": null,
+      "recommended": null,
+      "previous": null,
+      "breadth": "Society and its Institutions (3)"
+    }
+  }
+]

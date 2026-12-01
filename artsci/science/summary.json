@@ -1,0 +1,282 @@
+{
+  "full": {
+    "nodes": 1109,
+    "edges": 3175,
+    "isolates": 330,
+    "isolate_pct": 29.75653742110009,
+    "weak_components": 345,
+    "component_size_frequency": {
+      "1": 330,
+      "2": 6,
+      "3": 3,
+      "4": 2,
+      "9": 1,
+      "11": 1,
+      "12": 1,
+      "718": 1
+    },
+    "density": 0.002583880492068504,
+    "sources": 416,
+    "sinks": 748,
+    "dag": true
+  },
+  "lcc": {
+    "nodes": 718,
+    "edges": 3111,
+    "isolates": 0,
+    "isolate_pct": 0.0,
+    "weak_components": 1,
+    "component_size_frequency": {
+      "718": 1
+    },
+    "density": 0.0060430531112690995,
+    "sources": 62,
+    "sinks": 387,
+    "dag": true
+  },
+  "degree": {
+    "one_or_two_in_pct": 32.590529247910865,
+    "zero_out_pct": 53.899721448467965,
+    "degree_correlation": {
+      "r": -0.1392499146248471,
+      "p": 0.000181819126054971,
+      "n": 718
+    },
+    "pr_betweenness_correlation": {
+      "r": 0.2404047957541435,
+      "p": 6.732477603893927e-11,
+      "n": 718
+    },
+    "mean_in": 4.332869080779944,
+    "high_degree_threshold": 30,
+    "high_degree_n": 37,
+    "high_degree_out_share": 0.9280742459396751
+  },
+  "power_law": [
+    {
+      "measure": "in_degree",
+      "k_min": 17,
+      "gamma": 20.194773447750602,
+      "ks": 0.054118428870446114,
+      "tail_n": 6,
+      "tail_pct": 0.8356545961002786,
+      "reps": 1000,
+      "seed": 221001,
+      "exceedances": 545,
+      "p_boot": 0.545,
+      "mc_se": 0.015747221977225064,
+      "pl_loglik": -5.761171643211739,
+      "exp_loglik": -5.728627514653315,
+      "lognormal_loglik": -5.682492008005502,
+      "geometric_p": 0.6666666666666666,
+      "lognormal_mu": 2.7220990306179207,
+      "lognormal_sigma": 0.09615718655701666,
+      "lognormal_converged": true,
+      "delta_aic_exp_minus_pl": -0.06508825711684807,
+      "delta_aic_lognormal_minus_pl": 1.8426407295875258,
+      "mc_ci95_low": 0.5135417946628337,
+      "mc_ci95_high": 0.5761925519209227,
+      "decision": "fail_to_reject"
+    },
+    {
+      "measure": "out_degree",
+      "k_min": 2,
+      "gamma": 1.6774260582387484,
+      "ks": 0.09489395933589018,
+      "tail_n": 236,
+      "tail_pct": 32.86908077994429,
+      "reps": 1000,
+      "seed": 221002,
+      "exceedances": 0,
+      "p_boot": 0.0,
+      "mc_se": 0.0,
+      "pl_loglik": -782.8063525200644,
+      "exp_loglik": -807.7509487711015,
+      "lognormal_loglik": -770.8833856519199,
+      "geometric_p": 0.08489208633093526,
+      "lognormal_mu": 0.5629966053210387,
+      "lognormal_sigma": 1.8097219469068224,
+      "lognormal_converged": true,
+      "delta_aic_exp_minus_pl": 49.889192502074366,
+      "delta_aic_lognormal_minus_pl": -21.845933736289,
+      "mc_ci95_low": 0.0,
+      "mc_ci95_high": 0.003682083896639526,
+      "decision": "reject"
+    },
+    {
+      "measure": "total_degree",
+      "k_min": 8,
+      "gamma": 2.465845382185485,
+      "ks": 0.03952780414134216,
+      "tail_n": 255,
+      "tail_pct": 35.51532033426184,
+      "reps": 1000,
+      "seed": 221003,
+      "exceedances": 162,
+      "p_boot": 0.162,
+      "mc_se": 0.011651437679531225,
+      "pl_loglik": -846.377744253337,
+      "exp_loglik": -855.4555767673854,
+      "lognormal_loglik": -841.9694904386438,
+      "geometric_p": 0.09058614564831262,
+      "lognormal_mu": 0.9136252000241156,
+      "lognormal_sigma": 1.2453549794763665,
+      "lognormal_converged": true,
+      "delta_aic_exp_minus_pl": 18.15566502809679,
+      "delta_aic_lognormal_minus_pl": -6.816507629386479,
+      "mc_ci95_low": 0.13968511158457472,
+      "mc_ci95_high": 0.186324654924769,
+      "decision": "fail_to_reject"
+    }
+  ],
+  "pagerank_validation": {
+    "max_residual": 2.375877272697835e-14,
+    "max_normalized_difference": 2.5337371090117244e-14,
+    "max_rank_inversion": 0.0
+  },
+  "strata": 9,
+  "scc_blocks": 718,
+  "cyclic_components": [],
+  "hidden_candidates": 630,
+  "area": {
+    "groups": 49,
+    "edges": 184,
+    "leaders": {
+      "in_degree": [
+        "HMB"
+      ],
+      "out_degree": [
+        "MAT"
+      ],
+      "pagerank_paper": [
+        "MAT"
+      ],
+      "betweenness": [
+        "HMB"
+      ],
+      "intradependence": [
+        "JPE",
+        "NMC",
+        "POL",
+        "SOC"
+      ]
+    },
+    "maximum_mutual_cliques": [
+      [
+        "BCH",
+        "CSB",
+        "MGY",
+        "PSL"
+      ],
+      [
+        "CSB",
+        "HMB",
+        "MGY",
+        "PSL"
+      ]
+    ],
+    "pagerank_check": {
+      "max_residual": 7.66053886991358e-15,
+      "max_normalized_difference": 4.1772141301521515e-15,
+      "max_rank_inversion": 0.0
+    },
+    "strongest": [
+      {
+        "source": "ARH",
+        "receiver": "ANT",
+        "inverse_surprisal": "Infinity",
+        "reverse": 0.0,
+        "difference": "Infinity",
+        "edges": 1
+      },
+      {
+        "source": "ENG",
+        "receiver": "JFL",
+        "inverse_surprisal": "Infinity",
+        "reverse": 0.0,
+        "difference": "Infinity",
+        "edges": 1
+      },
+      {
+        "source": "ARH",
+        "receiver": "NMC",
+        "inverse_surprisal": 1.4426950408889634,
+        "reverse": 1.4426950408889634,
+        "difference": 0.0,
+        "edges": 1
+      }
+    ],
+    "asymmetric": [
+      {
+        "source": "ARH",
+        "receiver": "ANT",
+        "inverse_surprisal": "Infinity",
+        "reverse": 0.0,
+        "difference": "Infinity",
+        "edges": 1
+      },
+      {
+        "source": "ENG",
+        "receiver": "JFL",
+        "inverse_surprisal": "Infinity",
+        "reverse": 0.0,
+        "difference": "Infinity",
+        "edges": 1
+      },
+      {
+        "source": "JGA",
+        "receiver": "JPE",
+        "inverse_surprisal": 1.4426950408889634,
+        "reverse": 0.0,
+        "difference": 1.4426950408889634,
+        "edges": 1
+      }
+    ],
+    "maximum_clique_size": 4
+  },
+  "rankings_top20_overlap": {
+    "out_degree": [
+      "BCH210H1",
+      "BIO230H1",
+      "BIO255H1",
+      "MAT130H1",
+      "MAT135H1",
+      "MAT136H1",
+      "MAT148H1",
+      "MAT149H1",
+      "MAT158H1",
+      "MAT159H1",
+      "PSL300H1",
+      "PSL301H1"
+    ],
+    "betweenness": [
+      "BCH210H1",
+      "BIO230H1"
+    ]
+  },
+  "seed": 221001,
+  "replicas": 1000,
+  "science_graph_sha256": "f2f066fa43c1bb38520675bf078e0098932dd11229f915ea07fa8f10100eb1e9",
+  "top_courses": {
+    "in_degree": {
+      "code": "CSC311H1",
+      "score": 19
+    },
+    "out_degree": {
+      "code": "PSL300H1",
+      "score": 73
+    },
+    "total_degree": {
+      "code": "PSL300H1",
+      "score": 73
+    },
+    "pagerank_paper": {
+      "code": "CHM135H1",
+      "score": 53.42815733074405
+    },
+    "betweenness": {
+      "code": "STA255H1",
+      "score": 649.5952125488889
+    }
+  }
+}

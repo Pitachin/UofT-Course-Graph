@@ -1,0 +1,4 @@
+code,block,block_size,stratum,block_order,title,subject_code,url,in_lcc,area,campus,level
+JSC270H1,1232,1,7,1755,Data Science I,JSC,https://artsci.calendar.utoronto.ca/course/jsc270h1,True,JSC,A&S catalogue,200
+JSC370H1,1233,1,8,1981,Data Science II,JSC,https://artsci.calendar.utoronto.ca/course/jsc370h1,True,JSC,A&S catalogue,300
+JSC470H1,1234,1,9,1990,Data Science III,JSC,https://artsci.calendar.utoronto.ca/course/jsc470h1,True,JSC,A&S catalogue,400

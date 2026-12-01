@@ -1,0 +1,4 @@
+code,block,block_size,stratum,block_order,title,subject_code,url,in_lcc,domain,scope_method,area,campus,level
+GGR270H1,318,1,4,130,Introductory Analytical Methods,GGR,https://artsci.calendar.utoronto.ca/course/ggr270h1,True,formal,individual_content_review,GGR,A&S catalogue,200
+GGR203H1,317,1,8,129,Introduction to Climatology,GGR,https://artsci.calendar.utoronto.ca/course/ggr203h1,True,earth_environment,individual_content_review,GGR,A&S catalogue,200
+GGR390H1,319,1,9,195,Field Methods,GGR,https://artsci.calendar.utoronto.ca/course/ggr390h1,True,earth_environment,individual_content_review,GGR,A&S catalogue,300

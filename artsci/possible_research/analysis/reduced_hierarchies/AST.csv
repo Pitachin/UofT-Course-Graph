@@ -1,0 +1,7 @@
+code,block,block_size,stratum,block_order,title,subject_code,url,in_lcc,area,campus,level
+AST221H1,125,1,8,1257,Stars and Planets,AST,https://artsci.calendar.utoronto.ca/course/ast221h1,True,AST,A&S catalogue,200
+AST320H1,127,1,8,86,Introduction to Astrophysics,AST,https://artsci.calendar.utoronto.ca/course/ast320h1,True,AST,A&S catalogue,300
+AST325H1,128,1,8,87,Introduction to Practical Astronomy,AST,https://artsci.calendar.utoronto.ca/course/ast325h1,True,AST,A&S catalogue,300
+AST326Y1,129,1,8,88,Practical Astronomy,AST,https://artsci.calendar.utoronto.ca/course/ast326y1,True,AST,A&S catalogue,300
+AST222H1,126,1,9,1258,Galaxies and Cosmology,AST,https://artsci.calendar.utoronto.ca/course/ast222h1,True,AST,A&S catalogue,200
+AST425Y1,130,1,9,1326,Research Topic in Astronomy,AST,https://artsci.calendar.utoronto.ca/course/ast425y1,True,AST,A&S catalogue,400

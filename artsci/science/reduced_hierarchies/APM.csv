@@ -1,0 +1,12 @@
+code,block,block_size,stratum,block_order,title,subject_code,url,in_lcc,domain,scope_method,area,campus,level
+APM346H1,25,1,8,271,Partial Differential Equations,APM,https://artsci.calendar.utoronto.ca/course/apm346h1,True,formal,science_area_and_course_series,APM,A&S catalogue,300
+APM236H1,23,1,9,254,Applications of Linear Programming,APM,https://artsci.calendar.utoronto.ca/course/apm236h1,True,formal,science_area_and_course_series,APM,A&S catalogue,200
+APM306Y1,24,1,9,255,Mathematics and Law,APM,https://artsci.calendar.utoronto.ca/course/apm306y1,True,formal,science_area_and_course_series,APM,A&S catalogue,300
+APM348H1,26,1,9,575,Mathematical Modelling,APM,https://artsci.calendar.utoronto.ca/course/apm348h1,True,formal,science_area_and_course_series,APM,A&S catalogue,300
+APM421H1,27,1,9,291,Mathematical Foundations of Quantum Mechanics and Quantum Information Theory,APM,https://artsci.calendar.utoronto.ca/course/apm421h1,True,formal,science_area_and_course_series,APM,A&S catalogue,400
+APM426H1,28,1,9,294,General Relativity,APM,https://artsci.calendar.utoronto.ca/course/apm426h1,True,formal,science_area_and_course_series,APM,A&S catalogue,400
+APM441H1,29,1,9,289,Asymptotic and Perturbation Methods,APM,https://artsci.calendar.utoronto.ca/course/apm441h1,True,formal,science_area_and_course_series,APM,A&S catalogue,400
+APM446H1,30,1,9,287,Applied Nonlinear Equations,APM,https://artsci.calendar.utoronto.ca/course/apm446h1,True,formal,science_area_and_course_series,APM,A&S catalogue,400
+APM461H1,31,1,9,285,Combinatorial Methods,APM,https://artsci.calendar.utoronto.ca/course/apm461h1,True,formal,science_area_and_course_series,APM,A&S catalogue,400
+APM462H1,32,1,9,265,Nonlinear Optimization,APM,https://artsci.calendar.utoronto.ca/course/apm462h1,True,formal,science_area_and_course_series,APM,A&S catalogue,400
+APM466H1,33,1,9,703,Mathematical Theory of Finance,APM,https://artsci.calendar.utoronto.ca/course/apm466h1,True,formal,science_area_and_course_series,APM,A&S catalogue,400

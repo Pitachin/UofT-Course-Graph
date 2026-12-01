@@ -1,0 +1,2021 @@
+code,position,title,out_degree
+ECO220Y1,1,Introduction to Data Analysis and Applied Econometrics,147
+STA238H1,2,"Probability, Statistics and Data Analysis II",126
+STA248H1,3,Statistics for Computer Scientists,113
+STA257H1,4,Probability and Statistics I,96
+STA237H1,5,"Probability, Statistics and Data Analysis I",87
+STA220H1,6,The Practice of Statistics I,86
+ECO227Y1,7,Foundations of Econometrics,80
+STA261H1,8,Probability and Statistics II,75
+PSL300H1,9,Human Physiology I,74
+SOC202H1,10,Introduction to Quantitative Methods in Sociology,73
+ECO204Y1,11,Microeconomic Theory and Applications (for Commerce),72
+ECO206Y1,12,Microeconomic Theory,72
+STA247H1,13,Probability with Computer Applications,72
+STA288H1,14,Statistics and Scientific Inquiry in the Life Sciences,71
+EEB225H1,15,Biostatistics for Biological Sciences,67
+PSY201H1,16,Statistics I,67
+CIN105Y1,17,Introduction to Film Study,66
+ECO200Y1,18,Microeconomic Theory,66
+MAT158H1,19,Analysis 1A,65
+BIO230H1,20,From Genes to Organisms,64
+MAT159H1,21,Analysis 1B,63
+GGR270H1,22,Introductory Analytical Methods,62
+MAT148H1,23,Calculus I with Proofs,61
+MAT149H1,24,Calculus II with Proofs,60
+MAT136H1,25,Calculus II,59
+POL222H1,26,Introduction to Quantitative Reasoning I,58
+BCH210H1,27,"Biochemistry I: Proteins, Lipids and Metabolism",57
+IRW220H1,28,Statistics for Work and Organizations,57
+MAT130H1,29,Calculus I for Life Sciences,57
+MAT135H1,30,Calculus I,57
+BIO255H1,31,From Genes to Organisms with Advanced Laboratory,53
+MAT237Y1,32,Multivariable Calculus with Proofs,52
+EAS105H1,33,Modern East Asia,48
+HMB265H1,34,General & Human Genetics,46
+BIO260H1,35,Concepts in Genetics,45
+MAT257Y1,36,Analysis II,45
+BCH311H1,37,Biochemistry II: Nucleic Acids and Biological Information Flow,44
+INS201H1,38,Introduction to Indigenous Studies: Foundations,44
+INS202H1,39,Introduction to Indigenous Studies: History & Politics,44
+PSL301H1,40,Human Physiology II,44
+COG250Y1,41,Introduction to Cognitive Science,42
+EAS209H1,42,Approaches to East Asia,41
+MAT235H1,43,Vector Calculus I,41
+MGY311Y1,44,Molecular Biology,40
+SOC252H1,45,Intermediate Quantitative Methods in Sociology,40
+MAT223H1,46,Linear Algebra I,39
+MAT240H1,47,Algebra I,39
+MAT236H1,48,Vector Calculus II,36
+SOC100H1,49,Introduction to Sociology I: Sociological Perspectives,35
+CSB349H1,50,Eukaryotic Gene Expression,34
+ANT207H1,51,Core Concepts in Social and Cultural Anthropology,31
+CIN201Y1,52,Film Cultures I: Art and Industry,31
+BCH242Y1,53,Introduction to Biochemistry,30
+BIO220H1,54,From Genomes to Ecosystems in a Changing World,30
+BIO120H1,55,Adaptation and Biodiversity,29
+CLA160H1,56,Introduction to Classical Studies,28
+CLA260H1,57,Method and Theory in Classics,28
+STA255H1,58,Statistical Theory,28
+CHM135H1,59,Chemistry: Physical Principles,27
+CLA170H1,60,"Ancient Texts, Modern Worlds",27
+HMB200H1,61,Introduction to Neuroscience,27
+STA221H1,62,The Practice of Statistics II,27
+ECO202Y1,63,Macroeconomic Theory and Policy,25
+ECO208Y1,64,Macroeconomic Theory,25
+ECO209Y1,65,Macroeconomic Theory and Policy (for Commerce),25
+CHM136H1,66,Introductory Organic Chemistry I,24
+CHM151Y1,67,Chemistry: The Molecular Science,24
+ENV222H1,68,Pathways to Sustainability: An Interdisciplinary Approach,24
+MAT224H1,69,Linear Algebra II,24
+POL208H1,70,Introduction to International Relations,23
+PSY202H1,71,Statistics II,23
+PSY270H1,72,Introduction to Cognitive Psychology,23
+CRI205H1,73,Introduction to Criminology,22
+ENV221H1,74,Multidisciplinary Perspectives on Environment,22
+CSC148H1,75,Introduction to Computer Science,21
+MAT133Y1,76,Calculus and Linear Algebra for Commerce,21
+PSY220H1,77,Introduction to Social Psychology,21
+SOC213H1,78,Sociological Social Psychology,21
+SPA202H1,79,Spanish for Intermediate Speakers II,21
+SPA205H1,80,Spanish for Heritage Speakers I,21
+CRI210H1,81,Criminal Justice,20
+MAT247H1,82,Algebra II,20
+ANT200Y1,83,Introduction to Archaeology,19
+ARH100Y1,84,Introduction to Archaeology,19
+BIO130H1,85,Molecular and Cell Biology,19
+CHM247H1,86,Introductory Organic Chemistry II,19
+CHM249H1,87,Organic Chemistry,19
+DTS200H1,88,Introduction to Diaspora and Transnational Studies,19
+ECO101H1,89,Principles of Microeconomics,19
+PSL350H1,90,Mammalian Molecular Biology,19
+PSY290H1,91,Behavioural Neuroscience,19
+SOC204H1,92,Introduction to Qualitative Methods in Sociology,19
+CHM222H1,93,Introduction to Physical Chemistry,18
+CLA231H1,94,Introduction to Roman History,18
+PSY100H1,95,Introductory Psychology,18
+SOC201H1,96,Classical Sociological Theory,18
+ANT204H1,97,Social Cultural Anthropology and Global Issues,17
+CLA230H1,98,Introduction to Greek History,17
+CSC108H1,99,Introduction to Computer Programming,17
+CSE240H1,100,Introduction to Critical Equity and Solidarity Studies,17
+ECO102H1,101,Principles of Macroeconomics,17
+FRE246H1,102,Introduction to French Literary Analysis,17
+SOC251H1,103,Contemporary Sociological Theory,17
+SOC254H1,104,Intermediate Qualitative Methods in Sociology,17
+CLA210H1,105,Greek and Roman Archaeology,16
+HIS230H1,106,Indigenous and Early Colonial Caribbean History,16
+NFS284H1,107,Basic Human Nutrition,16
+PHY131H1,108,Introduction to Physics I,16
+PHY132H1,109,Introduction to Physics II,16
+PHY151H1,110,Foundations of Physics I,16
+CHM220H1,111,Physical Chemistry for Life Sciences,15
+CRI225H1,112,Criminal Law,15
+HIS231H1,113,Revolution and Emancipation in the Colonial Caribbean,15
+PHY152H1,114,Foundations of Physics II,15
+PHY250H1,115,Electricity and Magnetism,15
+POL214H1,116,Canadian Government,15
+POL224H1,117,Canada in Comparative Perspective,15
+CSC209H1,118,Software Tools and Systems Programming,14
+ECO105Y1,119,Principles of Economics for Non-Specialists,14
+POL201H1,120,Politics of Development,14
+ACT240H1,121,Mathematics of Investment & Credit,13
+BIO271H1,122,Animal Physiology II,13
+CSC263H1,123,Data Structures and Analysis,13
+CSC265H1,124,Enriched Data Structures and Analysis,13
+HIS264H1,125,Canadian History,13
+POL200Y1,126,Political Theory: Visions of the Just/Good Society,13
+PSY260H1,127,Introduction to Learning and Plasticity,13
+ANT203Y1,128,Human Biology and Evolution: From Fossils to Genes,12
+ARH205H1,129,Archaeological Inference,12
+BIO270H1,130,Animal Physiology I,12
+CLA222H1,131,"Sex, Death, and Poetry",12
+CLA223H1,132,Literature and Empire,12
+CLA224H1,133,Letters from the Past,12
+CSC110Y1,134,Foundations of Computer Science I,12
+IRE260H1,135,Organizational Behaviour,12
+LIN101H1,136,Introduction to Linguistics: Sound Structure,12
+LIN102H1,137,Introduction to Linguistics: Sentence Structure and Meaning,12
+PCL201H1,138,Introduction to Pharmacology and Pharmacokinetic Principles,12
+PHY254H1,139,Classical Mechanics,12
+PSY230H1,140,Personality and Its Transformations,12
+PHY252H1,141,Thermal Physics,11
+PSY240H1,142,Introduction to Psychopathology and Clinical Science,11
+ACT245H1,143,Financial Principles for Actuarial Science I,10
+ACT247H1,144,Introductory Life Contingencies,10
+CAR120Y1,145,Introduction to Caribbean Studies,10
+CAR220H1,146,Comparative Caribbean Literature,10
+CAR221H1,147,Comparative Caribbean Literature and Visual Culture,10
+CAR225H1,148,Caribbean Societies,10
+CAR226H1,149,Caribbean Political Thought,10
+CSC236H1,150,Introduction to the Theory of Computation,10
+CSC240H1,151,Enriched Introduction to the Theory of Computation,10
+HMB302H1,152,Vertebrate Histology and Histopathology,10
+IRE244H1,153,Labour Relations,10
+PHY356H1,154,Quantum Mechanics I,10
+PSY210H1,155,Introduction to Developmental Psychology,10
+PSY280H1,156,Introduction to Sensation and Perception,10
+STA302H1,157,Methods of Data Analysis I,10
+CLA219H1,158,Women in Antiquity,9
+CSC207H1,159,Software Design,9
+ECO375H1,160,Applied Econometrics I,9
+FRE272H1,161,The French Language: A Linguistic Introduction,9
+FSL222H1,162,Intermediate French II,9
+HMB203H1,163,Introduction to Global Health,9
+IMM350H1,164,The Immune System in Action,9
+IMM351H1,165,The Immune System in Action (Advanced),9
+IRE242H1,166,HRM for Industrial Relations and HR Professionals,9
+IRW240H1,167,Introduction to Work and Organizations,9
+LAS201H1,168,Defining Latin America: Current Issues,9
+MAT246H1,169,Concepts in Abstract Mathematics,9
+PCL302H1,170,Pharmacodynamic Principles,9
+RSM250H1,171,Principles of Marketing,9
+RSM392H1,172,Strategic Management,9
+ANA300Y1,173,Human Anatomy and Histology,8
+CJH332H1,174,Cellular and Molecular Neurobiology of the Synapse,8
+CLA236H1,175,Greek and Roman Epic,8
+ECO374H1,176,Forecasting and Time Series Econometrics,8
+HIS244H1,177,"Early Modern Europe, 1648-1815",8
+HIS280Y1,178,History of China,8
+HMB322H1,179,Topics in Health & Disease,8
+INS200H1,180,Introduction to Indigenous Truth and Resilience,8
+LAS200H1,181,Inventing Latin America: Foundational Themes,8
+MAT244H1,182,Introduction to Ordinary Differential Equations,8
+MAT267H1,183,Advanced Ordinary Differential Equations,8
+MAT347Y1,184,"Groups, Rings and Fields",8
+NMC260H1,185,From Agriculture to Urbanism: The Archaeology of the Pre- and Proto-historic Near East,8
+PHY224H1,186,Practical Physics I,8
+PRT205H1,187,Portuguese for Heritage Speakers,8
+RSM332H1,188,Capital Market Theory,8
+CLA204H1,189,Introduction to Classical Mythology,7
+CSB328H1,190,Animal Developmental Biology,7
+CSC111H1,191,Foundations of Computer Science II,7
+ESS262H1,192,Earth System Processes,7
+HIS220Y1,193,The Shape of Medieval Society,7
+HIS242H1,194,Europe in the 20th Century,7
+HMB204H1,195,Introduction to Human Biology,7
+HMB320H1,196,Neuroanatomy,7
+PHS209H1,197,Introduction to Social Determinants of Health,7
+PHY256H1,198,Introduction to Quantum Physics,7
+PRT202H1,199,Intermediate Portuguese II,7
+RSM260H1,200,Organizational Behaviour,7
+AFR150Y1,201,Africa: A Critical Introduction,6
+ANT205H1,202,"Medical Anthropology: Sociocultural Perspectives on Illness, Medicine and Care",6
+APM346H1,203,Partial Differential Equations,6
+ARH312Y1,204,Archaeological Laboratory,6
+CDN265H1,205,Race and Racialization in Canada,6
+CSC258H1,206,Computer Organization,6
+CSC311H1,207,Introduction to Machine Learning,6
+HIS241H1,208,"Europe in the Nineteenth Century, 1815-1914",6
+HIS250Y1,209,History of Russia,6
+HIS291H1,210,Latin America: The Colonial Period,6
+HIS295Y1,211,History of Africa,6
+HMB201H1,212,Introduction to Applied Genetics and Biotechnology,6
+HMB202H1,213,Introduction to Health and Disease,6
+HMB321H1,214,Topics in Genetics,6
+IMM340H1,215,Fundamental Immunology,6
+IMM341H1,216,Fundamental Immunology (Advanced),6
+JEG100H1,217,Introduction to Physical Geography and Earth Science,6
+LIN232H1,218,Syntactic Patterns in Language,6
+MAT354H1,219,Complex Analysis I,6
+NMC262H1,220,Empires and Internationalism: The Archaeology of the Historic Near East,6
+PHL232H1,221,Knowledge and Reality,6
+PHL233H1,222,Philosophy for Scientists,6
+PHL342H1,223,Minds and Machines,6
+PHY354H1,224,Advanced Classical Mechanics,6
+POL232H1,225,Introduction to Quantitative Reasoning II,6
+PSL372H1,226,Mammalian Physiology Laboratory,6
+RSM219H1,227,Introduction to Financial Accounting,6
+RSM333H1,228,Corporate Finance,6
+STA314H1,229,Statistical Methods for Machine Learning I,6
+URB235H1,230,A Multidisciplinary Introduction to Urban Studies I: Theoretical Foundations of City Building,6
+URB236H1,231,A Multidisciplinary Introduction to Urban Studies II: Urban Challenges and Theoretical Application,6
+ANT100Y1,232,Introduction to Anthropology,5
+BCH340H1,233,Proteins: From Structure to Function,5
+BCH377H1,234,Biochemistry Laboratory I,5
+CDN267H1,235,What is Canada?,5
+CDN268H1,236,Canada and Globalization,5
+CHM223H1,237,Physical Chemistry: The Molecular Viewpoint,5
+CRI215H1,238,Introduction to Sociolegal Studies,5
+EAS103H1,239,Premodern East Asia,5
+EAS241H1,240,Introduction to Chinese Philosophy,5
+EAS271H1,241,20th Century Korean Colonial History,5
+EEB323H1,242,Evolutionary Genetics,5
+ESS224H1,243,Introduction to Mineralogy and Petrology,5
+FRE304H1,244,Contemporary French Women's Prose Fiction,5
+FRE310H1,245,Relations between Text and Other Media,5
+FRE314H1,246,Quebec and French-Canadian Literature,5
+FRE318H1,247,Medieval French Literature,5
+FRE319H1,248,Laughter and Thought in French Renaissance Literature,5
+FRE320H1,249,French Literature of Classicism and Enlightenment,5
+FRE324H1,250,French Literature in the Time of Revolutions and Industrialization,5
+FRE326H1,251,Contemporary French Literature,5
+FRE332H1,252,Francophone Literatures,5
+FRE334H1,253,Francophone Cinema,5
+FRE336H1,254,Postcolonialism: Francophone Literatures,5
+FRE345H1,255,Study of a Literary Genre,5
+HIS243H1,256,Early Modern Europe (15th-17th Centuries),5
+HMB303H1,257,Global Health and Human Rights,5
+LIN200H1,258,Introduction to Language,5
+LIN228H1,259,Phonetics,5
+LIN229H1,260,Phonological Patterns in Language,5
+MAT357H1,261,Foundations of Real Analysis,5
+PHL200Y1,262,Ancient Philosophy,5
+PHL237H1,263,Introduction to Chinese Philosophy,5
+PHL240H1,264,"Persons, Minds and Bodies",5
+PHL265H1,265,Introduction to Political Philosophy,5
+PHY350H1,266,Electromagnetic Theory,5
+RLG241H1,267,The Earliest Christians,5
+RSM222H1,268,Management Accounting I,5
+SPA258H1,269,Introduction to Hispanic Literary Studies,5
+SPA302H1,270,Spanish for Advanced Speakers II,5
+STA303H1,271,Methods of Data Analysis II,5
+ACT349H1,272,Corporate Finance for Actuarial Science,4
+ANT208H1,273,Medical Anthropology: an Evolutionary Perspective on Human Health,4
+CAS201H1,274,Global Asian Studies: Insights and Concepts,4
+CHM210H1,275,Chemistry of Environmental Change,4
+CLA208H1,276,Socrates and His World,4
+CSC373H1,277,"Algorithm Design, Analysis & Complexity",4
+CSE241Y1,278,Introduction to Critical Disability Studies,4
+EAS247H1,279,History of Capitalism in Modern Japan,4
+ECO325H1,280,Advanced Economic Theory - Macro,4
+ECO358H1,281,Financial Economics I,4
+ECO372H1,282,Data Analysis and Applied Econometrics in Practice,4
+EUR200Y1,283,Europe: Nation-State to Supranational Union,4
+GGR107H1,284,"Environment, Food and People",4
+GGR124H1,285,Cities and Urban Life,4
+HIS107Y1,286,Approaches to East Asian History,4
+HIS292H1,287,Latin America: The National Period,4
+HIS297Y1,288,History of Africa from a Gender Perspective,4
+HIS317H1,289,20th Century Germany,4
+HMB300H1,290,Neurobiology of Behaviour,4
+HMB360H1,291,Neurogenomics,4
+IRE379H1,292,Research and Data Analytics,4
+JHA410H1,293,Clinical Neuroimaging,4
+LIN241H1,294,Introduction to Semantics,4
+LMP310H1,295,Fundamentals of Pathobiology,4
+MAT195H1,296,Mathematics as an Interdisciplinary Pursuit,4
+MAT327H1,297,Introduction to Topology,4
+PHL210Y1,298,17th-and 18th-Century Philosophy,4
+PHL217H1,299,Introduction to Continental Philosophy,4
+PHL245H1,300,Modern Symbolic Logic,4
+PHL246H1,301,Probability and Inductive Logic,4
+PHL271H1,302,Law and Morality,4
+PHS211H1,303,Health Policy in Canada,4
+PSL201Y1,304,Basic Human Physiology,4
+RLG320H1,305,Judaism and Christianity in the Second Century,4
+RLG321H1,306,Women and the Hebrew Bible,4
+RLG322H1,307,Early Gospels,4
+RLG323H1,308,Jesus of Nazareth,4
+RLG324H1,309,The Apostle Paul and His Enemies,4
+RLG325H1,310,The Uses and Abuses of the Bible,4
+RLG326H1,311,Roots of Christianity and Judaism,4
+SOC150H1,312,Introduction to Sociology II: Sociological Inquiries,4
+SPA201H1,313,Spanish for Intermediate Speakers I,4
+SPA305H1,314,Spanish for Heritage Speakers II,4
+SPA322H1,315,Introduction to Hispanic Linguistics,4
+STA347H1,316,Probability,4
+ACT348H1,317,Life Contingencies II,3
+ANT215H1,318,Fight the Power!: A Global History of Resistance and Revolution,3
+BCH370H1,319,Laboratory Course in Biochemical Techniques,3
+CAS202H1,320,Asia and the World in the 21st Century,3
+CAS310H1,321,Comparative Colonialisms in Asia,3
+CHM228H1,322,Mathematical Methods for Chemical Sciences,3
+CHM236H1,323,Introductory Inorganic Chemistry I,3
+CHM347H1,324,Organic Chemistry of Biological Compounds,3
+CIN301Y1,325,Film Cultures II: Politics and Global Media,3
+CLA209H1,326,"Magic, Religion, and Science",3
+CSB330H1,327,Techniques in Molecular and Cell Biology,3
+CSB331H1,328,Advanced Cell Biology,3
+CSB340H1,329,Plant Development,3
+CSC165H1,330,Mathematical Expression and Reasoning for Computer Science,3
+ECO316H1,331,Applied Game Theory,3
+ECO326H1,332,Advanced Microeconomics - Game Theory,3
+EEB318H1,333,Principles of Evolution,3
+EEB362H1,334,Macroevolution,3
+ENV237H1,335,Physics of the Changing Environment A,3
+ENV238H1,336,Physics of the Changing Environment B,3
+ESS234H1,337,Introduction to Geological Field Methods,3
+ESS241H1,338,Geologic Structures and Maps,3
+ESS261H1,339,Earth System Evolution,3
+FSL220H1,340,Intermediate French I,3
+FSL224H1,341,Practical French for Exploring Linguistics,3
+FSL225H1,342,Practical French for Exploring Literature,3
+FSL320H1,343,Intermediate French III,3
+GGR223H1,344,"Environment, Society and Resources",3
+HIS102Y1,345,"Empires, Encounters and Exchanges",3
+HIS109Y1,346,"The Development of European Civilization, 1350-1945",3
+HIS208Y1,347,History of the Jewish People,3
+HIS218H1,348,Environmental History,3
+HIS219Y1,349,Medieval Mediterranean History,3
+HIS221H1,350,African American History to 1865,3
+HIS251Y1,351,History of East Central Europe,3
+HIS268H1,352,Law and History,3
+HIS283Y1,353,History of Southeast Asia: How the Lands Below the Winds Reshaped the World,3
+HIS322H1,354,Topics in African History,3
+HIS344H1,355,The Global Cold War,3
+HIS377H1,356,The United States in the World,3
+HMB312H1,357,Laboratory in Health and Disease,3
+HMB314H1,358,Laboratory in Human Biology,3
+HPS316H1,359,"Environment, Technology, and Nature",3
+HPS318H1,360,History of Medicine I,3
+HPS319H1,361,History of Medicine II,3
+INS210Y1,362,Introduction to Anishinaabemowin,3
+INS220Y1,363,Introduction to Kanien’kéha (Mohawk Language),3
+INS390H1,364,Research and Ethics in Indigenous Studies,3
+IRE342H1,365,Essentials of Finance and Accounting,3
+IRW230H1,366,Economics of Work and Organizations,3
+IRW300H1,367,Effective Communication and Strategic Writing in Organizations,3
+IRW410H1,368,Organizational Governance and Design,3
+IRW420H1,369,Management Skills for Project and Strategy Implementation,3
+JGA305H1,370,Environmental and Archaeological Geophysics,3
+LIN322H1,371,Phonological Theory,3
+LIN331H1,372,Syntactic Theory,3
+LMP200H1,373,Pathobiology of the Cell,3
+LMP320H1,374,Pathobiology of Stem Cells,3
+MAT138H1,375,Introduction to Proofs,3
+MAT194H1,376,Mathematical Personalities,3
+MAT221H1,377,Applied Linear Algebra,3
+MAT301H1,378,Groups and Symmetries,3
+MAT309H1,379,Introduction to Mathematical Logic,3
+MAT351Y1,380,Partial Differential Equations,3
+MAT367H1,381,Differential Geometry,3
+MAT377H1,382,Mathematical Probability Theory,3
+MGY378H1,383,Microbiology II: Viruses,3
+NMC101H1,384,Land of the Pharaohs,3
+NMC102H1,385,Heartland of Ancient Empires,3
+NMC264H1,386,The Archaeology of Stuff,3
+PHC230H1,387,Pharmaceutics 1,3
+PHC301H1,388,Molecular Pharmacology 2,3
+PHL275H1,389,Introduction to Ethics,3
+PHL295H1,390,Business Ethics,3
+PHS250H1,391,Introduction to Quantitative Methods in Public Health,3
+PHY324H1,392,Practical Physics II,3
+PRT120H1,393,Portuguese for Spanish Speakers,3
+PSL280H1,394,Introduction to Physiologic Adaptations of Marine Mammals,3
+SDS255H1,395,Histories of Sexuality,3
+SDS256H1,396,Methods in Queer and Trans Studies,3
+ACT351H1,397,Loss Models: From Data to Decisions,2
+AFR250Y1,398,Africa in the 21st Century: Challenges and Opportunities,2
+AFR351Y1,399,African Systems of Thought,2
+ANT210H1,400,Anthropologists and Indigenous Peoples in North America,2
+ANT253H1,401,Language & Society,2
+ANT343H1,402,What is Gender? Anthropological Perspectives,2
+ANT345H1,403,Global Health: Anthropological Perspectives,2
+ANT348H1,404,"Medical Anthropology: Health, Power and Politics",2
+ANT356H1,405,Anthropology of Religion,2
+ANT380H1,406,Craft of Social/Cultural Anthropology,2
+AST325H1,407,Introduction to Practical Astronomy,2
+AST326Y1,408,Practical Astronomy,2
+BCH378H1,409,Biochemistry Laboratory II,2
+CAS200H1,410,State Power and Social Diversity in Asia,2
+CAS320H1,411,Comparative Modernities in Asia,2
+CDN307H1,412,Asian Cultures in Canada,2
+CHM217H1,413,Introduction to Analytical Chemistry,2
+CHM237H1,414,Introductory Inorganic Chemistry II,2
+CHM326H1,415,Introductory Quantum Mechanics and Spectroscopy,2
+CHM338H1,416,Intermediate Inorganic Chemistry,2
+CHM343H1,417,Organic Synthesis Techniques,2
+CHM348H1,418,Organic Reaction Mechanisms,2
+CJS200H1,419,Introduction to Jewish Thought,2
+CJS201H1,420,Introduction to Jewish Cultures,2
+CLA215H1,421,Classical Warfare,2
+CLA217H1,422,Marginal Identities in the Ancient Mediterranean,2
+COG341H1,423,"Issues in Cognitive Science I: Attention, Perception, and Consciousness",2
+CSB325H1,424,Endocrine Physiology,2
+CSB350H1,425,Laboratory in Molecular Plant Biology,2
+CSB352H1,426,Bioinformatic Methods,2
+CSC301H1,427,Introduction to Software Engineering,2
+CSC318H1,428,The Design of Interactive Computational Media,2
+CSC324H1,429,Principles of Programming Languages,2
+CSC336H1,430,Numerical Methods,2
+CSC384H1,431,Introduction to Artificial Intelligence,2
+EAS100Y1,432,Modern Standard Chinese I,2
+EAS101Y1,433,Modern Chinese I for Students with Prior Background,2
+EAS200Y1,434,Modern Standard Chinese II,2
+EAS231H1,435,Tales of the Supernatural in Chinese Literature,2
+EAS235H1,436,Perceptions of China in Japanese Literature,2
+EAS251H1,437,Aesthetics and Politics in 20th Century Korea,2
+EAS256H1,438,Chinese Literature (Pre-Qin to Tang),2
+EAS257H1,439,Chinese Literature (Song to Qing),2
+EAS263H1,440,Classical Japanese Literature,2
+EAS279H1,441,East Asian Ecocinema,2
+EAS300Y1,442,Modern Standard Chinese III,2
+EAS301H1,443,Modern Standard Chinese III for Students with Prior Background,2
+EAS308H1,444,"East Asia Seen in Maps, Ancient and Modern",2
+EAS309H1,445,Modern Chinese Prose,2
+EAS327H1,446,Japanese Fiction and the Nation,2
+EAS333H1,447,Modernism and Colonial Korea,2
+EAS334H1,448,Chinese Novels,2
+ECO231H1,449,Economics of Global Trade,2
+ECO232H1,450,Global Macroeconomics and Policies,2
+EEB125H1,451,Introductory Computation and Data Science for the Life Sciences,2
+EEB240H1,452,Environmental Biology: From Organisms to Ecosystems,2
+EEB267H1,453,Animal Diversity: Vertebrates,2
+EEB319H1,454,Population Ecology,2
+EEB321H1,455,Community Ecology,2
+EEB324H1,456,Evolutionary Ecology,2
+EEB365H1,457,Topics in Applied Conservation Biology,2
+EEB382H1,458,Diversity of Fishes,2
+EEB384H1,459,Diversity of Amphibians and Reptiles,2
+EEB386H1,460,Diversity of Birds,2
+EEB388H1,461,Diversity of Mammals,2
+ENV341H1,462,Environment and Health,2
+ESS321H1,463,Advanced Mineralogy,2
+ESS322H1,464,Igneous Petrology,2
+ESS362H1,465,Oceanography,2
+FRE383H1,466,Quantitative Methods for the Study of French,2
+FSL322H1,467,Intermediate French IV,2
+FSL420H1,468,Advanced French I,2
+GGR221H1,469,New Economic Spaces,2
+GGR240H1,470,Geographies of Colonialism in North America,2
+GGR246H1,471,Geography of Canada,2
+GGR254H1,472,Geography USA,2
+GGR271H1,473,Social Research Methods,2
+HIS103Y1,474,"Strategy and Statecraft: War, Diplomacy, and the Development of the International System, 1600–1945",2
+HIS222H1,475,African American History from 1865 to the Present,2
+HIS245H1,476,"European Colonialism, 1700- 1965",2
+HIS282Y1,477,History of South Asia,2
+HIS313H1,478,People and Other Animals in History,2
+HIS320H1,479,Barbarian Invasions and the Fall of the Roman Empire,2
+HIS321H1,480,"Dark Age Europe, 7th-10th Centuries",2
+HIS325H1,481,Imperial Russia,2
+HIS330H1,482,Germany from Frederick the Great to the First World War,2
+HIS334H1,483,The Great Wall of China,2
+HIS335H1,484,Canadian Legal Histories,2
+HIS337H1,485,"Culture, Politics and Society in 18th Century Britain",2
+HIS338H1,486,"The Holocaust, to 1942",2
+HIS349H1,487,History of Britain: Struggle for Power,2
+HIS351H1,488,The Soviet Union and After,2
+HIS383Y1,489,Women in African History,2
+HMB301H1,490,Biotechnology,2
+HMB323H1,491,Global Health Research,2
+HMB342H1,492,Epidemiology of Health & Disease,2
+HPS205H1,493,"Science, Technology, and Empire",2
+HPS245H1,494,Visions of Society and Progress,2
+HPS301H1,495,Topics in the History of Science and Technology,2
+HPS304H1,496,"A History Lab: Biomedical Sciences, Past and Present",2
+HPS331H1,497,"How Maps Transform the World, Society, and Ourselves",2
+HPS351H1,498,Biomedical Sciences and Technologies in Global Society,2
+HPS354H1,499,History of Medicine and Public Health in the Middle East,2
+HPS402H1,500,Animals in the Histories of Science and Technology,2
+HPS430H1,501,History of Technology,2
+HPS442H1,502,Sciences of Whiteness in the Middle East & Its Diasporas,2
+IMM250H1,503,The Immune System and Infectious Disease,2
+INS230H1,504,Introduction to Inuktitut,2
+INS250H1,505,Introduction to Indigenous Environmental Studies,2
+JLP374H1,506,Psycholinguistics: Language Processing in Adults,2
+JPE395H1,507,Physics of the Earth,2
+LAS300H1,508,Topics in the Social Sciences,2
+LAS301H1,509,Topics in the Humanities,2
+LIN251H1,510,Introduction to Sociolinguistics,2
+LMP330H1,511,Genetic and Computational Modeling in Human Development and Disease,2
+MAT334H1,512,Complex Variables,2
+MAT337H1,513,Introduction to Real Analysis,2
+MGY314H1,514,Principles of Genetic Analysis I,2
+MGY377H1,515,Microbiology I: Bacteria,2
+NFS386H1,516,Introduction to Food Science,2
+NMC268H1,517,Data Science Applications in Archaeology,2
+NMC360H1,518,The Archaeology of the Biblical World I: The Bronze Age,2
+NMC361H1,519,The Archaeology of the Biblical World II: The Iron Age,2
+PCL297H1,520,Research Experience in Pharmacology & Toxicology I,2
+PCL367H1,521,Drug Development Pipeline I,2
+PCL368H1,522,Drug Development Pipeline II,2
+PCL381H1,523,Molecular Toxicology Foundations,2
+PCL472Y1,524,Project in Pharmacology,2
+PCL474Y1,525,Project in Toxicology,2
+PHC330H1,526,Pharmaceutics 2,2
+PHC340Y1,527,Pharmaceutical Chemistry Laboratory,2
+PHL205H1,528,Early Medieval Philosophy,2
+PHL206H1,529,Later Medieval Philosophy,2
+PHL273H1,530,Environmental Ethics,2
+PHL315H1,531,Topics in 19th-Century Philosophy,2
+PHL316H1,532,Hegel,2
+PHL345H1,533,Intermediate Logic,2
+PHY231H1,534,Physics of Living Systems,2
+PHY357H1,535,Nuclear and Particle Physics,2
+PHY358H1,536,Quantum Materials: from Atoms to Crystals,2
+PHY408H1,537,Time Series Analysis,2
+POL218H1,538,"State, Society and Power in Comparative Perspective",2
+POL305H1,539,Introduction to Latin American Politics and Societies,2
+POL352H1,540,Introduction to Qualitative Research Methods,2
+PRT258H1,541,Introduction to the Literatures of the Portuguese-Speaking World,2
+PSL304H1,542,"Topics in Cellular, Molecular and Organismic Physiology I",2
+PSL305H1,543,"Topics in Cellular, Molecular and Organismic Physiology II",2
+PSL310H1,544,Clinical Reasoning,2
+PSL374H1,545,Advanced Physiology Laboratory,2
+PSY309H1,546,Research Specialization: Practicum,2
+PSY319H1,547,Developmental Laboratory,2
+PSY329H1,548,Social Psychology Laboratory,2
+PSY339H1,549,Individual Differences Laboratory,2
+PSY349H1,550,Laboratory in Social Psychological Field Methods,2
+PSY359H1,551,Human Neuroimaging Laboratory,2
+PSY369H1,552,Psychobiology Laboratory,2
+PSY370H1,553,Thinking and Reasoning,2
+PSY379H1,554,Human Memory and Learning Laboratory,2
+PSY389H1,555,Perception Laboratory,2
+RLG203H1,556,Christianity,2
+RLG212H1,557,"Anthropology, Religion and Culture",2
+RSM220H1,558,Intermediate Financial Accounting I,2
+RSM221H1,559,Intermediate Financial Accounting II,2
+RSM230H1,560,Financial Markets,2
+RSM270H1,561,Operations Management,2
+RSM323H1,562,Auditing I,2
+RSM324H1,563,Canadian Income Taxation I,2
+RSM350H1,564,Marketing Management,2
+SOC212H1,565,Sociology of Crime & Deviance,2
+STA305H1,566,Design and Analysis of Experiments,2
+STA355H1,567,Theory of Statistical Practice,2
+ACT350H1,568,Applied Probability for Actuarial Science,1
+ACT371H1,569,Reserving Methods For Property & Casualty Insurance,1
+AFR290H1,570,The Idea of Africa,1
+AFR298H1,571,Popular Uprisings in Africa,1
+AFR370H1,572,"Anticolonialism, Radicalism and Revolutions in Africa",1
+ANA200H1,573,Human Visceral Anatomy,1
+ANA301H1,574,Human Embryology,1
+ANT342H1,575,Anthropology of Race and Racism,1
+ANT357H1,576,Social Worlds of Medicine and Care,1
+ANT358H1,577,Medical Anthropology and Social Justice,1
+ANT364H1,578,Advocating Environmental and Climate Justice,1
+ANT370H1,579,Introduction to Social Anthropological Theory,1
+ANT385H1,580,Special Topics in Sociocultural Medical Anthropology,1
+AST221H1,581,Stars and Planets,1
+AST320H1,582,Introduction to Astrophysics,1
+BCB330Y1,583,Special Project in Bioinformatics and Computational Biology,1
+CDN355H1,584,"Digital Media, Digital Makers",1
+CHM310H1,585,Environmental Fate and Toxicity of Organic Contaminants,1
+CHM328H1,586,Modern Physical Chemistry,1
+CHM342H1,587,"Synthetic Organic Chemistry: Fundamental Principles, Methods and Applications in Pharmaceutical and Natural Product Synthesis",1
+CHM355H1,588,Introduction to Inorganic and Polymer Materials Chemistry,1
+CLA203H1,589,Science in Antiquity,1
+COG260H1,590,"Data, Computation, and the Mind",1
+COG342H1,591,"Issues in Cognitive Science II: Concepts, Theories of Mind, and Cognitive Evolution",1
+CSB280H1,592,Data Science for Cell and Systems Biology,1
+CSB329H1,593,Stem Cell Biology: Developmental Models and Cell-based Therapeutics,1
+CSB343H1,594,Animal Energetics,1
+CSB397Y0,595,Research Abroad in Cell & Systems Biology,1
+CSB472H1,596,Computational Genomics and Bioinformatics,1
+CSC317H1,597,Computer Graphics,1
+CSC320H1,598,Introduction to Visual Computing,1
+CSC343H1,599,Introduction to Databases,1
+CSC369H1,600,Operating Systems,1
+CSC417H1,601,Physics-Based Animation,1
+CSC419H1,602,Geometry Processing,1
+CSC463H1,603,Computational Complexity and Computability,1
+CSE341H1,604,"Theorizing Settler Colonialism, Capitalism and Race",1
+CSE344Y1,605,"Body Matters: Oppression, Solidarity and Justice",1
+CSE349H1,606,Disability Arts and Culture,1
+CSE448H1,607,Disability and the Child,1
+EAS201H1,608,Modern Chinese II for Students with Prior Background,1
+EAS242H1,609,Japanese Cinemas I: Film Form and the Problems of Modernity,1
+EAS243H1,610,Japanese Cinemas II: Film Form and the Problems of Modernity,1
+EAS245H1,611,Premodern Japanese History,1
+EAS246H1,612,Early Modern Japanese History,1
+EAS284H1,613,Modern Chinese Literature,1
+EAS312H1,614,Art and Archaeology of Early China,1
+EAS330H1,615,Narrative Strategies in Modern Japanese Fiction,1
+EAS358Y1,616,Classical Chinese I,1
+EAS408H1,617,Modern Taiwanese Literature,1
+EAS409H1,618,Cities in Premodern China,1
+EAS417H1,619,Korean Literary Translation Workshop,1
+EAS419H1,620,Chinese Cultural Studies Seminar: May Fourth,1
+ECO364H1,621,International Trade Theory,1
+ECO365H1,622,International Monetary Economics,1
+EEB255H1,623,Essentials of Biodiversity Science and Conservation Biology,1
+EEB263H1,624,Comparative Vertebrate Anatomy,1
+EEB266H1,625,Animal Diversity: Invertebrates,1
+EEB268H1,626,Plant and Microbial Diversity,1
+EEB313H1,627,Quantitative Methods in R for Biology,1
+EEB328H1,628,Physiological Ecology,1
+EEB380H1,629,Diversity of Insects,1
+EEB401H1,630,Marine Field Ecology,1
+EEB403H1,631,Tropical Field Biology,1
+EEB405H1,632,Temperate Field Biology,1
+EEB406H1,633,Inter-University Field Course,1
+EHJ352H1,634,Human Evolutionary Genomics,1
+ENG286H1,635,Literature and Data,1
+ENV101H1,636,Confronting the Climate Crisis,1
+ENV200H1,637,Assessing Global Change: Science and the Environment,1
+ENV223H1,638,Fundamental Environmental Skills,1
+ENV301H1,639,Critically Thinking about Climate Solutions,1
+ENV337H1,640,Human Interactions with the Environment,1
+ENV350H1,641,Energy Policy and Environment,1
+ESS223H1,642,Introduction to Geochemistry,1
+ESS245H1,643,Computational Geology,1
+ESS331H1,644,Sedimentation and Stratigraphy,1
+FRE245H1,645,Introduction to French Cultural and Literary Studies,1
+FRE273H1,646,Introduction to the History of the French Language,1
+FRE376H1,647,French Phonology and Phonetics,1
+FRE378H1,648,French Syntax,1
+FSL315H1,649,French Oral Communication for Professional and Academic Contexts,1
+FSL375H1,650,Practical Translation: French - English,1
+GGR112H1,651,"Geopolitics, Globalization, and Inequality",1
+GGR203H1,652,Introduction to Climatology,1
+GGR217H1,653,Urban Landscapes and Planning,1
+GGR251H1,654,Geography of Innovation,1
+GGR342H1,655,The Changing Geography of Southeast Asia,1
+HIS101Y1,656,Histories of Violence,1
+HIS240H1,657,The First World War: A Global History,1
+HIS247H1,658,The Second World War: A Global History,1
+HIS265Y1,659,Black Canadian History,1
+HIS305H1,660,Death and Life in Plantation America,1
+HIS315H1,661,Decolonial Vietnamese Histories,1
+HIS319H1,662,Histories of the Horn of Africa,1
+HIS328H1,663,Modern China,1
+HIS331H1,664,Modern Baltic History,1
+HIS332H1,665,"Crime and Society in England, 1500-1800",1
+HIS342H1,666,Political and Psychological Liberation in 20th Century Africa,1
+HIS343H1,667,History of Modern Intelligence,1
+HIS350H1,668,Topics in European Histories,1
+HIS352H1,669,A History of Women in Pre-colonial East Africa,1
+HIS353Y1,670,Poland: A Crossroads of Europe,1
+HIS354H1,671,Jews of Arab Lands: From the Prophet Muhammad to European Colonialism,1
+HIS368H1,672,"Early Modern Britain, 1485-1660",1
+HIS373H1,673,"Servants and Masters, 1000- 1700",1
+HIS386H1,674,Fascism,1
+HIS388H1,675,France Since 1830,1
+HIS390H1,676,Slavery in Latin America,1
+HIS391H1,677,Jewish Lives: A Social History of Families & Communities,1
+HIS394H1,678,20th and 21st Century African Icons: Media and Biography,1
+HIS446H1,679,Gender and Slavery in the Atlantic World,1
+HIS453H1,680,Slavery in North America,1
+HIS481H1,681,"Elite Women, Power, and Modernity in Twentieth-Century Africa",1
+HMB310H1,682,Laboratory in Neuroscience,1
+HMB311H1,683,Laboratory in Applied Genetics and Biotechnology,1
+HPS202H1,684,Technology in the Modern World,1
+HPS412H1,685,History of the Biological Sciences,1
+INS205H1,686,"Indigenous Worldviews, Spiritual and Healing Traditions",1
+INS231H1,687,Elementary Inuktitut,1
+INS303H1,688,Understanding Indigenous Language Vitality and Endangerment,1
+INS304H1,689,Best Practices in Indigenous Language Revitalization,1
+INS310Y1,690,Anishinaabemowin II,1
+INS320Y1,691,Kanien’kéha II,1
+IRE430H1,692,Canadian Employment Law & the Non-Union Workplace,1
+JAV120H1,693,Visual Concepts,1
+JJH370H1,694,"Soviet Jewish History, Culture, and Diaspora",1
+JLP315H1,695,Psycholinguistics: Language Acquisition in Children,1
+JSC270H1,696,Data Science I,1
+JSC370H1,697,Data Science II,1
+LAS302H1,698,Topics in Latin American Studies,1
+LIN323H1,699,Acoustic Phonetics,1
+LIN333H1,700,Morphological Patterns in Language,1
+LIN341H1,701,Semantic Theory,1
+LIN351H1,702,Sociolinguistic Patterns in Language,1
+MAT363H1,703,Geometry of Curves and Surfaces,1
+MAT370H1,704,Introduction to Mathematical Probability,1
+MAT457H1,705,Advanced Real Analysis I,1
+MGY315H1,706,Principles of Genetic Analysis II,1
+MGY340H1,707,Molecular Genetics,1
+MGY350H1,708,Model Systems to Disease,1
+MGY380H1,709,Microbiology Laboratory I: Bacteria,1
+MGY381H1,710,Microbiology Laboratory II: Viruses,1
+MGY428H1,711,Functional Genomics,1
+MGY441H1,712,Bioinformatics,1
+NFS310H1,713,Introduction to Clinical Nutrition,1
+NFS382H1,714,Vitamin and Mineral Metabolism Throughout the Life Cycle,1
+NMC343H1,715,History of Ancient Egypt I: From Farmers to Pyramid Builders,1
+NMC344H1,716,History of Ancient Egypt II: From Hyksos Subjects to Empire Builders,1
+NMC379H1,717,"Capital, Technology, and Utopia in the Modern Middle East",1
+NMC462H1,718,Polarized-light Microscopy in Archaeology I: Foundations,1
+NMC465H1,719,Ceramic Analysis,1
+PCL298H1,720,Research Experience in Pharmacology & Toxicology II,1
+PCL382H1,721,Integrative Toxicology,1
+PCL482H1,722,Toxicants of Concern,1
+PHC320H1,723,Chemistry and Technologies in Drug Discovery,1
+PHL268H1,724,Philosophy and Social Criticism,1
+PHL269H1,725,Philosophy of Race,1
+PHL281H1,726,Bioethics,1
+PHL319H1,727,Philosophy and Psychoanalytic Theory,1
+PHL320H1,728,Phenomenology,1
+PHL321H1,729,Heidegger,1
+PHL340H1,730,Issues in Philosophy of Mind,1
+PHL341H1,731,"Freedom, Responsibility, and Human Action",1
+PHL347H1,732,Modal Logic and Philosophical Applications of Logic,1
+PHL365H1,733,Political Philosophy,1
+PHL370H1,734,Issues in Philosophy of Law,1
+PHL373H1,735,Issues in Environmental Ethics,1
+PHL375H1,736,Ethics,1
+PHL445H1,737,Metalogic,1
+PHS350H1,738,Health Research & Practice,1
+PHY331H1,739,Introduction to Biological Physics,1
+PHY385H1,740,Introductory Optics,1
+PHY407H1,741,Computational Physics,1
+PHY424H1,742,Advanced Physics Laboratory,1
+PHY426H1,743,Advanced Practical Physics I,1
+PHY428H1,744,Advanced Practical Physics II,1
+PHY450H1,745,Relativistic Electrodynamics,1
+PHY456H1,746,Quantum Mechanics II,1
+PHY483H1,747,Relativity Theory I,1
+POL101H1,748,The Real World of Politics: An Introduction,1
+POL106H1,749,Contemporary Challenges to Democracy: Democracy in the Social Media Age,1
+POL107H1,750,"What Went Wrong? A Post Mortem of Political Disasters, Catastrophic Policy Failures, and Epic Marches of Folly",1
+POL109H1,751,Might and Right: Power and Justice in International Relations,1
+POL301H1,752,Colonial Legacies and Post-Independence African Politics,1
+POL309H1,753,Contemporary African Politics: Dynamics and Challenges,1
+POL316H1,754,Contemporary Canadian Federalism,1
+POL325H1,755,Contemporary Latin American Politics,1
+POL359H1,756,Enlarging Europe: The European Union and Its Applicants,1
+POL361H1,757,Global Political Economy,1
+PRT322H1,758,Introduction to Portuguese Linguistics,1
+PSL441H1,759,"Systems Neuroscience I: Neuroanatomy, Neurophysiology and Higher Cognition",1
+PSY203H1,760,Psychological Research,1
+PSY320H1,761,Social Psychology: Attitudes,1
+PSY321H1,762,Cross-Cultural Psychology,1
+PSY322H1,763,Intergroup Relations,1
+PSY333H1,764,Health Psychology,1
+PSY336H1,765,Positive Psychology,1
+PSY362H1,766,Animal Cognition,1
+RSM433H1,767,Advanced Corporate Finance,1
+SDS279H1,768,Queer Popular Culture,1
+SDS355H1,769,Theories of Sexuality,1
+SDS380H1,770,Sexual Diversity in Transnational Perspective,1
+SDS381H1,771,Intro to Trans Studies,1
+SPA101H1,772,Spanish for Beginners I,1
+SPA102H1,773,Spanish for Beginners II,1
+SPA259H1,774,Introduction to Hispanic Cultural Studies,1
+SPA301H1,775,Spanish for Advanced Speakers I,1
+STA304H1,776,"Surveys, Sampling and Observational Data",1
+STA357H1,777,Theoretical Probability,1
+STA452H1,778,Mathematical Statistics I,1
+URB333H1,779,Social Justice in the City,1
+WGS273H1,780,Gender & Environmental (In)Justice,1
+ACT352H1,781,Statistical Methods for Actuarial Loss Models,0
+ACT370H1,782,Financial Principles for Actuarial Science II,0
+ACT372H1,783,Ratemaking Methods For Property & Casualty Insurance,0
+ACT455H1,784,Advanced Life Contingencies - Modeling and Applications,0
+ACT460H1,785,Stochastic Methods for Finance,0
+ACT466H1,786,Advanced Statistical Modeling in Property & Casualty Insurance,0
+ACT470H1,787,Advanced Pension Mathematics,0
+ACT473H1,788,Issues In Actuarial Practice,0
+ACT475H1,789,Insurance Products and Regulation with AXIS,0
+AFR352H1,790,"International Organizations, NGOs, Development and Change in Africa",0
+AFR353H1,791,International Relations of Africa,0
+ANA411H1,792,Anatomy in Application: Exercise & Biomechanics,0
+ANA420H1,793,Anatomy of the Stem Cell Niche,0
+ANT311Y1,794,Archaeological Fieldwork,0
+ANT315H1,795,Arctic Archaeology,0
+ANT317H1,796,Archaeology of Eastern North America,0
+ANT318H1,797,The Preindustrial City and Urban Social Theory,0
+ANT320H1,798,Ancient Cultures of the Andes,0
+ANT324H1,799,Tourism & Globalization,0
+ANT325H1,800,Indigenous Archaeologies,0
+ANT331H1,801,Hormones and Behaviour: Biocultural Anthropological Perspectives,0
+ANT333Y1,802,Living Primate Adaptations,0
+ANT334Y1,803,Human Skeletal Biology,0
+ANT335Y1,804,Human Evolution,0
+ANT336H1,805,Evolutionary Anthropology Theory,0
+ANT337H1,806,Human Movement,0
+ANT338H1,807,Molecular Anthropology and Human Evolution,0
+ANT344H1,808,Political Anthropology,0
+ANT346H1,809,Anthropology of Food,0
+ANT347H1,810,Metropolis: Global Cities,0
+ANT352H1,811,Anthropology of Life and Death,0
+ANT359H1,812,Multispecies Ethnography,0
+ANT362H1,813,Sports and Play,0
+ANT366H1,814,Anthropology of Activism and Social Justice,0
+ANT374H1,815,"Rethinking Development, or the Improvement of the World",0
+ANT376H1,816,Anthropology of Animals,0
+ANT378H1,817,"Gift, Money, and Finance",0
+ANT382H1,818,Special Topics in Biocultural Medical Anthropology,0
+ANT384H1,819,"Special Topics in Society, Culture and Language",0
+ANT386H1,820,Global Catholicism: Anthropological Approaches,0
+ANT405H1,821,African Diaspora Archaeology,0
+ANT406H1,822,Lithic Analysis,0
+ANT407H1,823,Inka and Aztec States,0
+ANT408H1,824,The History Lab: Applied Methods in Historical Archaeology,0
+ANT409H1,825,Landscape Archaeology,0
+ANT411H1,826,Advanced Archaeological Theory,0
+ANT412H1,827,Historical Archaeology,0
+ANT415Y1,828,Laboratory in Faunal Archaeo-Osteology,0
+ANT416H1,829,Archaeology of Ritual and Identity,0
+ANT420H1,830,Archaeology of Inequality,0
+ANT430H1,831,Primate Conservation Biology,0
+ANT431H1,832,The Real Planet of the Apes,0
+ANT433H1,833,"Female Biology, Gender, and Sex: Biocultural Evolutionary Approaches",0
+ANT435H1,834,Anthropology of Childhood and Childcare,0
+ANT436H1,835,Primate Ecology & Social Behavior,0
+ANT437H1,836,Introduction to Virtual Anthropology,0
+ANT441H1,837,"Love, Sex, and Marriage",0
+ANT442H1,838,Social Studies of Autism,0
+ANT443H1,839,Listen to the land; write like the water,0
+ANT446H1,840,"Anthropology of Aging, Health, and Care",0
+ANT455H1,841,Ethnographic Approaches to the Middle East and North Africa,0
+ANT460H1,842,Global Perspectives on Women's Health,0
+ANT463H1,843,Anthropology of Racial Capitalism and Dispossession,0
+ANT464H1,844,Black Ethnographies,0
+ANT465H1,845,Ethnographic Practicum: Toronto Tours,0
+ANT472H1,846,Japan in Global Context: Anthropological Perspectives,0
+ANT473H1,847,Ethnographic Practicum: The University,0
+ANT475H1,848,Reading Ethnography,0
+APM236H1,849,Applications of Linear Programming,0
+APM306Y1,850,Mathematics and Law,0
+APM348H1,851,Mathematical Modelling,0
+APM421H1,852,Mathematical Foundations of Quantum Mechanics and Quantum Information Theory,0
+APM426H1,853,General Relativity,0
+APM441H1,854,Asymptotic and Perturbation Methods,0
+APM446H1,855,Applied Nonlinear Equations,0
+APM461H1,856,Combinatorial Methods,0
+APM462H1,857,Nonlinear Optimization,0
+APM466H1,858,Mathematical Theory of Finance,0
+ARH306Y1,859,Archaeological Field Methods,0
+ARH309H1,860,"Archaeology, Ethics, and the Public",0
+ARH360H1,861,Prehistory of the Near East,0
+ARH482H1,862,Special Topics in Archaeology,0
+ARH494H1,863,Topics in Emerging Scholarship (Archaeology),0
+AST222H1,864,Galaxies and Cosmology,0
+AST425Y1,865,Research Topic in Astronomy,0
+BCB410H1,866,Applied Bioinformatics,0
+BCH373H1,867,Independent Research Project,0
+BCH374Y1,868,Research Project in Biochemistry,0
+BCH375H1,869,Independent Research Project,0
+BCH422H1,870,"Membrane Proteins: Structure, and Function",0
+BCH426H1,871,Regulation of Signalling Pathways,0
+BCH428H1,872,Genomics of Microbial Communities in Human Health and Beyond,0
+BCH440H1,873,Protein Homeostasis,0
+BCH444H1,874,Protein Trafficking in the Secretory & Endocytic Pathways,0
+BCH445H1,875,Organelles in Cell Function and Death,0
+BCH446H1,876,Membrane Dynamics of the Cell Surface,0
+BCH448H1,877,Structure and Function of the Nucleus,0
+BCH449H1,878,Medical Biochemistry,0
+BCH450H1,879,Antibiotics and Antibiotic Targets,0
+BCH470H1,880,Independent Research Project,0
+BCH471H1,881,Independent Research Project,0
+BCH473Y1,882,Advanced Research Project in Biochemistry,0
+BCH478H1,883,Advanced Biochemistry Laboratory,0
+BIO251H1,884,"Form, Function and Development in Plants",0
+CAR321H1,885,"Caribbean Visual Arts, Social Media and Performance",0
+CAR324H1,886,Capitalism and Crisis in the Caribbean,0
+CAR328H1,887,Caribbean Indentureship and its Legacies,0
+CAR421H1,888,Global Perspectives on the Haitian Revolution,0
+CAR427H1,889,"Caribbean Diasporic Narratives: London, Paris, Toronto, Berlin, New York",0
+CAR428H1,890,Caribbean Migrations and Diasporas,0
+CAR429H1,891,Caribbean Diaspora in Canada,0
+CAS498H1,892,Independent Research,0
+CDN320H1,893,Experiential Learning,0
+CDN335H1,894,Black Canadian Studies,0
+CDN367H1,895,Canadian Pluralism,0
+CDN368H1,896,Canada's Borders,0
+CDN450H1,897,Asian Canadian Memory and Practice,0
+CDN455H1,898,Asian Canadian Ecologies and Futurities,0
+CHM229H1,899,Data Analysis in Chemistry,0
+CHM295H1,900,Research Experience in Chemistry,0
+CHM379H1,901,Biomolecular Chemistry,0
+CHM410H1,902,Analytical Environmental Chemistry,0
+CHM414H1,903,Biosensors and Chemical Sensors,0
+CHM415H1,904,Topics in Atmospheric Chemistry,0
+CHM423H1,905,Applications of Quantum Mechanics,0
+CHM427H1,906,Statistical Mechanics,0
+CHM432H1,907,Organometallic Chemistry and Catalysis,0
+CHM437H1,908,Bioinorganic Chemistry,0
+CHM440H1,909,Advanced Synthetic Organic Chemistry: Synthetic Methods and Applications from the Pharmaceutical and Biotech Sectors,0
+CHM441H1,910,Spectroscopic Analysis in Organic Chemistry,0
+CHM443H1,911,Physical Organic Chemistry,0
+CHM447H1,912,Bio-organic Chemistry,0
+CHM455H1,913,Advanced Materials Chemistry,0
+CHM456H1,914,Organic Materials Chemistry,0
+CHM457H1,915,Polymer Chemistry,0
+CHM458H1,916,"Soft Materials for Life, Energy, and the Environment",0
+CHM479H1,917,Biological Chemistry,0
+CIN250Y1,918,Directors: Four Studies in Film Authorship,0
+CIN310Y1,919,Avant-Garde and Experimental Film,0
+CIN312Y1,920,Documentary Film,0
+CIN314Y1,921,"Genre, Narrative and Narration in Film",0
+CIN315H1,922,Sound and Animation,0
+CIN320H1,923,Special Topics in Genre and Modes,0
+CIN321H1,924,Special Topics in Genre and Modes II,0
+CIN322H1,925,Cult Cinema,0
+CIN330Y1,926,Feminist Approaches to Cinema,0
+CIN332Y1,927,Screening Race,0
+CIN334H1,928,"The Origins of the Animation Industry, 1900-1950: A Technosocial History",0
+CIN335H1,929,Animation after 1950,0
+CIN336H1,930,Queer Film and Media,0
+CIN337H1,931,Black Cinema,0
+CIN338H1,932,Environmental Media,0
+CIN339H1,933,Adult Film Histories,0
+CIN340H1,934,Special Topics in Cinema as Social and Cultural Practice,0
+CIN341H1,935,Special Topics in Cinema as Social and Cultural Practice II,0
+CIN349H1,936,Screenwriting,0
+CIN352H1,937,Issues in Film Authorship I,0
+CIN353H1,938,Issues in Film Authorship II,0
+CIN360H1,939,Special Topics in Theory and Criticism,0
+CIN361H1,940,Special Topics in Theory and Criticism II,0
+CIN362H1,941,Animals and Cinema,0
+CIN363H1,942,Ecocinema: The Nature of Film,0
+CIN364H1,943,Theories of Media,0
+CIN365H1,944,Nonfiction Video Practice,0
+CIN366H1,945,Durable Empires and Medias of Mass Culture,0
+CIN369H1,946,Critical Writing on Film,0
+CIN370H1,947,Canadian Cinemas,0
+CIN371H1,948,(New) Media Aesthetics,0
+CIN372Y1,949,Contemporary World Cinema,0
+CIN374Y1,950,American Filmmaking in the Studio Era,0
+CIN376Y0,951,Chinese Cinemas,0
+CIN376Y1,952,Chinese Cinemas,0
+CIN378H1,953,Aspects of a National Cinema,0
+CIN379H1,954,Hungarian Cinema,0
+CIN380H1,955,Special Topics in History and Nation,0
+CIN381H1,956,Special Topics in History and Nation II,0
+CIN381Y1,957,Special Topics in History and Nation,0
+CIN410H1,958,Advanced Study in Genre and Modes,0
+CIN411H1,959,Advanced Study in Genre and Modes,0
+CIN412H1,960,Advanced Study in Genre and Modes,0
+CIN420H1,961,Advanced Studies in Cinema,0
+CIN430H1,962,Advanced Study in Cinema as Social and Cultural Practice,0
+CIN431H1,963,Advanced Study in Cinema as Social and Cultural Practice,0
+CIN432H1,964,Advanced Study in Cinema as Social and Cultural Practice,0
+CIN433Y1,965,Sensory Ecologies: Theory and Praxis in Environmental Media Studies,0
+CIN440H1,966,Advanced Studies in Cinema,0
+CIN450H1,967,Advanced Study in Theory and Criticism,0
+CIN451H1,968,Advanced Study in Theory and Criticism,0
+CIN452H1,969,Advanced Study in Theory and Criticism,0
+CIN460H1,970,Advanced Studies in Cinema,0
+CIN461H1,971,Advanced Study in Cinema and Media Practice,0
+CIN470H1,972,Advanced Study in History and Nation,0
+CIN471H1,973,Advanced Study in History and Nation,0
+CIN472H1,974,Advanced Study in History and Nation,0
+CIN480H1,975,Advanced Studies in Cinema,0
+CIN490Y1,976,Independent Studies in Cinema,0
+CIN491H1,977,Independent Studies in Cinema,0
+CIN492H1,978,Independent Studies in Cinema,0
+CJS383H1,979,Jews and Power,0
+CLA303H1,980,The Ancient Novel,0
+CLA305H1,981,Theories of Myth,0
+CLA308H1,982,Religion in the Greek World,0
+CLA310H1,983,Religion in the Roman World,0
+CLA312H1,984,Persons and Passions,0
+CLA314H1,985,Slavery in the Ancient Mediterranean World,0
+CLA315H1,986,Insider-Outsiders: Being Greek in the Roman Empire,0
+CLA317H1,987,Greek and Roman Colonialism,0
+CLA319H1,988,Sexuality and Gender in Classical Literature,0
+CLA321H1,989,Sport and Festival,0
+CLA322H1,990,Classical Reception,0
+CLA323H1,991,Ancient Philosophy and Literature,0
+CLA336H1,992,Law in Ancient Greek and Roman Society,0
+CLA362H1,993,Early Greece,0
+CLA363H1,994,Archaic and Classical Greece,0
+CLA364H1,995,The Hellenistic World,0
+CLA367H1,996,The Roman Republic,0
+CLA368H1,997,Augustus and the Julio-Claudians,0
+CLA369H1,998,The Roman Empire,0
+CLA372H1,999,The Economic History of the Classical World,0
+CLA373H1,1000,The Environment in the Greco-Roman World,0
+CLA378H1,1001,Late Antiquity,0
+CLA382H1,1002,Tragedy,0
+CLA383H1,1003,Comedy,0
+CLA387H1,1004,Spectacle in the Roman World,0
+CLA388H1,1005,Classical Antiquity and the Cinema,0
+CLA389H1,1006,Classical Spaces: Sites and Monuments,0
+CLA392H1,1007,Topics in the study of Classical Culture and Society,0
+COG345H1,1008,Issues in Cognitive Science V: Cognitive Science and Society,0
+COG401H1,1009,Seminar in Cognitive Science,0
+COG402H1,1010,Seminar in Cognitive Science,0
+COG403H1,1011,Seminar in Cognitive Science,0
+COG404H1,1012,Seminar in Cognitive Science,0
+COG415H1,1013,Cognitive Science in Practice,0
+CRI322H1,1014,Inequality and Criminal Justice,0
+CRI335H1,1015,Policing,0
+CRI340H1,1016,Punishment: Theory and Practice,0
+CRI343H1,1017,Comparative Criminal Justice,0
+CRI350H1,1018,Understanding Criminological Research,0
+CRI364H1,1019,Indigenous Peoples & Criminal Justice,0
+CRI365H1,1020,Crime and Mind,0
+CRI370H1,1021,Youth Justice,0
+CRI372H1,1022,Regulating Citizenship,0
+CRI383H1,1023,"Immigration, Ethnicity and Crime",0
+CRI385H1,1024,Representing Crime and Authority,0
+CRI386H1,1025,Origins of Criminal Justice,0
+CRI387H1,1026,Environmental Justice and Green Criminology,0
+CRI390H1,1027,Topics in Criminology and Sociolegal Studies,0
+CRI391H1,1028,Topics in Criminology and Sociolegal Studies,0
+CRI392H1,1029,Topics in Criminology and Sociolegal Studies,0
+CRI393H1,1030,Topics in Criminology and Sociolegal Studies,0
+CRI394H1,1031,Topics in Criminology and Sociolegal Studies,0
+CRI395H1,1032,Independent Study,0
+CRI422H1,1033,Indigenous Law,0
+CRI423H1,1034,The Making and Unmaking of International Law,0
+CRI425H1,1035,The Prosecution Process,0
+CSB327H1,1036,Extracellular Matrix Dynamics and Associated Pathologies,0
+CSB334H1,1037,Methods and Analysis in Behavioral Neuroscience,0
+CSB345H1,1038,Introductory Biology of Sleep,0
+CSB346H1,1039,Neurobiology of Respiration,0
+CSB348H1,1040,Laboratory in Comparative Animal Physiology,0
+CSB353H1,1041,Plant-Microorganism Interactions and Plant Immunity,0
+CSB360H1,1042,Genetic Foundation of Molecular Biology,0
+CSB426H1,1043,Physiology of Stress and Reproduction,0
+CSB427H1,1044,Drosophila as a Model in Cancer Research,0
+CSB428H1,1045,Cytoskeletal Networks of the Cell,0
+CSB429H1,1046,Germ Cell Biology,0
+CSB430H1,1047,Neurogenesis,0
+CSB431H1,1048,Evolution and Development: Gastrulation,0
+CSB432H1,1049,Advanced Topics in Cellular Neurophysiology,0
+CSB434H1,1050,Advanced Methods in Systems Neuroscience,0
+CSB435H1,1051,Regulatory Networks and Systems in Molecular Biology,0
+CSB445H1,1052,Sleep Biology in Health and Disease,0
+CSB447H1,1053,Living Without Oxygen: Microbes to Mammals,0
+CSB450H1,1054,Proteomics in Systems Biology,0
+CSB451H1,1055,Seminar in Plant Cell Biology,0
+CSB452H1,1056,Molecular Interactions Between Plants and Microorganisms,0
+CSB453H1,1057,Topics in Cell and Developmental Biology: Biology of Adherens Junctions,0
+CSB454H1,1058,Pathogenic Effector Biology,0
+CSB457H1,1059,Post-transcriptional Gene Regulation,0
+CSB458H1,1060,Epigenetics,0
+CSB459H1,1061,Plant Molecular Biology and Biotechnology,0
+CSB460H1,1062,Plant Signal Transduction,0
+CSB471H1,1063,Foundational Discoveries in Genome Biology and Bioinformatics: AlphaFold2 and its implications,0
+CSB474H1,1064,Methods in Genomics and Proteomics,0
+CSB475H1,1065,Plant Metabolomics,0
+CSB483H1,1066,Seminar in Development,0
+CSB490H1,1067,Team-Based Learning: Current Topics in Cell and Molecular Biology,0
+CSB491H1,1068,Team-Based Research: Research in Cell and Molecular Biology,0
+CSB492H1,1069,Advanced Topics in Cell and Systems Biology,0
+CSC271H1,1070,Computational Principles and Methods for Data Science,0
+CSC302H1,1071,Engineering Large Software Systems,0
+CSC303H1,1072,Social and Information Networks,0
+CSC304H1,1073,Algorithmic Game Theory and Mechanism Design,0
+CSC308H1,1074,Technology Leadership,0
+CSC309H1,1075,Programming on the Web,0
+CSC310H1,1076,Information Theory,0
+CSC316H1,1077,Data Visualization: Foundations and Advanced Programming,0
+CSC364H1,1078,Foundations of Computer Security,0
+CSC367H1,1079,Parallel Programming,0
+CSC368H1,1080,Computer Architecture,0
+CSC374H1,1081,Introduction to Quantum Computing,0
+CSC385H1,1082,Microprocessor Systems,0
+CSC401H1,1083,Natural Language Computing,0
+CSC404H1,1084,Introduction to Video Game Design,0
+CSC410H1,1085,Software Testing and Verification,0
+CSC412H1,1086,Probabilistic Learning and Reasoning,0
+CSC413H1,1087,Neural Networks and Deep Learning,0
+CSC420H1,1088,Introduction to Image Understanding,0
+CSC428H1,1089,Human-Computer Interaction,0
+CSC436H1,1090,Numerical Algorithms,0
+CSC438H1,1091,Computability and Logic,0
+CSC443H1,1092,Database System Technology,0
+CSC448H1,1093,Formal Languages and Automata,0
+CSC457H1,1094,Principles of Computer Networks,0
+CSC458H1,1095,Computer Networking Systems,0
+CSC465H1,1096,Formal Methods in Software Design,0
+CSC466H1,1097,Numerical Methods for Optimization Problems,0
+CSC469H1,1098,Operating Systems Design and Implementation,0
+CSC473H1,1099,Advanced Algorithm Design,0
+CSC485H1,1100,Computational Linguistics,0
+CSC486H1,1101,Knowledge Representation and Reasoning,0
+CSC488H1,1102,Compilers and Interpreters,0
+CSE339H1,1103,Special Topics in Equity and Solidarity Studies,0
+CSE340H1,1104,Abolition in the Global Context: Theorizing Uprisings and Youth Activism against Policing and Prisons,0
+CSE342H1,1105,Theory and Praxis in Food Security,0
+CSE344H1,1106,"Body Matters: Oppression, Solidarity and Justice",0
+CSE345H1,1107,Equity and Activism in Education,0
+CSE346H1,1108,Community Organizing and Global Solidarity,0
+CSE347H1,1109,Critical Race and Anti-Racism Studies,0
+CSE348H1,1110,Special Topics in Equity Studies,0
+CSE441H1,1111,Advanced Topics in Equity Studies,0
+CSE445H1,1112,"Rethinking Palestine:  Colonialism, Revolution and Transnational Solidarity",0
+CSE449H1,1113,Contemporary Theories in Critical Disability Studies,0
+CTA200H1,1114,Computational Astrophysics,0
+CTA299H1,1115,Research Opportunity Program,0
+CTA299Y1,1116,Research Opportunity Program,0
+CTA495Y1,1117,Independent Topics in Astrophysics,0
+DTS390H1,1118,Independent Study,0
+DTS390Y1,1119,Independent Study,0
+DTS401H1,1120,Advanced Topics in Diaspora and Transnationalism,0
+DTS402H1,1121,Advanced Topics in Diaspora and Transnationalism,0
+DTS403H1,1122,Advanced Topics in Diaspora and Transnationalism,0
+DTS404H1,1123,Advanced Topics in Diaspora and Transnationalism,0
+DTS405H1,1124,Advanced Topics in Diaspora and Transnationalism,0
+DTS406H1,1125,Advanced Topics in Diaspora and Transnationalism,0
+DTS410H1,1126,Diasporic Foodways,0
+DTS411H1,1127,Transnational Justice,0
+DTS412H1,1128,The Diasporic Imagination,0
+DTS413H1,1129,Global Sexualities,0
+DTS414H1,1130,Money on the Move,0
+DTS415H1,1131,Diaspora at Home,0
+DTS416H1,1132,"Wars, Diaspora and Music",0
+DTS417H1,1133,9 to 5: A Transnational History of the Working Day,0
+DTS418H1,1134,Violence and Memory: Transnational Approaches,0
+DTS419H1,1135,History and Counterstories in the Black Mediterranean,0
+EAS307H1,1136,Traditional Chinese Political Philosophy,0
+EAS311H1,1137,A History of Japanese Monsters,0
+EAS313H1,1138,Precarious Island: Taiwan in the World,0
+EAS314H1,1139,Culture & World After Hiroshima & Nagasaki,0
+EAS315H1,1140,"The ""Yellow Peril"": Past & Present",0
+EAS328H1,1141,"Science, Technology and Society in Modern China",0
+EAS329H1,1142,Cross-Cultural History of Scents and Aromatics,0
+EAS335H1,1143,Introduction to Manchu Language and History,0
+EAS338H1,1144,Classical Daoism,0
+EAS340H1,1145,Chinese Society and Culture,0
+EAS343H1,1146,A History of Sushi,0
+EAS345Y1,1147,The Rise of Greater China: Issues & Topics,0
+EAS347H1,1148,Everyday Life in Modern Japan,0
+EAS348H1,1149,"Gift, Plunder, and Exchange: Japan and World History",0
+EAS349H1,1150,Soundscapes and Modern China,0
+EAS350H1,1151,Ideology and Japan,0
+EAS354H1,1152,"Body, Movement, Japan",0
+EAS355H1,1153,The Art and Politics of Video in Japan,0
+EAS357H1,1154,Mao's China and Beyond,0
+EAS361H1,1155,Zen Buddhism,0
+EAS364H1,1156,China's Cultural Revolution: History and Memory,0
+EAS370H1,1157,"Media, Cultural Citizenship, and the Korean Diaspora",0
+EAS372H1,1158,"The Postwar, Cold War and Divided Koreas",0
+EAS373H1,1159,"Revolutionaries, Rebels, and Dissent in Korea's Long 20th Century",0
+EAS374H1,1160,Modern Japan and the Colonial Question,0
+EAS375H1,1161,"Postwar Japan: Crisis, Apocalypse",0
+EAS378H1,1162,Urban Life in Early Modern Japan,0
+EAS380H1,1163,Writing Women in Premodern China,0
+EAS381H1,1164,Moral Agency in Chinese Thought,0
+EAS384H1,1165,Medieval Japan,0
+EAS386H1,1166,Culture of Nature in China,0
+EAS387H1,1167,Images and Ideas in Chinese Art,0
+EAS388H1,1168,Asian/North American Feminist Issues,0
+EAS389H1,1169,Dangerous Bodies: Crossings in Gender and Sexuality Studies,0
+EAS391H1,1170,Transnational East Asian Cinema,0
+EAS392H1,1171,East Asian Television,0
+EAS393H1,1172,Chinese Buddhism,0
+EAS394H1,1173,Film Culture in Contemporary China,0
+EAS395Y0,1174,Topics in East Asian Studies (Summer Abroad),0
+EAS396H1,1175,Special Topics in East Asian Studies,0
+EAS398H0,1176,Research Excursions,0
+EAS398Y0,1177,Research Excursions,0
+EAS401H1,1178,Modern Standard Chinese IVa,0
+EAS402H1,1179,Modern Standard Chinese IVb,0
+EAS407H1,1180,Textual Analysis of Classical Chinese Philosophy,0
+EAS412H1,1181,Technology and Material Cultures of Ancient China,0
+EAS418H1,1182,Chinese Art Theories,0
+EAS420H1,1183,"Travels, Travelers, and Travel Accounts in Asia",0
+EAS421H1,1184,History of the Chinese Book,0
+EAS422H1,1185,Border as Method: Rethinking Frontiers in Asia,0
+EAS427H1,1186,"The Kyoto School: Now, Then, and To Come",0
+EAS431H1,1187,Advanced Seminar in Japanese Cinema,0
+EAS432H1,1188,Korean Cultural Studies Seminar,0
+EAS433H1,1189,Chinese Cultural Studies Seminar: Land,0
+EAS434H1,1190,Independent Studies,0
+EAS435H1,1191,Independent Studies,0
+EAS436Y1,1192,Independent Studies,0
+EAS439H1,1193,"The Global Bildungsroman: Narratives of Development, Time, and Colonialism",0
+EAS444H1,1194,"The City, Body and Text in Modern Japanese Literature",0
+EAS445H1,1195,Fascism and Japan,0
+EAS446H1,1196,The Communist Hypothesis and Asia,0
+EAS447H1,1197,Sound Studies and Modern Japan,0
+EAS448H1,1198,"East Asian Studies Archive: Language, Number, Money",0
+EAS449H1,1199,"Future, Architecture, Japan",0
+EAS454H1,1200,Modern Chinese Historiography,0
+EAS455H1,1201,Classical Confucianism,0
+EAS456H1,1202,"Japan as seen by ?: Reference, Apparatus, Operation",0
+EAS457H1,1203,Modern Japanese Historiography,0
+EAS458H1,1204,Classical Chinese II,0
+EAS459Y1,1205,Rethinking the Cold War in East Asia,0
+EAS466H1,1206,Rethinking North Korean History,0
+EAS468H1,1207,Democratic Struggles in Korea,0
+EAS471H1,1208,Issues in the Political Economy of South Korea,0
+EAS473H1,1209,Modern Korean Historiography,0
+EAS474H1,1210,U.S. and Canada's Wars in Asia,0
+EAS476H1,1211,Social Protest in Modern East Asia,0
+EAS477H1,1212,Samurai Culture,0
+EAS479H1,1213,Ecocriticism,0
+EAS488H1,1214,"Fandom, Transmedia, and the Korean Wave",0
+EAS489H1,1215,Advanced Seminar in Asian Media Studies,0
+EAS496H1,1216,Advanced Topics in East Asian Studies,0
+ECO210H1,1217,Mathematical Methods for Economic Theory,0
+ECO225H1,1218,Big-Data Tools for Economists,0
+ECO250Y0,1219,Special Topics Abroad in Economics,0
+ECO306H1,1220,American Economic History,0
+ECO310H1,1221,Empirical Industrial Organization,0
+ECO313H1,1222,Environmental Economics and Policies,0
+ECO314H1,1223,Energy and the Environment,0
+ECO317H1,1224,Concepts of Fairness in Economics,0
+ECO320H1,1225,Economic Analysis of Law,0
+ECO321H1,1226,Canadian Economic History prior to 1850,0
+ECO322H1,1227,"Canadian Economic History, 1850-1960",0
+ECO324H1,1228,Economic Development,0
+ECO331H1,1229,Behavioural and Experimental Economics,0
+ECO332H1,1230,Economics of the Family,0
+ECO333H1,1231,Urban Economics,0
+ECO334H1,1232,The Political Economy of Media,0
+ECO336H1,1233,Public Economics,0
+ECO338H1,1234,Economics of Careers,0
+ECO339H1,1235,"Labour Economics: Employment, Wages and Public Policy",0
+ECO340H1,1236,Labour Economics: The Distribution of Earnings,0
+ECO341H1,1237,"The Economic History of the 20th Century: Trade, Migration, Money and Finance before 1945",0
+ECO342H1,1238,"Twentieth Century Economic History: Institutions, Growth and Inequality",0
+ECO349H1,1239,"Money, Banking and Financial Markets",0
+ECO350Y1,1240,Special Topics in Economics,0
+ECO351H1,1241,Special Topics in Economics,0
+ECO352H1,1242,Special Topics in Economics,0
+ECO353H1,1243,Special Topics in Economics with Data Analytics,0
+ECO354H1,1244,Special Topics in Economics with Data Analytics,0
+ECO357H1,1245,Sports Economics,0
+ECO359H1,1246,Financial Economics II: Corporate Finance,0
+ECO362H1,1247,Economic Growth,0
+ECO367H1,1248,The Economics of Inequality,0
+ECO368H1,1249,Economics of Conflict,0
+ECO369H1,1250,Health Economics,0
+ECO380H1,1251,"Markets, Competition, and Strategy",0
+ECO395H1,1252,Independent Study,0
+ECO401H1,1253,Topics in Economic Policy,0
+ECO402H1,1254,Topics in Health Economics,0
+ECO403H1,1255,Topics in Development Economics and Policy,0
+ECO404H1,1256,Topics in Managerial Economics,0
+ECO407H1,1257,Competing Views in Macroeconomic Theory and Policy,0
+ECO409H1,1258,"Topics in Money, Banking, and Finance",0
+ECO414H1,1259,Energy and Regulation,0
+ECO418H1,1260,Empirical Applications of Economic Theory,0
+ECO419H1,1261,International Macroeconomics,0
+ECO420Y1,1262,Special Topics in Economics,0
+ECO421H1,1263,Special Topics in Economics,0
+ECO422H1,1264,Special Topics in Economics,0
+ECO424H1,1265,Topics in Experimental Economics,0
+ECO425H1,1266,Business Cycles,0
+ECO426H1,1267,Market Design,0
+ECO427H1,1268,Economics of Information,0
+ECO428H1,1269,Classical Economic Thought,0
+ECO429H1,1270,Economic Thought after 1870,0
+ECO431H1,1271,Reading Course or Thesis,0
+ECO434H1,1272,Topics in Political Economy,0
+ECO435H1,1273,The Economics of Modern China,0
+ECO437H1,1274,Quantitative Macroeconomics,0
+ECO438H1,1275,Topics in Behavioural Economics,0
+ECO439H1,1276,Empirical Methods in Microeconomics,0
+ECO446H1,1277,Advanced Public Economics,0
+ECO451H1,1278,Macroeconomic Growth,0
+ECO452H1,1279,Monetary Theory and Policy Analysis,0
+ECO459H1,1280,Trade Policy,0
+ECO461H1,1281,The Economics of Financial Risk Management,0
+ECO462H1,1282,Financial Econometrics,0
+ECO464H1,1283,Empirical Financial Economics,0
+ECO465H1,1284,International Finance,0
+ECO466H1,1285,Empirical Macroeconomics and Policy,0
+ECO475H1,1286,Applied Econometrics II,0
+ECO480H1,1287,Special Topics in Economics with Data Analytics,0
+ECO481H1,1288,Special Topics in Economics with Data Analytics,0
+ECO482H1,1289,Machine Learning Applications in Macroeconomic Finance,0
+ECO483H1,1290,Health and Economic Inequality,0
+ECO484H1,1291,Climate Economics,0
+ECO489H1,1292,Big-Data Tools for Economists,0
+ECO499H1,1293,Honours Essay in Applied Microeconomics,0
+EEB314H1,1294,Modeling in Ecology and Evolution,0
+EEB320H1,1295,Dynamics of Ecosystem Processes,0
+EEB325H1,1296,Evolutionary Medicine,0
+EEB340H1,1297,Comparative Plant Morphology,0
+EEB390H1,1298,Vertebrate Paleontology: Major Transitions in Vertebrate History,0
+EEB428H1,1299,Global Change Ecology,0
+EEB434H1,1300,Marine Ecology,0
+EEB440H1,1301,Ecology and Evolution of Plant-Animal Interactions,0
+EEB455H1,1302,"Genes, Environment and Behaviour",0
+EEB458H1,1303,Evolutionary Quantitative Genetics,0
+EEB459H1,1304,Population Genetics,0
+EEB460H1,1305,Molecular Evolution and Genomics,0
+EEB462H1,1306,Phylogenetic Inference: Methods and Applications,0
+EEB463H1,1307,Computing Stochastic Models in Evolutionary Biology,0
+EEB465H1,1308,Advanced Topics in Biodiversity Science and Conservation Biology,0
+EEB466H1,1309,Approaches to the Study of Biodiversity,0
+ENV307H1,1310,Urban Sustainability,0
+ENV316H1,1311,Laboratory and Field Methods in Environmental Science,0
+ENV320H1,1312,National Environmental Policy,0
+ENV322H1,1313,International Environmental Policy,0
+ENV323H1,1314,Ontario Environmental Policy,0
+ENV330H1,1315,Waste Not: Faith-Based Environmentalism,0
+ENV333H1,1316,Ecological Worldviews,0
+ENV335H1,1317,Environmental Design,0
+ENV338H1,1318,Environmental Research Data and Decision-making,0
+ENV346H1,1319,Terrestrial Energy Systems,0
+ENV347H1,1320,The Power of Economic Ideas,0
+ENV421Y1,1321,Community Research for Social & Environmental Change,0
+ENV422H1,1322,Environmental Law,0
+ENV432H1,1323,Urban Ecology,0
+ENV441H1,1324,Planetary Health: Environmental Change and Human Health,0
+ENV450H1,1325,Climate Change and Environment Solutions,0
+ENV451H1,1326,Environmental Justice at a Time of Crisis,0
+ENV463H1,1327,Edible Campus,0
+ENV481H1,1328,Special Topics in the Environment,0
+ENV482H1,1329,Special Topics in the Environment,0
+ENV491Y1,1330,Independent Studies Project,0
+ENV492H1,1331,Independent Studies Project,0
+ENV493H1,1332,Independent Studies Project,0
+ESS311H1,1333,Aqueous Geochemistry,0
+ESS313H1,1334,Contaminants in the Environment and Geoethics,0
+ESS324H1,1335,Advanced Geological Field Methods,0
+ESS363H1,1336,Global Biogeochemical Cycles,0
+ESS423H1,1337,Mineral Deposits,0
+ESS424H1,1338,Metamorphic Petrology,0
+ESS431H1,1339,Basin Analysis,0
+ESS441H1,1340,Advanced Structural Geology,0
+ESS452H1,1341,Electrical and Electromagnetic Imaging,0
+ESS453H1,1342,Gravity and Magnetics,0
+ESS461H1,1343,Palaeoenvironmental Studies,0
+ESS464H1,1344,Biological Perspectives on Earth System Evolution,0
+EUR498H1,1345,Special Topics in European Affairs: European Union,0
+FRE210H1,1346,Introduction to Québec Literature and Culture,0
+FRE274H1,1347,Introduction to the Linguistic Analysis of French,0
+FRE379H1,1348,Sociolinguistics of Quebec and Canadian French,0
+FRE386H1,1349,French Semantics and Pragmatics,0
+FRE387H1,1350,French Morphology,0
+FRE410H1,1351,Advanced Topics in Quebec Literature,0
+FRE438H1,1352,Advanced Topics in Francophone Literatures,0
+FRE441H1,1353,Advanced Topics in French Literature,0
+FRE443H1,1354,Advanced Topics: Authors,0
+FRE446H1,1355,Advanced Studies in Literary Theory,0
+FRE471H1,1356,Medieval French Language,0
+FRE483H1,1357,Experimental Methods in French Linguistics,0
+FRE487H1,1358,Advanced Topics in Bilingualism and L2 acquisition,0
+FSL226H1,1359,Strategies for Autonomous Learning in French as a Second Language,0
+FSL312H1,1360,Writing French: the Language of the Media,0
+FSL314H1,1361,French for the Arts,0
+FSL415H1,1362,Business French,0
+FSL442H1,1363,Advanced Written French II,0
+FSL475H1,1364,Creative Writing in French,0
+GGR390H1,1365,Field Methods,0
+GGR416H1,1366,Environmental Impact Assessment,0
+GGR418H1,1367,Geographies of Extraction,0
+GGR424H1,1368,Transportation Geography and Planning,0
+GGR431H1,1369,Regional Dynamics,0
+HIS309H1,1370,Global Reformations,0
+HIS316H1,1371,Competing Colonialism in Northeast China The Harbin Experiment,0
+HIS324H1,1372,The Criminalization of Protest in Latin American History,0
+HIS326H1,1373,Topics in Asian Histories,0
+HIS339H1,1374,History of Modern Israel,0
+HIS341Y1,1375,Germany Among the Global Empires 1840-2010,0
+HIS358H1,1376,Canadian History in 100 Objects,0
+HIS361H1,1377,"The Holocaust, from 1942",0
+HIS363H1,1378,Dynamics of Gender in Canadian History,0
+HIS371H1,1379,Canadian Political History,0
+HIS374H1,1380,Mass Incarceration in the United States,0
+HIS382H1,1381,China from the Mongols to the Last Emperor,0
+HIS392H1,1382,Great Trials in History,0
+HIS397H1,1383,Political Violence and Human Rights in Latin America,0
+HIS401H1,1384,The Cold War through its Archives,0
+HIS407H1,1385,"Imperial Germany, 1871-1918",0
+HIS408H1,1386,Advanced Topics in Environmental History,0
+HIS413H1,1387,Slave Emancipation in the Atlantic World,0
+HIS414H1,1388,Down and Out in Medieval Europe,0
+HIS416H1,1389,Orientalism and Nationalism in Nineteenth-Century Germany,0
+HIS417H1,1390,"Sex Work History in North America, 1763 onwards",0
+HIS419H1,1391,"Canada By Treaty: Alliances, Title Transfers and Land Claims",0
+HIS422H1,1392,"Early Modern English Popular Culture, 1500-1800",0
+HIS424H1,1393,Violence in Medieval Society,0
+HIS427H1,1394,History and Historiography in the Golden Legend,0
+HIS428H1,1395,Medieval Institutes of Perfection,0
+HIS432H1,1396,Advanced Topics in Medieval History,0
+HIS433H1,1397,Polish Jews Since the Partition of Poland,0
+HIS434Y1,1398,Kievan Rus,0
+HIS435H1,1399,Themes in Toronto History,0
+HIS439H1,1400,Russia's Empire,0
+HIS443H1,1401,Space and Sense in the Early Modern World,0
+HIS444H1,1402,Advanced Topics in Jewish History,0
+HIS445H1,1403,Nationalism,0
+HIS451H1,1404,World War II in East Central Europe,0
+HIS459H1,1405,"Soviet History and Film, 1921-1946",0
+HIS460H1,1406,"Soviet History and Film, 1941-1991",0
+HIS461H1,1407,Poland in the 20th Century,0
+HIS466H1,1408,Advanced Topics in Canadian History,0
+HIS467H1,1409,"French Colonial Indochina: History, Cultures, Texts, Film",0
+HIS468H1,1410,"Commemorations and Public History in Canada, 1800-2000",0
+HIS469H1,1411,"Upper Canada:  Creating a Settler Society, 1790s-1860s",0
+HIS474H1,1412,Emancipate Yourselves from Mental Slavery? Historical Narratives of Caribbean Decolonization,0
+HIS479H1,1413,US Foreign Policy Since World War II,0
+HIS484H1,1414,The Car in North American History,0
+HIS485H1,1415,Advanced Topics in Asian Histories,0
+HIS488H1,1416,Advanced Topics in Latin American Histories,0
+HIS492H1,1417,Empire & Colonization in the French Atlantic World,0
+HIS493H1,1418,Humanity in War: The Modern Evolution of the Law of Armed Conflict,0
+HMB304H1,1419,Challenges of Antimicrobial Resistance in Human Biology,0
+HMB306H1,1420,Ethical Considerations in Emerging Technology,0
+HMB325H1,1421,Biostatistics and Data Science for Human Biology,0
+HMB385H1,1422,The Human Microbiome in Health & Disease,0
+HMB401H1,1423,Biomedical Advances & Technologies,0
+HMB402H1,1424,Topics in Translational Medicine,0
+HMB420H1,1425,Seminar in Neurobiology of Behaviour,0
+HMB421H1,1426,Seminar in Applied Genetics and Biotechnology,0
+HMB422H1,1427,Seminar in Health & Disease,0
+HMB423H1,1428,Non-Communicable Diseases: A Global Health Challenge,0
+HMB430H1,1429,Trends in Neuroscience,0
+HMB431H1,1430,Innovation in Genome Engineering and Translational Research,0
+HMB432H1,1431,Topics in Histology & Histopathology,0
+HMB433H1,1432,Topics in Global Health,0
+HMB434H1,1433,Complementary & Integrative Medicine,0
+HMB435H1,1434,Selected Topics in Molecular Cell Biology,0
+HMB437H1,1435,The Biology of the Human Metallome,0
+HMB440H1,1436,Dementia,0
+HMB441H1,1437,Genetics of Human Disease,0
+HMB442H1,1438,Brain Tumours: From Diagnosis to Treatment Effects,0
+HMB443H1,1439,Global Hidden Hunger,0
+HMB450H1,1440,Neurodevelopmental Diversity and Diseases,0
+HMB452H1,1441,Personalized Medicine,0
+HMB460H1,1442,Seminars in Neurobiology of Mental Health,0
+HMB462H1,1443,Topics in Epidemiology,0
+HMB470H1,1444,Exercise and Sports Medicine,0
+HMB471H1,1445,Performance Enhancement,0
+HMB472H1,1446,Exercise Physiology,0
+HMB473H1,1447,Exercise and Mental Health,0
+HMB474H1,1448,Dental Sciences,0
+HMB489H1,1449,Advanced Laboratory in Human Biology,0
+HMB490Y1,1450,Health in Community,0
+HPS440H1,1451,Topics in History of Medicine,0
+HPS444H1,1452,"Health, Medicine, and Society in the Mediterranean World",0
+HPS445H1,1453,"Slavery, Medicine, and Science",0
+IMM360H1,1454,Scientific Methods and Research in Immunology,0
+IMM385Y1,1455,Special Research Project in Immunology,0
+IMM428H1,1456,Molecular Immunology,0
+IMM429H1,1457,Developmental Immunology,0
+IMM430H1,1458,Clinical Immunology,0
+IMM431H1,1459,Immunotherapy,0
+IMM432H1,1460,Mechanisms of Autoimmune Diseases,0
+IMM433H1,1461,Neuroimmunology,0
+IMM435H1,1462,Practical Immunology,0
+INS241H1,1463,Indigenous Science: Philosophies and Methods,0
+INS242H1,1464,Ecological Interactions in Indigenous and Western Sciences,0
+INS261H1,1465,Contemporary Challenges Facing Indigenous Communities,0
+INS301Y1,1466,Indigenous Languages and Cultures,0
+INS302H1,1467,Indigenous Representation in the Mass Media and Society,0
+INS305H1,1468,"Worldviews, Oral Traditions, and Relationality",0
+INS306H1,1469,Indigenous Narrative Practices in Print and Media,0
+INS322H1,1470,Indigenous Narratives of Empowerment,0
+INS341H1,1471,North American Indigenous Theatre,0
+INS350H1,1472,Indigenous Health Systems,0
+INS352H1,1473,"Indigenous Leadership, Policy and Practices in Canada",0
+INS355H1,1474,Current Issues in Indigenous Health,0
+INS356H1,1475,"Indigeneity, Identity, Belonging",0
+INS371H1,1476,Topics in Indigenous Literatures,0
+INS372H1,1477,Special Topics in Indigenous Language,0
+INS380H1,1478,Special Topics in Indigenous Studies,0
+INS398H0,1479,Research Excursions,0
+INS398Y0,1480,Research Excursions,0
+INS402H1,1481,Traditional Indigenous Ecological Knowledge,0
+INS403H1,1482,Indigenous Peoples and the Urban Context,0
+INS406H1,1483,Indigenous Makers Studio,0
+INS410H1,1484,"Anishinaabewin Intellectual Traditions, Narrative and Culture",0
+INS411H1,1485,Advanced Anishinaabemowin,0
+INS420H1,1486,Learning through Mohawk Language Documentation,0
+INS460H1,1487,"Indigenous Theory, Research and Methods",0
+INS480H1,1488,Advanced Special Topics in Indigenous Studies,0
+INS491Y1,1489,Topics in International Indigenous Studies,0
+INS492H1,1490,Topics in International Indigenous Studies,0
+INS493H1,1491,Independent Experiential Studies,0
+INS494Y1,1492,Independent Experiential Studies,0
+INS495Y1,1493,Independent Research,0
+INS496H1,1494,Independent Research,0
+INS497H1,1495,Independent Research,0
+INS498Y1,1496,Independent Research,0
+IRE339H1,1497,Labour Markets and Public Policy,0
+IRE344H1,1498,Topics in Industrial Relations and Human Resources,0
+IRE345H1,1499,Topics in Industrial Relations and Human Resources,0
+IRE346H1,1500,HR Planning & Strategy,0
+IRE347H1,1501,Training & Development,0
+IRE348H1,1502,Recruitment & Selection,0
+IRE367H1,1503,Compensation,0
+IRE378H1,1504,Employment Health,0
+IRE431H1,1505,Canadian Labour Law & the Unionized Workplace,0
+IRE432Y0,1506,Advanced Topics in Industrial Relations and Human Resources (Abroad),0
+IRE444H1,1507,Seminar in Industrial Relations and Human Resources,0
+IRE494H1,1508,Advanced Topics in Industrial Relations and Human Resources,0
+IRW432Y1,1509,Entrepreneurship,0
+IRW446Y1,1510,Working as an Organizational Consultant,0
+IRW452Y1,1511,Capstone Research Project,0
+JAA377H1,1512,Black Radical Theory from the Global South: Anthropological Perspectives,0
+JAL328H1,1513,Writing Systems,0
+JAL401H1,1514,Field Linguistics,0
+JCL427H1,1515,Advanced Topics: The Hispanic Caribbean,0
+JEH455H1,1516,Current Issues in Environment and Health,0
+JFL484H1,1517,Computational Tools for Language Corpora,0
+JGE321H1,1518,Multicultural Perspectives on Environmental Management,0
+JGE331H1,1519,Resource and Environmental Theory,0
+JHA384H1,1520,"Japan in the World, Mid-16th to Mid-20th century",0
+JHA394H1,1521,The Asia Pacific War,0
+JHM307H1,1522,Islamic Legal History: Formation and Encounters,0
+JHN323H1,1523,Indigeneity in the Caribbean,0
+JHU473H1,1524,"Environmental Crises, Human Mobility, and Health",0
+JIG322H1,1525,"Indigenous Worlds, Worldviews and the Environment",0
+JIG440H1,1526,Indigenous Geographies,0
+JIH366H1,1527,"Indigenous Histories of the Great Lakes, 1815 to the Present",0
+JIH369H1,1528,Great Lakes Indigenous Histories to 1830,0
+JIH460H1,1529,Indigenous Histories of North America,0
+JLP471H1,1530,Advanced Psycholinguistics,0
+JLS472H1,1531,Child Language Disorders,0
+JLS473H1,1532,Adult Speech and Language Disorders,0
+JLS475H1,1533,Literacy and Reading Disorders,0
+JLS476H1,1534,Linguistics in the Workforce: Clinical Practice and Research,0
+JNS450H1,1535,Sexuality & Disability,0
+JPA376Y0,1536,Transforming Global Politics: Comparative and Chinese Perspectives,0
+JPE493H1,1537,Seismology,0
+JPF455H1,1538,Conceptualizing Cities in a Global Context,0
+JPF456H1,1539,Global Cities – Core Issues and Challenges,0
+JPH441H1,1540,Physical Science in Contemporary Society,0
+JPM300H1,1541,Research Readiness and Advancing Biomedical Discoveries,0
+JQR360H1,1542,"The Canadian Census: Populations, Migrations and Demographics",0
+JSC470H1,1543,Data Science III,0
+JSU325H1,1544,Queerly Canadian,0
+LAS310H1,1545,The Postcolonial Imaginary in Latin America,0
+LAS320H1,1546,Latin American Thought,0
+LAS401H1,1547,Latinos in Canada,0
+LAS410H1,1548,Independent Study,0
+LAS411Y1,1549,Independent Study,0
+LIN201H1,1550,Canadian English,0
+LIN302H1,1551,South American Indigenous Languages,0
+LIN303H1,1552,Central American Indigenous Languages,0
+LIN306H1,1553,Language Diversity and Language Universals,0
+LIN362H1,1554,Historical Linguistics,0
+LIN402H1,1555,Linguistic Typology and Constructed Languages,0
+LIN423H1,1556,Phonetic Analysis,0
+LIN429H1,1557,Research in Phonology,0
+LIN432H1,1558,Advanced Morphology,0
+LIN439H1,1559,Research in Syntax,0
+LIN441H1,1560,Advanced Semantics and Pragmatics,0
+LIN456H1,1561,Language Variation and Change: Theory and Analysis,0
+LIN481H1,1562,Introduction to Analysis and Argumentation,0
+LMP301H1,1563,Introduction to the Biochemistry of Human Disease,0
+LMP363H1,1564,Principles of Pathobiology,0
+LMP405Y1,1565,Project in Pathobiology,0
+LMP410H1,1566,Pathobiology of Neurodegenerative Disease,0
+LMP415H1,1567,Forensic Pathobiology,0
+LMP420H1,1568,Cancer Pathogenesis,0
+LMP430H1,1569,Metabolic Disorders,0
+LMP440H1,1570,Mechanisms in Host-Microbe Interactions,0
+LMP450H1,1571,Organogenesis in Health and Disease,0
+LMP460H1,1572,Pathobiology of the Cardiovascular System,0
+MAT245H1,1573,Mathematical Methods in Data Science,0
+MAT315H1,1574,Introduction to Number Theory,0
+MAT329Y1,1575,Concepts in Elementary Mathematics,0
+MAT332H1,1576,Introduction to Graph Theory,0
+MAT335H1,1577,"Chaos, Fractals and Dynamics",0
+MAT336H1,1578,Elements of Analysis,0
+MAT344H1,1579,Introduction to Combinatorics,0
+MAT401H1,1580,Polynomial Equations and Fields,0
+MAT402H1,1581,Classical Geometries,0
+MAT403H1,1582,Classical Geometries II,0
+MAT409H1,1583,Set Theory,0
+MAT415H1,1584,Algebraic Number Theory,0
+MAT417H1,1585,Analytic Number Theory,0
+MAT425H1,1586,Differential Topology,0
+MAT436H1,1587,Introduction to Linear Operators,0
+MAT437H1,1588,K-Theory and C* Algebras,0
+MAT445H1,1589,Representation Theory,0
+MAT448H1,1590,Introduction to Commutative Algebra and Algebraic Geometry,0
+MAT449H1,1591,Algebraic Curves,0
+MAT454H1,1592,Complex Analysis II,0
+MAT458H1,1593,Advanced Real Analysis II,0
+MAT461H1,1594,Hamiltonian Mechanics,0
+MAT464H1,1595,Riemannian Geometry,0
+MAT475H1,1596,Problem Solving Seminar,0
+MAT477H1,1597,Seminar in Mathematics,0
+MAT478H1,1598,Seminar in Mathematics,0
+MGY200H1,1599,An Introduction to Molecular Genetics and Microbiology,0
+MGY250H1,1600,Introduction to Medical Genetics,0
+MGY277H1,1601,Introduction to Medical Microbiology,0
+MGY360H1,1602,Whole-Genome Sequencing and Analysis Laboratory,0
+MGY420H1,1603,Regulation of Gene Expression,0
+MGY425H1,1604,Signal Transduction and Cell Cycle Regulation,0
+MGY440H1,1605,Virus-Host Interactions,0
+MGY460H1,1606,Genetic Analysis of Development,0
+MGY470H1,1607,Human and Molecular Genetics,0
+MGY480Y1,1608,Special Research Project,0
+MIJ485H1,1609,Vaccines and Immunity,0
+MUN220H1,1610,Economic Policy in the Industrialized World,0
+MUN221H1,1611,Microeconomics for Policy Analysis,0
+NFS301H1,1612,Nutrition Literacy: Sorting Science from Snake Oil,0
+NFS302H1,1613,"Nutrition, Athletics, Performance and Behaviour",0
+NFS311H1,1614,Advanced Clinical Nutrition,0
+NFS400H1,1615,Functional Foods and Nutraceuticals in Human Nutrition,0
+NFS481H1,1616,Advanced Food Science,0
+NFS482H1,1617,Food Systems Management,0
+NFS484H1,1618,Advanced Nutrition,0
+NFS485H1,1619,"Diet, Microbiome & Health",0
+NFS486H1,1620,Obesity: Metabolic and Clinical Aspects,0
+NFS487H1,1621,Nutrigenomics and Personalized Nutrition,0
+NFS488H1,1622,Nutritional Toxicology,0
+NFS489H1,1623,Nutritional Neurosciences,0
+NFS490H1,1624,International and Community Nutrition,0
+NMC349H1,1625,Climate and Collapse in the Ancient Near East,0
+NMC366H1,1626,Archaeology of Mesopotamia I: Rise of Civilization,0
+NMC369H1,1627,Archaeology of Mesopotamia II: States and Empires,0
+NMC458H1,1628,Minecrafting the Ancient Household: Archaeology of Daily Life,0
+NMC459H1,1629,Advanced Data Science Applications in Archaeology,0
+NMC461H1,1630,The History and Archaeology of the Horn of Africa and South Arabia,0
+NMC463H1,1631,Warfare: The Archaeology of Conflict in the Ancient Near East,0
+NMC466H1,1632,Near Eastern Ceramics,0
+NMC467H1,1633,Seminar in Egyptian Archaeology I,0
+NMC468H1,1634,Seminar in Egyptian Archaeology II,0
+NMC470H1,1635,Polarized-light Microscopy in Archaeology II: Applications,0
+PCL345H1,1636,Experimental Approaches in Drug Discovery,0
+PCL376H1,1637,Experimental Design and Data Analysis for Pharmacology and Toxicology,0
+PCL386H1,1638,Pharmacology of Cancer Signaling,0
+PCL389H1,1639,Understanding the Role of Pharmacology and Toxicology in Society,0
+PCL402H1,1640,Pharmacology and Toxicology in Drug Development,0
+PCL469H1,1641,Systems Pharmacology I,0
+PCL470H1,1642,Systems Pharmacology II,0
+PCL477H1,1643,The DNA Damage Response in Pharmacology and Toxicology,0
+PCL483H1,1644,Interdisciplinary and Applied Toxicology,0
+PCL484H1,1645,Seminars in Pharmacokinetics and Toxicokinetics,0
+PCL490H1,1646,Advanced Topics in Pharmacology and Toxicology,0
+PCL497H1,1647,Advanced Research in Pharmacology or Biomedical Toxicology,0
+PCL498Y1,1648,Advanced Research in Pharmacology or Biomedical Toxicology,0
+PHC300H1,1649,Molecular Pharmacology 1,0
+PHC331H1,1650,Establishing the Bioequivalence of Pharmaceutical Products,0
+PHC401H1,1651,Drug Transport across Biological Membranes,0
+PHC420H1,1652,Application of Medicinal Chemistry to Pharmacology,0
+PHC432H1,1653,Nanomedicines in Oncology,0
+PHC435H1,1654,Pharmaceutical Data Acquisition and Analysis,0
+PHC462H1,1655,Clinical Drug Development,0
+PHL329H1,1656,Topics in 20th Century Continental Philosophy,0
+PHL330H1,1657,Contemporary Continental Philosophy,0
+PHL358H1,1658,Philosophy of Psychiatry,0
+PHL369H1,1659,"Philosophy of Race, Gender, and Capitalism",0
+PHL400H1,1660,Seminar in Ancient/Medieval Philosophy,0
+PHL401H1,1661,Seminar in the History of Philosophy,0
+PHL402H1,1662,Seminar in Early Modern Philosophy,0
+PHL403H1,1663,Seminar in 19th-Century Philosophy,0
+PHL404H1,1664,Seminar in Epistemology,0
+PHL405H1,1665,Seminar in Philosophy of Mind,0
+PHL406H1,1666,Seminar in Metaphysics,0
+PHL407H1,1667,Seminar in Ethics,0
+PHL410H1,1668,Seminar in Continental Philosophy,0
+PHL411H1,1669,Seminar in Analytic Philosophy,0
+PHL412H1,1670,Seminar in Political Philosophy,0
+PHL413H1,1671,Seminar in Applied Ethics,0
+PHL416H1,1672,Seminar in Philosophy of Law,0
+PHL446H1,1673,Seminar in Decision Theory,0
+PHL447H1,1674,Seminar in Philosophical Logic,0
+PHL451H1,1675,Seminar in Philosophy of Language,0
+PHL471H1,1676,Advanced Topics in Greek Philosophy,0
+PHL472H1,1677,Advanced Topics in Medieval Philosophy,0
+PHL473H1,1678,Advanced Topics in Modern Philosophy,0
+PHL475H1,1679,Advanced Topics in Moral Philosophy,0
+PHL476H1,1680,Advanced Topics in Epistemology,0
+PHL477H1,1681,Advanced Topics in Metaphysics,0
+PHL479H1,1682,Advanced Topics in Philosophy of Mind,0
+PHL483H1,1683,Advanced Topics in Social and Political Philosophy,0
+PHL484H1,1684,Advanced Topics in the Philosophy of Law,0
+PHS305H1,1685,"Perspectives in Health, Gender, Ethnicity and Race",0
+PHS306H1,1686,"Health, Nutrition and Food Security",0
+PHS308H1,1687,Aging and Health,0
+PHS310H1,1688,Critical Health Policy,0
+PHS330H1,1689,Population Health,0
+PHS373H1,1690,Epidemiology,0
+PHS400Y1,1691,Public Health Practicum,0
+PHS405H1,1692,Global Migration and Health,0
+PHS410H1,1693,Case Studies in Health Policy,0
+PHS411H1,1694,Political Economy of Health,0
+PHS432H1,1695,Public Health Policy Engagement and Action,0
+PHS440H1,1696,Health & Pharmaceuticals,0
+PHS464H1,1697,The Nature of Global Health,0
+PHY198H1,1698,Physics at the Cutting Edge,0
+PHY265H1,1699,Quantum Information,0
+PHY359H1,1700,Understanding Neural Networks using Physics,0
+PHY392H1,1701,Physics of Climate,0
+PHY429H1,1702,Advanced Practical Physics III,0
+PHY431H1,1703,Topics in Biological Physics,0
+PHY452H1,1704,Statistical Mechanics,0
+PHY454H1,1705,Continuum Mechanics,0
+PHY460H1,1706,Nonlinear Physics,0
+PHY484H1,1707,Relativity Theory II,0
+PHY485H1,1708,Laser Physics,0
+PHY487H1,1709,Condensed Matter Physics,0
+PHY489H1,1710,Introduction to High Energy Physics,0
+PHY491H1,1711,Current Interpretations of Quantum Mechanics,0
+PHY492H1,1712,Advanced Atmospheric Physics,0
+POL303H1,1713,Women in Western Political Thought,0
+POL304H1,1714,Topics in Methods,0
+POL312H1,1715,Canadian Foreign Policy,0
+POL314H1,1716,Public Opinion and Voting,0
+POL319H1,1717,Elections and Voting,0
+POL320H1,1718,Modern Political Thought:  Freedom and Equality,0
+POL321H1,1719,Modern Political Thought:  Progress Through History,0
+POL326H1,1720,The Politics of U.S. Foreign Policy,0
+POL327H1,1721,U.S. Foreign Policy in a Complex World,0
+POL328H1,1722,Politics and Government in South Asia,0
+POL329H1,1723,Experiences of Conflict,0
+POL332H1,1724,Using Data to Understand Politics and Society,0
+POL333H1,1725,Global Politics and Global Political Thought,0
+POL334H1,1726,Ontario and Quebec Politics,0
+POL336H1,1727,Topics in Provincial Politics,0
+POL337H1,1728,The Canadian Constitution,0
+POL340H1,1729,International Law: Foundations,0
+POL341H1,1730,International Law: Operation of the International Legal Order,0
+POL342H1,1731,Topics in Methods I,0
+POL344H1,1732,Social Movements in Canada,0
+POL348H1,1733,Privilege and Race in Global Perspective,0
+POL356H1,1734,Canadian Political Parties and Elections,0
+POL357H1,1735,Topics in South Asian Politics,0
+POL363H1,1736,Canadian Political Development,0
+POL365H1,1737,Political Representation,0
+POL380H1,1738,Topics in International Politics,0
+POL381H1,1739,Topics in Political Theory,0
+POL382H1,1740,Topics in Canadian Politics,0
+POL402H1,1741,Problems in the Political Thought of the Socratic School,0
+POL405H1,1742,The Military Instrument of Foreign Policy: Concepts and Approaches,0
+POL412H1,1743,Human Rights and International Relations,0
+POL413H1,1744,Global Environmental Politics,0
+POL414H1,1745,Experiments in Political Science: Foundation,0
+POL416H1,1746,Civil War and Counterinsurgency,0
+POL417H1,1747,Politics of North-South Relations,0
+POL418H1,1748,Human Security and Intra-state Conflicts in the Global South,0
+POL421H1,1749,Maimonides and His Modern Interpreters,0
+POL425H1,1750,State and Development in Historical Perspective,0
+POL428H1,1751,Federalism and Diversity in Canada (and Beyond),0
+POL432H1,1752,Feminist Political Thought,0
+POL439H1,1753,The Canadian Welfare State in Comparative Perspective,0
+POL440H1,1754,Topics in Methods II,0
+POL441H1,1755,Topics in Asian Politics,0
+POL442H1,1756,Topics in Latin American Politics,0
+POL445H1,1757,Politics of Growth in Developing Countries,0
+POL447H1,1758,Political Economy of Development,0
+POL456H1,1759,Global Summit Governance and Diplomacy,0
+POL459H1,1760,Military Instruments and Foreign Policy,0
+POL466H1,1761,Topics in International Politics III,0
+POL467H1,1762,The Politics of Immigration and Multiculturalism in Canada,0
+POL469H1,1763,Ethics and International Relations,0
+POL474H1,1764,Politics and Policy Analysis,0
+POL476H1,1765,Topics in Public Policy,0
+POL477H1,1766,Advanced Topics in International Political Economy,0
+POL478H1,1767,Topics in Methods,0
+POL479H1,1768,Topics in Middle East Politics,0
+POL480H1,1769,Studies in Comparative Political Theory,0
+POL483H1,1770,Data Visualization for Political Science,0
+POL484H1,1771,Topics in Political Thought I,0
+POL485H1,1772,Topics in Political Thought II,0
+POL486H1,1773,Topics in International Politics I,0
+POL487H1,1774,Topics in International Politics II,0
+POL488H1,1775,Topics in African Politics I,0
+POL489H1,1776,Topics in African Politics II,0
+PRT323H1,1777,Business Portuguese,0
+PRT342H1,1778,History of Portuguese Language,0
+PRT350H1,1779,Portuguese Language and Society,0
+PRT356H1,1780,Topics in Portuguese Linguistics,0
+PRT358H1,1781,Topics in Portuguese Studies,0
+PRT364H1,1782,Portuguese Language in the World,0
+PRT458H1,1783,The Lusophone Short Story,0
+PRT470H1,1784,Acquisition of Portuguese as a Second Language,0
+PSL378H1,1785,Field Physiology: Marine Mammal Autopsy,0
+PSL379H0,1786,Comparative Marine Mammal Physiology in the Field,0
+PSL404H1,1787,Regenerative Medicine,0
+PSL424H1,1788,Cellular and Molecular Basis of Endocrine Disorders,0
+PSL425H1,1789,Integrative Metabolism and its Endocrine Regulation,0
+PSL432H1,1790,Theoretical Physiology,0
+PSL442H1,1791,Systems Neuroscience II: Sensory and Motor,0
+PSL445H1,1792,Neuroscience: Cellular and Molecular,0
+PSL446H1,1793,Neural Disorders,0
+PSL450H1,1794,Mechanisms of Neural and Endocrinal Secretion,0
+PSL452H1,1795,Membrane Physiology,0
+PSL462H1,1796,Molecular Aspects of Cardiovascular Function,0
+PSL470H1,1797,Cardiovascular Physiology,0
+PSL472H1,1798,Sleep Physiology and Chronobiology,0
+PSL480H1,1799,Diving Physiology of Marine Mammals,0
+PSL496Y1,1800,Translational Physiology Research Project,0
+PSL497H1,1801,Translational Physiology Research Project,0
+PSL498Y1,1802,Project in Physiology,0
+PSL499H1,1803,Project in Physiology,0
+PSY204H1,1804,Psychology Careers and Applications,0
+PSY205H1,1805,Psychological Strategies for Learning and Living Well,0
+PSY304Y1,1806,Group Research Project,0
+PSY305H1,1807,The Treatment of Psychological Data,0
+PSY307H1,1808,Special Topics in Psychology,0
+PSY308H1,1809,Special Topics in Psychology,0
+PSY311H1,1810,Social Development,0
+PSY312H1,1811,Cognitive Development,0
+PSY313H1,1812,Psychology of Aging,0
+PSY316H1,1813,Perceptual Development,0
+PSY323H1,1814,Sex Roles and Behaviour,0
+PSY324H1,1815,The Psychology of Good and Evil,0
+PSY326H1,1816,Social Cognition,0
+PSY328H1,1817,Psychology and the Law,0
+PSY330H1,1818,Psychological Measurement,0
+PSY331H1,1819,Social Psychology of Emotion,0
+PSY332H1,1820,Organizational Behaviour,0
+PSY337H1,1821,Advanced Personality Psychology,0
+PSY341H1,1822,Psychopathologies of Childhood,0
+PSY342H1,1823,Cognition and Psychopathology,0
+PSY343H1,1824,Theories of Psychopathology and Psychotherapy,0
+PSY360H1,1825,Associative Learning,0
+PSY371H1,1826,Higher Cognitive Processes,0
+PSY372H1,1827,Human Memory,0
+PSY378H1,1828,Engineering Psychology,0
+PSY380H1,1829,Vision Science,0
+PSY390H1,1830,Behavioural Genetics,0
+PSY395H1,1831,Neuroethics,0
+PSY396H1,1832,Neurochemical Basis of Behaviour,0
+PSY397H1,1833,Biological Rhythms,0
+PSY400Y1,1834,Research Specialization: Thesis,0
+PSY407H1,1835,Special Topics in Psychology,0
+PSY408H1,1836,Special Topics in Psychology,0
+PSY409H1,1837,Research Specialization: Theoretical Foundations,0
+PSY410H1,1838,Developmental Psychology Seminar,0
+PSY414H1,1839,Moral Development,0
+PSY417H1,1840,Aging and Social Cognition,0
+PSY420H1,1841,Social Psychology Seminar,0
+PSY421H1,1842,Person Perception,0
+PSY422H1,1843,Community Psychology & Advocacy,0
+PSY424H1,1844,Social Psychology of Interpersonal Relationships,0
+PSY425H1,1845,Self and Identity,0
+PSY426H1,1846,Motivational Theories in Social Psychology,0
+PSY427H1,1847,Media Psychology,0
+PSY428H1,1848,Critical Psychology,0
+PSY430H1,1849,Personality Seminar,0
+PSY440H1,1850,Seminar in Psychopathology and Clinical Science,0
+PSY455H1,1851,Psychological Research Now and Then,0
+PSY460H1,1852,Seminar in Learning,0
+PSY470H1,1853,Seminar in Human Memory,0
+PSY471H1,1854,Seminar in Cognition,0
+PSY473H1,1855,Social Cognitive Neuroscience,0
+PSY474H1,1856,Computation in Psychology,0
+PSY475H1,1857,Attention and Performance,0
+PSY480H1,1858,Seminar in Perception,0
+PSY490H1,1859,Seminar in Behavioural Neuroscience,0
+PSY492H1,1860,Neurobiology of Learning and Memory,0
+PSY493H1,1861,Cognitive Neuroscience,0
+PSY494H1,1862,Physiology and Psychology of Emotion,0
+PSY495H1,1863,Sex and the Brain,0
+PSY496H1,1864,Cognitive Dysfunction in Neurological Disorders,0
+PSY497H1,1865,Seminar in Biological Timing,0
+RLG441H1,1866,Words and Worship in Christian Cultures,0
+RLG447H1,1867,Magic and Miracle in Early Christianity,0
+RLG449H1,1868,The Sources of the Gospels,0
+RLG451H1,1869,The Parables of Jesus,0
+RLG452H1,1870,The Death of Jesus,0
+RLG454H1,1871,Social History of the Jesus Movement,0
+RSM321H1,1872,Advanced Financial Accounting Topics,0
+RSM326H1,1873,Data Analytics with Financial Accounting Information,0
+RSM328H1,1874,Financial Distress and Insolvency,0
+RSM329H1,1875,Accounting for Finance Professionals,0
+RSM336H1,1876,Investments,0
+RSM338H1,1877,Applications of Machine Learning in Finance,0
+RSM341H1,1878,Model-Based Decision Making,0
+RSM351H1,1879,Data Based Decision Making,0
+RSM352H1,1880,Marketing Research,0
+RSM355H1,1881,Managing Customer Value,0
+RSM356H1,1882,One To One Marketing,0
+RSM358H1,1883,Foundations of AI for Management,0
+RSM359H1,1884,Creative Thinking and Business Problem Solving,0
+RSM361H1,1885,Human Resource Management,0
+RSM370H1,1886,Supply Chain Management,0
+RSM371H1,1887,Data and Information Management for Business Analytics,0
+RSM384H1,1888,Sports Analytics,0
+RSM393H1,1889,Strategic Case Analysis,0
+RSM420H1,1890,Advanced IT Audit and Data Analytics,0
+RSM422H1,1891,Management Control,0
+RSM424H1,1892,Canadian Income Taxation II,0
+RSM426H1,1893,"Critical Thinking, Analysis and Decision Making",0
+RSM429H1,1894,Financial Statement Analysis and Valuation,0
+RSM430H1,1895,Fixed Income Securities,0
+RSM432H1,1896,Risk Management for Financial Managers,0
+RSM434H1,1897,Financial Trading Strategies,0
+RSM435H1,1898,Futures and Options Markets,0
+RSM436H1,1899,Sustainable Finance,0
+RSM437H1,1900,International Finance,0
+RSM438H1,1901,Mergers and Acquisitions,0
+RSM439H1,1902,Private Equity and Entrepreneurial Finance,0
+RSM454H1,1903,Sales and Distribution Strategy,0
+RSM455H1,1904,Pricing,0
+RSM456H1,1905,Big Data and Marketing Analytics,0
+RSM457H1,1906,Strategic Marketing Communication,0
+RSM458H1,1907,Branding Strategy,0
+RSM459H1,1908,Business Design,0
+RSM461H1,1909,Managerial Negotiations,0
+RSM462H1,1910,Managing People in the Context of Globalization,0
+RSM463H1,1911,The Socially Intelligent Manager,0
+RSM464H1,1912,Organization Theory and Its Applications,0
+RSM465H1,1913,Understanding Motivation and Incentives: Theory and Practice,0
+RSM470H1,1914,Management Science Modeling with Spreadsheets,0
+RSM480H1,1915,Business in a Global Economy,0
+RSM481H1,1916,Outsourcing and the Organization of Firms,0
+RSM482H1,1917,Game Theory for Business Strategy,0
+RSM483H1,1918,Real Estate Markets,0
+RSM484H1,1919,Real Estate Finance and Investment,0
+RSM490H1,1920,International Strategy,0
+RSM492H1,1921,Cooperative Strategy,0
+RSM493H1,1922,Entrepreneurship,0
+RSM494H1,1923,Technology Strategy,0
+RSM495H1,1924,Management Consulting,0
+RSM496H1,1925,Catastrophic Failure in Organizations,0
+RSM499H1,1926,Corporation 360,0
+SDS490Y1,1927,Engaging Our Communities,0
+SOC205H1,1928,Urban Sociology,0
+SOC207H1,1929,Sociology of Work & Occupations,0
+SOC208H1,1930,Introduction to Social Policy,0
+SOC209H1,1931,Sexuality and Modernity,0
+SOC210H1,1932,Sociology of Race and Ethnicity,0
+SOC214H1,1933,Sociology of the Family,0
+SOC215H1,1934,Sociology of Organizations,0
+SOC220H1,1935,Social Stratification,0
+SOC225H1,1936,Canadian Society,0
+SOC230H1,1937,Sociology of Education,0
+SOC240H1,1938,Sociology of Law,0
+SOC243H1,1939,Sociology of Health and Illness,0
+SOC246H1,1940,Sociology of Aging,0
+SOC249H1,1941,Sociology of Migration,0
+SOC250H1,1942,Sociology of Religion,0
+SOC256H1,1943,Lives and Societies,0
+SOC260H1,1944,Introduction to Political Sociology,0
+SOC265H1,1945,Gender and Society,0
+SOC270H1,1946,Introduction to Social Networks,0
+SOC275H1,1947,Sociology of Sports,0
+SOC280H1,1948,Sociology of Culture,0
+SOC282H1,1949,Introduction to Social Problems,0
+SOC293H1,1950,New Topics in Sociology,0
+SOC294H1,1951,New Topics in Sociology,0
+SOC295H1,1952,New Topics in Sociology,0
+SOC296H1,1953,New Topics in Sociology,0
+SOC297H1,1954,New Topics in Sociology,0
+SOC298H1,1955,New Topics in Sociology,0
+SOC317H1,1956,Urban Policy,0
+SOC318H1,1957,Theories of Stratification,0
+SOC327H1,1958,Cultural Politics of Sports,0
+SOC332H1,1959,Lives in Canada,0
+SOC335H1,1960,Urban Health,0
+SOC338H1,1961,Immigrants in Toronto,0
+SOC340H1,1962,Comparative Political Sociology,0
+SOC341H1,1963,Sociology of Gun Violence,0
+SOC343H1,1964,Analyzing and Interpreting Evidence in Sociology,0
+SOC344H1,1965,The Qualify of Working Life,0
+SOC345H1,1966,Global Inequality,0
+SOC348H1,1967,Culture and Inequality,0
+SOC350H1,1968,New Topics in Sociology,0
+SOC351H1,1969,New Topics in Sociology,0
+SOC352H1,1970,New Topics in Sociology,0
+SOC353H1,1971,New Topics in Sociology,0
+SOC354H1,1972,New Topics in Sociology,0
+SPA221H1,1973,Spanish Pronunciation,0
+SPA323H1,1974,Business Spanish,0
+SPA324H1,1975,Spanish Bilingualism,0
+SPA326H1,1976,Latin American Varieties of Spanish Through the Media,0
+SPA330Y0,1977,Spanish and the Health Sciences,0
+SPA341H1,1978,Modernist Movements in Spain,0
+SPA344H1,1979,The Spanish Sensorium,0
+SPA345H1,1980,Spanish Cinema,0
+SPA348H1,1981,Galdos and the Realist Novel,0
+SPA350H1,1982,Medieval Spain Portrayed Through Visual Arts,0
+SPA354H1,1983,Parody and Comedy in Early Modern Spanish Literature,0
+SPA368H1,1984,Spanish and the Empire: Migration in Language and Literature,0
+SPA377H1,1985,Central American Literature: Narratives of War,0
+SPA381H1,1986,"Nation, Identity and Modernity in Spanish-America",0
+SPA382H1,1987,"Spanish American Women in Art, Film, and Literature",0
+SPA383H1,1988,Disability and Embodiment in Spanish American Cultures,0
+SPA384H1,1989,Avant-Garde Movements in Spanish America,0
+SPA385H1,1990,Literature and Social Change in Spanish America,0
+SPA386H1,1991,Literary Landscapes of the Mexican Revolution,0
+SPA387H1,1992,Latin American Performative Expression,0
+SPA422H1,1993,Sociolinguistics of Spanish,0
+SPA423H1,1994,Spanish Phonology,0
+SPA424H1,1995,Experimental Approaches to Hispanic and Lusophone Linguistics,0
+SPA425H1,1996,History of the Spanish Language,0
+SPA427H1,1997,Spanish Language Teaching as Reflective Practice,0
+SPA439H1,1998,Topics in Spanish Studies,0
+SPA454H1,1999,Cervantes: Don Quixote,0
+SPA489H1,2000,Latin American Transculturations,0
+STA272H1,2001,Statistical Models for Data Science,0
+STA313H1,2002,Data Visualization,0
+STA365H1,2003,Applied Bayesian Statistics,0
+STA410H1,2004,Statistical Computation,0
+STA414H1,2005,Statistical Methods for Machine Learning II,0
+STA422H1,2006,Theory of Statistical Inference,0
+STA437H1,2007,Methods for Multivariate Data,0
+STA442H1,2008,Methods of Applied Statistics,0
+STA447H1,2009,Stochastic Processes,0
+STA453H1,2010,Mathematical Statistics II,0
+STA457H1,2011,Time Series Analysis,0
+STA465H1,2012,Spatial Data Analysis,0
+STA480H1,2013,Fundamentals of Statistical Genetics,0
+STA490Y1,2014,"Statistical Consultation, Communication, and Collaboration",0
+URB334H1,2015,Urban Field Course,0
+URB430H1,2016,Advanced Topics in Urban Studies II,0
+URB434Y1,2017,Independent Research in Urban Studies,0
+URB435H1,2018,Independent Research in Urban Studies,0
+URB436H1,2019,Independent Research in Urban Studies,0
+URB438H1,2020,Advanced Urban Research Project,0

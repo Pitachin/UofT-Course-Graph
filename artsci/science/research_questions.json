@@ -1,0 +1,289 @@
+{
+  "subjects": {
+    "MAT": {
+      "courses": 63.0,
+      "in_degree": 2.0,
+      "out_degree": 18.0,
+      "pagerank_paper": 27.012064638536398,
+      "betweenness": 103.52738095238092,
+      "rank_out_degree": 1.0,
+      "rank_pagerank_paper": 1.0,
+      "rank_betweenness": 10.0,
+      "reach_lcc": {
+        "source_courses": 63,
+        "reachable_other_courses": 263,
+        "reachable_other_subjects": 27,
+        "pct_of_non_origin_courses": 40.152671755725194
+      },
+      "reach_full": {
+        "source_courses": 90,
+        "reachable_other_courses": 263,
+        "reachable_other_subjects": 27,
+        "pct_of_non_origin_courses": 25.809617271835133
+      },
+      "top_betweenness_course": "MAT237Y1",
+      "top_betweenness": 476.16873244554483,
+      "subjects_requiring_input": [
+        "ACT",
+        "APM",
+        "AST",
+        "CHM",
+        "COG",
+        "CSB",
+        "CSC",
+        "CTA",
+        "ECO",
+        "EEB",
+        "ENV",
+        "ESS",
+        "JPE",
+        "JSC",
+        "PHC",
+        "PHY",
+        "PSL",
+        "STA"
+      ]
+    },
+    "CSC": {
+      "courses": 59.0,
+      "in_degree": 4.0,
+      "out_degree": 9.0,
+      "pagerank_paper": 18.99997218321051,
+      "betweenness": 139.31349206349205,
+      "rank_out_degree": 8.0,
+      "rank_pagerank_paper": 3.0,
+      "rank_betweenness": 6.0,
+      "reach_lcc": {
+        "source_courses": 59,
+        "reachable_other_courses": 106,
+        "reachable_other_subjects": 16,
+        "pct_of_non_origin_courses": 16.08497723823976
+      },
+      "reach_full": {
+        "source_courses": 80,
+        "reachable_other_courses": 106,
+        "reachable_other_subjects": 16,
+        "pct_of_non_origin_courses": 10.301263362487852
+      },
+      "top_betweenness_course": "CSC263H1",
+      "top_betweenness": 302.5111111111111,
+      "subjects_requiring_input": [
+        "BCB",
+        "COG",
+        "ECO",
+        "EEB",
+        "JFL",
+        "JSC",
+        "MAT",
+        "RSM",
+        "STA"
+      ]
+    },
+    "STA": {
+      "courses": 33.0,
+      "in_degree": 9.0,
+      "out_degree": 16.0,
+      "pagerank_paper": 19.41268312659963,
+      "betweenness": 273.03055555555557,
+      "rank_out_degree": 2.0,
+      "rank_pagerank_paper": 2.0,
+      "rank_betweenness": 3.0,
+      "reach_lcc": {
+        "source_courses": 33,
+        "reachable_other_courses": 119,
+        "reachable_other_subjects": 21,
+        "pct_of_non_origin_courses": 17.37226277372263
+      },
+      "reach_full": {
+        "source_courses": 51,
+        "reachable_other_courses": 119,
+        "reachable_other_subjects": 21,
+        "pct_of_non_origin_courses": 11.247637051039698
+      },
+      "top_betweenness_course": "STA255H1",
+      "top_betweenness": 649.5952125488889,
+      "subjects_requiring_input": [
+        "ACT",
+        "APM",
+        "ARH",
+        "CSC",
+        "ECO",
+        "EEB",
+        "ENV",
+        "HMB",
+        "IMM",
+        "JSC",
+        "MGY",
+        "NFS",
+        "PCL",
+        "PHS",
+        "PSY",
+        "RSM"
+      ]
+    }
+  },
+  "math_plus_apm_reach_lcc": {
+    "source_courses": 74,
+    "reachable_other_courses": 252,
+    "reachable_other_subjects": 26,
+    "pct_of_non_origin_courses": 39.130434782608695
+  },
+  "triplet": [
+    {
+      "source": "MAT",
+      "target": "CSC",
+      "edges": 89,
+      "inverse_surprisal": 0.2679502698898489
+    },
+    {
+      "source": "MAT",
+      "target": "STA",
+      "edges": 76,
+      "inverse_surprisal": 0.30221442047653585
+    },
+    {
+      "source": "CSC",
+      "target": "MAT",
+      "edges": 6,
+      "inverse_surprisal": 0.15554729804212294
+    },
+    {
+      "source": "CSC",
+      "target": "STA",
+      "edges": 26,
+      "inverse_surprisal": 0.2316987812910184
+    },
+    {
+      "source": "STA",
+      "target": "MAT",
+      "edges": 0,
+      "inverse_surprisal": 0.0
+    },
+    {
+      "source": "STA",
+      "target": "CSC",
+      "edges": 44,
+      "inverse_surprisal": 0.2638623118792949
+    }
+  ],
+  "natural_science_links": {
+    "physical_to_life": 57,
+    "life_to_physical": 3,
+    "earth_environment_to_life": 0,
+    "life_to_earth_environment": 7,
+    "strongest_natural_life_subject_links": [
+      {
+        "source": "CHM",
+        "target": "PHC",
+        "edges": 31
+      },
+      {
+        "source": "CHM",
+        "target": "BCH",
+        "edges": 12
+      },
+      {
+        "source": "EEB",
+        "target": "ENV",
+        "edges": 5
+      },
+      {
+        "source": "BCH",
+        "target": "CHM",
+        "edges": 3
+      },
+      {
+        "source": "CHM",
+        "target": "BIO",
+        "edges": 3
+      },
+      {
+        "source": "CHM",
+        "target": "HMB",
+        "edges": 3
+      },
+      {
+        "source": "BIO",
+        "target": "ENV",
+        "edges": 2
+      },
+      {
+        "source": "CHM",
+        "target": "LMP",
+        "edges": 2
+      },
+      {
+        "source": "CHM",
+        "target": "NFS",
+        "edges": 2
+      },
+      {
+        "source": "CHM",
+        "target": "PCL",
+        "edges": 2
+      }
+    ]
+  },
+  "top_pagerank": [
+    {
+      "code": "CHM135H1",
+      "title": "Chemistry: Physical Principles",
+      "area": "CHM",
+      "pagerank_paper": 53.42815733074405
+    },
+    {
+      "code": "BIO120H1",
+      "title": "Adaptation and Biodiversity",
+      "area": "BIO",
+      "pagerank_paper": 43.660228803563136
+    },
+    {
+      "code": "BIO130H1",
+      "title": "Molecular and Cell Biology",
+      "area": "BIO",
+      "pagerank_paper": 36.349009517468474
+    },
+    {
+      "code": "BIO230H1",
+      "title": "From Genes to Organisms",
+      "area": "BIO",
+      "pagerank_paper": 33.520122139582476
+    },
+    {
+      "code": "MAT158H1",
+      "title": "Analysis 1A",
+      "area": "MAT",
+      "pagerank_paper": 33.40349992733566
+    },
+    {
+      "code": "CHM136H1",
+      "title": "Introductory Organic Chemistry I",
+      "area": "CHM",
+      "pagerank_paper": 28.629299655985047
+    },
+    {
+      "code": "CHM151Y1",
+      "title": "Chemistry: The Molecular Science",
+      "area": "CHM",
+      "pagerank_paper": 28.597773456490096
+    },
+    {
+      "code": "MAT148H1",
+      "title": "Calculus I with Proofs",
+      "area": "MAT",
+      "pagerank_paper": 28.413935888786188
+    },
+    {
+      "code": "BCH210H1",
+      "title": "Biochemistry I: Proteins, Lipids and Metabolism",
+      "area": "BCH",
+      "pagerank_paper": 23.91493124385868
+    },
+    {
+      "code": "BIO255H1",
+      "title": "From Genes to Organisms with Advanced Laboratory",
+      "area": "BIO",
+      "pagerank_paper": 23.783093865772948
+    }
+  ]
+}

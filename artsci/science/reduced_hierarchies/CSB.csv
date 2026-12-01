@@ -1,0 +1,48 @@
+code,block,block_size,stratum,block_order,title,subject_code,url,in_lcc,domain,scope_method,area,campus,level
+CSB349H1,136,1,7,140,Eukaryotic Gene Expression,CSB,https://artsci.calendar.utoronto.ca/course/csb349h1,True,life,science_area_and_course_series,CSB,A&S catalogue,300
+CSB280H1,123,1,8,50,Data Science for Cell and Systems Biology,CSB,https://artsci.calendar.utoronto.ca/course/csb280h1,True,life,science_area_and_course_series,CSB,A&S catalogue,200
+CSB325H1,124,1,8,51,Endocrine Physiology,CSB,https://artsci.calendar.utoronto.ca/course/csb325h1,True,life,science_area_and_course_series,CSB,A&S catalogue,300
+CSB328H1,126,1,8,137,Animal Developmental Biology,CSB,https://artsci.calendar.utoronto.ca/course/csb328h1,True,life,science_area_and_course_series,CSB,A&S catalogue,300
+CSB329H1,127,1,8,53,Stem Cell Biology: Developmental Models and Cell-based Therapeutics,CSB,https://artsci.calendar.utoronto.ca/course/csb329h1,True,life,science_area_and_course_series,CSB,A&S catalogue,300
+CSB330H1,128,1,8,138,Techniques in Molecular and Cell Biology,CSB,https://artsci.calendar.utoronto.ca/course/csb330h1,True,life,science_area_and_course_series,CSB,A&S catalogue,300
+CSB331H1,129,1,8,54,Advanced Cell Biology,CSB,https://artsci.calendar.utoronto.ca/course/csb331h1,True,life,science_area_and_course_series,CSB,A&S catalogue,300
+CSB340H1,131,1,8,139,Plant Development,CSB,https://artsci.calendar.utoronto.ca/course/csb340h1,True,life,science_area_and_course_series,CSB,A&S catalogue,300
+CSB343H1,132,1,8,478,Animal Energetics,CSB,https://artsci.calendar.utoronto.ca/course/csb343h1,True,life,science_area_and_course_series,CSB,A&S catalogue,300
+CSB350H1,137,1,8,56,Laboratory in Molecular Plant Biology,CSB,https://artsci.calendar.utoronto.ca/course/csb350h1,True,life,science_area_and_course_series,CSB,A&S catalogue,300
+CSB352H1,138,1,8,141,Bioinformatic Methods,CSB,https://artsci.calendar.utoronto.ca/course/csb352h1,True,life,science_area_and_course_series,CSB,A&S catalogue,300
+CSB397Y0,141,1,8,58,Research Abroad in Cell & Systems Biology,CSB,https://artsci.calendar.utoronto.ca/course/csb397y0,True,life,science_area_and_course_series,CSB,A&S catalogue,300
+CSB472H1,163,1,8,61,Computational Genomics and Bioinformatics,CSB,https://artsci.calendar.utoronto.ca/course/csb472h1,True,life,science_area_and_course_series,CSB,A&S catalogue,400
+CSB327H1,125,1,9,52,Extracellular Matrix Dynamics and Associated Pathologies,CSB,https://artsci.calendar.utoronto.ca/course/csb327h1,True,life,science_area_and_course_series,CSB,A&S catalogue,300
+CSB334H1,130,1,9,477,Methods and Analysis in Behavioral Neuroscience,CSB,https://artsci.calendar.utoronto.ca/course/csb334h1,True,life,science_area_and_course_series,CSB,A&S catalogue,300
+CSB345H1,133,1,9,479,Introductory Biology of Sleep,CSB,https://artsci.calendar.utoronto.ca/course/csb345h1,True,life,science_area_and_course_series,CSB,A&S catalogue,300
+CSB346H1,134,1,9,480,Neurobiology of Respiration,CSB,https://artsci.calendar.utoronto.ca/course/csb346h1,True,life,science_area_and_course_series,CSB,A&S catalogue,300
+CSB348H1,135,1,9,55,Laboratory in Comparative Animal Physiology,CSB,https://artsci.calendar.utoronto.ca/course/csb348h1,True,life,science_area_and_course_series,CSB,A&S catalogue,300
+CSB353H1,139,1,9,57,Plant-Microorganism Interactions and Plant Immunity,CSB,https://artsci.calendar.utoronto.ca/course/csb353h1,True,life,science_area_and_course_series,CSB,A&S catalogue,300
+CSB360H1,140,1,9,142,Genetic Foundation of Molecular Biology,CSB,https://artsci.calendar.utoronto.ca/course/csb360h1,True,life,science_area_and_course_series,CSB,A&S catalogue,300
+CSB426H1,142,1,9,59,Physiology of Stress and Reproduction,CSB,https://artsci.calendar.utoronto.ca/course/csb426h1,True,life,science_area_and_course_series,CSB,A&S catalogue,400
+CSB427H1,143,1,9,340,Drosophila as a Model in Cancer Research,CSB,https://artsci.calendar.utoronto.ca/course/csb427h1,True,life,science_area_and_course_series,CSB,A&S catalogue,400
+CSB428H1,144,1,9,464,Cytoskeletal Networks of the Cell,CSB,https://artsci.calendar.utoronto.ca/course/csb428h1,True,life,science_area_and_course_series,CSB,A&S catalogue,400
+CSB429H1,145,1,9,326,Germ Cell Biology,CSB,https://artsci.calendar.utoronto.ca/course/csb429h1,True,life,science_area_and_course_series,CSB,A&S catalogue,400
+CSB430H1,146,1,9,468,Neurogenesis,CSB,https://artsci.calendar.utoronto.ca/course/csb430h1,True,life,science_area_and_course_series,CSB,A&S catalogue,400
+CSB431H1,147,1,9,143,Evolution and Development: Gastrulation,CSB,https://artsci.calendar.utoronto.ca/course/csb431h1,True,life,science_area_and_course_series,CSB,A&S catalogue,400
+CSB432H1,148,1,9,465,Advanced Topics in Cellular Neurophysiology,CSB,https://artsci.calendar.utoronto.ca/course/csb432h1,True,life,science_area_and_course_series,CSB,A&S catalogue,400
+CSB434H1,149,1,9,466,Advanced Methods in Systems Neuroscience,CSB,https://artsci.calendar.utoronto.ca/course/csb434h1,True,life,science_area_and_course_series,CSB,A&S catalogue,400
+CSB435H1,150,1,9,327,Regulatory Networks and Systems in Molecular Biology,CSB,https://artsci.calendar.utoronto.ca/course/csb435h1,True,life,science_area_and_course_series,CSB,A&S catalogue,400
+CSB445H1,151,1,9,481,Sleep Biology in Health and Disease,CSB,https://artsci.calendar.utoronto.ca/course/csb445h1,True,life,science_area_and_course_series,CSB,A&S catalogue,400
+CSB447H1,152,1,9,482,Living Without Oxygen: Microbes to Mammals,CSB,https://artsci.calendar.utoronto.ca/course/csb447h1,True,life,science_area_and_course_series,CSB,A&S catalogue,400
+CSB450H1,153,1,9,60,Proteomics in Systems Biology,CSB,https://artsci.calendar.utoronto.ca/course/csb450h1,True,life,science_area_and_course_series,CSB,A&S catalogue,400
+CSB451H1,154,1,9,144,Seminar in Plant Cell Biology,CSB,https://artsci.calendar.utoronto.ca/course/csb451h1,True,life,science_area_and_course_series,CSB,A&S catalogue,400
+CSB452H1,155,1,9,328,Molecular Interactions Between Plants and Microorganisms,CSB,https://artsci.calendar.utoronto.ca/course/csb452h1,True,life,science_area_and_course_series,CSB,A&S catalogue,400
+CSB453H1,156,1,9,329,Topics in Cell and Developmental Biology: Biology of Adherens Junctions,CSB,https://artsci.calendar.utoronto.ca/course/csb453h1,True,life,science_area_and_course_series,CSB,A&S catalogue,400
+CSB454H1,157,1,9,330,Pathogenic Effector Biology,CSB,https://artsci.calendar.utoronto.ca/course/csb454h1,True,life,science_area_and_course_series,CSB,A&S catalogue,400
+CSB457H1,158,1,9,331,Post-transcriptional Gene Regulation,CSB,https://artsci.calendar.utoronto.ca/course/csb457h1,True,life,science_area_and_course_series,CSB,A&S catalogue,400
+CSB458H1,159,1,9,332,Epigenetics,CSB,https://artsci.calendar.utoronto.ca/course/csb458h1,True,life,science_area_and_course_series,CSB,A&S catalogue,400
+CSB459H1,160,1,9,333,Plant Molecular Biology and Biotechnology,CSB,https://artsci.calendar.utoronto.ca/course/csb459h1,True,life,science_area_and_course_series,CSB,A&S catalogue,400
+CSB460H1,161,1,9,334,Plant Signal Transduction,CSB,https://artsci.calendar.utoronto.ca/course/csb460h1,True,life,science_area_and_course_series,CSB,A&S catalogue,400
+CSB471H1,162,1,9,685,Foundational Discoveries in Genome Biology and Bioinformatics: AlphaFold2 and its implications,CSB,https://artsci.calendar.utoronto.ca/course/csb471h1,True,life,science_area_and_course_series,CSB,A&S catalogue,400
+CSB474H1,164,1,9,145,Methods in Genomics and Proteomics,CSB,https://artsci.calendar.utoronto.ca/course/csb474h1,True,life,science_area_and_course_series,CSB,A&S catalogue,400
+CSB475H1,165,1,9,335,Plant Metabolomics,CSB,https://artsci.calendar.utoronto.ca/course/csb475h1,True,life,science_area_and_course_series,CSB,A&S catalogue,400
+CSB483H1,166,1,9,146,Seminar in Development,CSB,https://artsci.calendar.utoronto.ca/course/csb483h1,True,life,science_area_and_course_series,CSB,A&S catalogue,400
+CSB490H1,167,1,9,147,Team-Based Learning: Current Topics in Cell and Molecular Biology,CSB,https://artsci.calendar.utoronto.ca/course/csb490h1,True,life,science_area_and_course_series,CSB,A&S catalogue,400
+CSB491H1,168,1,9,148,Team-Based Research: Research in Cell and Molecular Biology,CSB,https://artsci.calendar.utoronto.ca/course/csb491h1,True,life,science_area_and_course_series,CSB,A&S catalogue,400
+CSB492H1,169,1,9,149,Advanced Topics in Cell and Systems Biology,CSB,https://artsci.calendar.utoronto.ca/course/csb492h1,True,life,science_area_and_course_series,CSB,A&S catalogue,400

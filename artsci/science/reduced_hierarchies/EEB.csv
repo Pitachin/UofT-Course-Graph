@@ -1,0 +1,43 @@
+code,block,block_size,stratum,block_order,title,subject_code,url,in_lcc,domain,scope_method,area,campus,level
+EEB225H1,244,1,4,90,Biostatistics for Biological Sciences,EEB,https://artsci.calendar.utoronto.ca/course/eeb225h1,True,life,science_area_and_course_series,EEB,A&S catalogue,200
+EEB125H1,243,1,8,89,Introductory Computation and Data Science for the Life Sciences,EEB,https://artsci.calendar.utoronto.ca/course/eeb125h1,True,life,science_area_and_course_series,EEB,A&S catalogue,100
+EEB240H1,245,1,8,91,Environmental Biology: From Organisms to Ecosystems,EEB,https://artsci.calendar.utoronto.ca/course/eeb240h1,True,life,science_area_and_course_series,EEB,A&S catalogue,200
+EEB255H1,246,1,8,92,Essentials of Biodiversity Science and Conservation Biology,EEB,https://artsci.calendar.utoronto.ca/course/eeb255h1,True,life,science_area_and_course_series,EEB,A&S catalogue,200
+EEB263H1,247,1,8,93,Comparative Vertebrate Anatomy,EEB,https://artsci.calendar.utoronto.ca/course/eeb263h1,True,life,science_area_and_course_series,EEB,A&S catalogue,200
+EEB266H1,248,1,8,94,Animal Diversity: Invertebrates,EEB,https://artsci.calendar.utoronto.ca/course/eeb266h1,True,life,science_area_and_course_series,EEB,A&S catalogue,200
+EEB267H1,249,1,8,95,Animal Diversity: Vertebrates,EEB,https://artsci.calendar.utoronto.ca/course/eeb267h1,True,life,science_area_and_course_series,EEB,A&S catalogue,200
+EEB268H1,250,1,8,96,Plant and Microbial Diversity,EEB,https://artsci.calendar.utoronto.ca/course/eeb268h1,True,life,science_area_and_course_series,EEB,A&S catalogue,200
+EEB313H1,251,1,8,588,Quantitative Methods in R for Biology,EEB,https://artsci.calendar.utoronto.ca/course/eeb313h1,True,life,science_area_and_course_series,EEB,A&S catalogue,300
+EEB318H1,253,1,8,97,Principles of Evolution,EEB,https://artsci.calendar.utoronto.ca/course/eeb318h1,True,life,science_area_and_course_series,EEB,A&S catalogue,300
+EEB319H1,254,1,8,98,Population Ecology,EEB,https://artsci.calendar.utoronto.ca/course/eeb319h1,True,life,science_area_and_course_series,EEB,A&S catalogue,300
+EEB321H1,256,1,8,100,Community Ecology,EEB,https://artsci.calendar.utoronto.ca/course/eeb321h1,True,life,science_area_and_course_series,EEB,A&S catalogue,300
+EEB323H1,257,1,8,150,Evolutionary Genetics,EEB,https://artsci.calendar.utoronto.ca/course/eeb323h1,True,life,science_area_and_course_series,EEB,A&S catalogue,300
+EEB324H1,258,1,8,101,Evolutionary Ecology,EEB,https://artsci.calendar.utoronto.ca/course/eeb324h1,True,life,science_area_and_course_series,EEB,A&S catalogue,300
+EEB328H1,260,1,8,103,Physiological Ecology,EEB,https://artsci.calendar.utoronto.ca/course/eeb328h1,True,life,science_area_and_course_series,EEB,A&S catalogue,300
+EEB362H1,262,1,8,105,Macroevolution,EEB,https://artsci.calendar.utoronto.ca/course/eeb362h1,True,life,science_area_and_course_series,EEB,A&S catalogue,300
+EEB365H1,263,1,8,589,Topics in Applied Conservation Biology,EEB,https://artsci.calendar.utoronto.ca/course/eeb365h1,True,life,science_area_and_course_series,EEB,A&S catalogue,300
+EEB380H1,264,1,8,106,Diversity of Insects,EEB,https://artsci.calendar.utoronto.ca/course/eeb380h1,True,life,science_area_and_course_series,EEB,A&S catalogue,300
+EEB382H1,265,1,8,107,Diversity of Fishes,EEB,https://artsci.calendar.utoronto.ca/course/eeb382h1,True,life,science_area_and_course_series,EEB,A&S catalogue,300
+EEB384H1,266,1,8,108,Diversity of Amphibians and Reptiles,EEB,https://artsci.calendar.utoronto.ca/course/eeb384h1,True,life,science_area_and_course_series,EEB,A&S catalogue,300
+EEB386H1,267,1,8,109,Diversity of Birds,EEB,https://artsci.calendar.utoronto.ca/course/eeb386h1,True,life,science_area_and_course_series,EEB,A&S catalogue,300
+EEB388H1,268,1,8,110,Diversity of Mammals,EEB,https://artsci.calendar.utoronto.ca/course/eeb388h1,True,life,science_area_and_course_series,EEB,A&S catalogue,300
+EEB401H1,270,1,8,112,Marine Field Ecology,EEB,https://artsci.calendar.utoronto.ca/course/eeb401h1,True,life,science_area_and_course_series,EEB,A&S catalogue,400
+EEB403H1,271,1,8,113,Tropical Field Biology,EEB,https://artsci.calendar.utoronto.ca/course/eeb403h1,True,life,science_area_and_course_series,EEB,A&S catalogue,400
+EEB405H1,272,1,8,114,Temperate Field Biology,EEB,https://artsci.calendar.utoronto.ca/course/eeb405h1,True,life,science_area_and_course_series,EEB,A&S catalogue,400
+EEB406H1,273,1,8,115,Inter-University Field Course,EEB,https://artsci.calendar.utoronto.ca/course/eeb406h1,True,life,science_area_and_course_series,EEB,A&S catalogue,400
+EEB314H1,252,1,9,221,Modeling in Ecology and Evolution,EEB,https://artsci.calendar.utoronto.ca/course/eeb314h1,True,life,science_area_and_course_series,EEB,A&S catalogue,300
+EEB320H1,255,1,9,99,Dynamics of Ecosystem Processes,EEB,https://artsci.calendar.utoronto.ca/course/eeb320h1,True,life,science_area_and_course_series,EEB,A&S catalogue,300
+EEB325H1,259,1,9,102,Evolutionary Medicine,EEB,https://artsci.calendar.utoronto.ca/course/eeb325h1,True,life,science_area_and_course_series,EEB,A&S catalogue,300
+EEB340H1,261,1,9,104,Comparative Plant Morphology,EEB,https://artsci.calendar.utoronto.ca/course/eeb340h1,True,life,science_area_and_course_series,EEB,A&S catalogue,300
+EEB390H1,269,1,9,111,Vertebrate Paleontology: Major Transitions in Vertebrate History,EEB,https://artsci.calendar.utoronto.ca/course/eeb390h1,True,life,science_area_and_course_series,EEB,A&S catalogue,300
+EEB428H1,274,1,9,116,Global Change Ecology,EEB,https://artsci.calendar.utoronto.ca/course/eeb428h1,True,life,science_area_and_course_series,EEB,A&S catalogue,400
+EEB434H1,275,1,9,117,Marine Ecology,EEB,https://artsci.calendar.utoronto.ca/course/eeb434h1,True,life,science_area_and_course_series,EEB,A&S catalogue,400
+EEB440H1,276,1,9,590,Ecology and Evolution of Plant-Animal Interactions,EEB,https://artsci.calendar.utoronto.ca/course/eeb440h1,True,life,science_area_and_course_series,EEB,A&S catalogue,400
+EEB455H1,277,1,9,151,"Genes, Environment and Behaviour",EEB,https://artsci.calendar.utoronto.ca/course/eeb455h1,True,life,science_area_and_course_series,EEB,A&S catalogue,400
+EEB458H1,278,1,9,683,Evolutionary Quantitative Genetics,EEB,https://artsci.calendar.utoronto.ca/course/eeb458h1,True,life,science_area_and_course_series,EEB,A&S catalogue,400
+EEB459H1,279,1,9,152,Population Genetics,EEB,https://artsci.calendar.utoronto.ca/course/eeb459h1,True,life,science_area_and_course_series,EEB,A&S catalogue,400
+EEB460H1,280,1,9,153,Molecular Evolution and Genomics,EEB,https://artsci.calendar.utoronto.ca/course/eeb460h1,True,life,science_area_and_course_series,EEB,A&S catalogue,400
+EEB462H1,281,1,9,591,Phylogenetic Inference: Methods and Applications,EEB,https://artsci.calendar.utoronto.ca/course/eeb462h1,True,life,science_area_and_course_series,EEB,A&S catalogue,400
+EEB463H1,282,1,9,592,Computing Stochastic Models in Evolutionary Biology,EEB,https://artsci.calendar.utoronto.ca/course/eeb463h1,True,life,science_area_and_course_series,EEB,A&S catalogue,400
+EEB465H1,283,1,9,118,Advanced Topics in Biodiversity Science and Conservation Biology,EEB,https://artsci.calendar.utoronto.ca/course/eeb465h1,True,life,science_area_and_course_series,EEB,A&S catalogue,400
+EEB466H1,284,1,9,593,Approaches to the Study of Biodiversity,EEB,https://artsci.calendar.utoronto.ca/course/eeb466h1,True,life,science_area_and_course_series,EEB,A&S catalogue,400

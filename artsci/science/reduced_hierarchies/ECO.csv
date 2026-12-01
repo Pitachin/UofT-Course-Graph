@@ -1,0 +1,11 @@
+code,block,block_size,stratum,block_order,title,subject_code,url,in_lcc,domain,scope_method,area,campus,level
+ECO227Y1,235,1,6,220,Foundations of Econometrics,ECO,https://artsci.calendar.utoronto.ca/course/eco227y1,True,formal,individual_content_review,ECO,A&S catalogue,200
+ECO220Y1,233,1,7,243,Introduction to Data Analysis and Applied Econometrics,ECO,https://artsci.calendar.utoronto.ca/course/eco220y1,True,formal,individual_content_review,ECO,A&S catalogue,200
+ECO372H1,236,1,8,580,Data Analysis and Applied Econometrics in Practice,ECO,https://artsci.calendar.utoronto.ca/course/eco372h1,True,formal,individual_content_review,ECO,A&S catalogue,300
+ECO374H1,237,1,8,581,Forecasting and Time Series Econometrics,ECO,https://artsci.calendar.utoronto.ca/course/eco374h1,True,formal,individual_content_review,ECO,A&S catalogue,300
+ECO375H1,238,1,8,582,Applied Econometrics I,ECO,https://artsci.calendar.utoronto.ca/course/eco375h1,True,formal,individual_content_review,ECO,A&S catalogue,300
+ECO225H1,234,1,9,244,Big-Data Tools for Economists,ECO,https://artsci.calendar.utoronto.ca/course/eco225h1,True,formal,individual_content_review,ECO,A&S catalogue,200
+ECO462H1,239,1,9,583,Financial Econometrics,ECO,https://artsci.calendar.utoronto.ca/course/eco462h1,True,formal,individual_content_review,ECO,A&S catalogue,400
+ECO475H1,240,1,9,584,Applied Econometrics II,ECO,https://artsci.calendar.utoronto.ca/course/eco475h1,True,formal,individual_content_review,ECO,A&S catalogue,400
+ECO482H1,241,1,9,585,Machine Learning Applications in Macroeconomic Finance,ECO,https://artsci.calendar.utoronto.ca/course/eco482h1,True,formal,individual_content_review,ECO,A&S catalogue,400
+ECO489H1,242,1,9,586,Big-Data Tools for Economists,ECO,https://artsci.calendar.utoronto.ca/course/eco489h1,True,formal,individual_content_review,ECO,A&S catalogue,400
