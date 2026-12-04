@@ -97,3 +97,5 @@ python artsci/science/run.py --bootstrap 1000 --seed 221001
 python -m unittest discover -s artsci/science -p 'test_*.py'
 ```
 
+Still developing.
+
